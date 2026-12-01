@@ -252,12 +252,12 @@
     "data_logging": "unknown",
     "paid_version_pricing": [
       {
-        "usd": 0.09,
+        "usd": 0.0765,
         "unit": "M input tokens",
         "neurons": null
       },
       {
-        "usd": 0.3,
+        "usd": 0.255,
         "unit": "M output tokens",
         "neurons": null
       }
@@ -822,10 +822,10 @@
     "id": "openrouter/particle-ai/particle-1:free",
     "slug": "particle-ai-particle-1-free",
     "category": "ai-model",
-    "status": "active",
+    "status": "pending_removal",
     "first_seen": "2026-11-13T03:21:07.752Z",
     "last_seen": "2026-12-01T03:20:47.548Z",
-    "missing_since": null,
+    "missing_since": "2026-12-01T21:21:07.665Z",
     "removed_at": null,
     "fingerprint": "556f9f68f143fb22"
   },
