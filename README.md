@@ -11,11 +11,11 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_155 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_157 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (124)
+### Chat (126)
 
 #### OpenRouter
 
@@ -31,6 +31,7 @@ _155 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [NVIDIA: Nemotron 3.5 Super VL (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/nvidia-nemotron-3-5-super-vl-free/) | `nvidia/nemotron-3.5-super-vl:free` | 1M | yes | 🟢 | 🤖 |
 | [Particle AI: Particle-1 (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/particle-ai-particle-1-free/) | `particle-ai/particle-1:free` | 1M | yes | 🟢 | 🤖 |
 | [Recursive: Flint (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/recursive-flint-v1-0-free/) | `recursive/flint-v1.0:free` | 262k | yes | 🟢 | 🤖 |
+| [ScaleDown: Toolcall (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/scaledown-toolcall-free/) | `scaledown/toolcall:free` | 1M | yes | – |  |
 
 #### Groq
 
@@ -91,6 +92,7 @@ _155 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [Particle AI: Particle-1 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/particle-ai-particle-1-free/) | `particle-ai/particle-1:free` | 1M | yes | 🟢 | 🤖 |
 | [Recursive: Flint (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/recursive-flint-v1-0-free/) | `recursive/flint-v1.0:free` | 262k | yes | 🟢 | 🤖 |
 | [Reflection: Beam 1.0 (Free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/reflection-beam-free/) | `reflection/beam-free` | 1M | yes | 🟢 | 🤖 |
+| [ScaleDown: Toolcall (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/scaledown-toolcall-free/) | `scaledown/toolcall:free` | 1M | yes | – |  |
 
 #### LLM7.io ⚠ evaluation only
 
