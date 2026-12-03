@@ -822,11 +822,11 @@
     "id": "kilo/recursive/flint-v1.0:free",
     "slug": "recursive-flint-v1-0-free",
     "category": "ai-model",
-    "status": "pending_removal",
+    "status": "removed",
     "first_seen": "2026-10-21T21:20:56.710Z",
     "last_seen": "2026-12-02T03:20:58.803Z",
-    "missing_since": "2026-12-03T03:20:45.030Z",
-    "removed_at": null,
+    "missing_since": null,
+    "removed_at": "2026-12-03T15:20:45.778Z",
     "fingerprint": "8f30204d8d45807c"
   },
   {
@@ -862,6 +862,40 @@
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "e422c5aea3838e85"
+  },
+  {
+    "provider": "kilo",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "unknown",
+    "rate_limits": {
+      "rph": 200,
+      "note": "Anonymous access: 200 requests per hour per IP address, across all free models.",
+      "source": "https://kilo.ai/docs/gateway/authentication"
+    },
+    "card_required": "no",
+    "account_required": "no",
+    "licence": null,
+    "data_logging": "may-train",
+    "model_id": "reflection/beam-contributor",
+    "name": "Reflection: Beam 1.0 Contributor",
+    "url": "https://kilo.ai/models",
+    "price_type": "free",
+    "context_length": 1048576,
+    "input_modalities": [
+      "text"
+    ],
+    "tool_calling": true,
+    "id": "kilo/reflection/beam-contributor",
+    "slug": "reflection-beam-contributor",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-03T15:20:45.778Z",
+    "last_seen": "2026-12-03T15:20:45.778Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "6a90a6b78c1cd585"
   },
   {
     "provider": "kilo",
