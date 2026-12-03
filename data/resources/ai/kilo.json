@@ -62,7 +62,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-11-11T09:20:36.410Z",
-    "last_seen": "2026-12-02T03:20:58.803Z",
+    "last_seen": "2026-12-03T03:20:45.030Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "d8867091d1641134"
@@ -406,7 +406,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-11-07T03:20:30.574Z",
-    "last_seen": "2026-12-02T03:20:58.803Z",
+    "last_seen": "2026-12-03T03:20:45.030Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "e82dc0984c1741c6"
@@ -479,7 +479,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-09-28T11:37:34.966Z",
-    "last_seen": "2026-12-02T03:20:58.803Z",
+    "last_seen": "2026-12-03T03:20:45.030Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "4cd19a96bb6f412e"
@@ -547,7 +547,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-09-28T11:37:34.966Z",
-    "last_seen": "2026-12-02T03:20:58.803Z",
+    "last_seen": "2026-12-03T03:20:45.030Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "f46f401ffa43c25e"
@@ -615,7 +615,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-09-28T11:37:34.966Z",
-    "last_seen": "2026-12-02T03:20:58.803Z",
+    "last_seen": "2026-12-03T03:20:45.030Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "856b000de2e99292"
@@ -651,7 +651,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-10-15T15:20:40.166Z",
-    "last_seen": "2026-12-02T03:20:58.803Z",
+    "last_seen": "2026-12-03T03:20:45.030Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "29508db2c1115387"
@@ -822,12 +822,46 @@
     "id": "kilo/recursive/flint-v1.0:free",
     "slug": "recursive-flint-v1-0-free",
     "category": "ai-model",
-    "status": "active",
+    "status": "pending_removal",
     "first_seen": "2026-10-21T21:20:56.710Z",
     "last_seen": "2026-12-02T03:20:58.803Z",
-    "missing_since": null,
+    "missing_since": "2026-12-03T03:20:45.030Z",
     "removed_at": null,
     "fingerprint": "8f30204d8d45807c"
+  },
+  {
+    "provider": "kilo",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "unknown",
+    "rate_limits": {
+      "rph": 200,
+      "note": "Anonymous access: 200 requests per hour per IP address, across all free models.",
+      "source": "https://kilo.ai/docs/gateway/authentication"
+    },
+    "card_required": "no",
+    "account_required": "no",
+    "licence": null,
+    "data_logging": "may-train",
+    "model_id": "recursive/flint-v1.1:free",
+    "name": "Recursive: Flint 1.1 (free)",
+    "url": "https://kilo.ai/models",
+    "price_type": "free",
+    "context_length": 262144,
+    "input_modalities": [
+      "text"
+    ],
+    "tool_calling": true,
+    "id": "kilo/recursive/flint-v1.1:free",
+    "slug": "recursive-flint-v1-1-free",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-03T03:20:45.030Z",
+    "last_seen": "2026-12-03T03:20:45.030Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "e422c5aea3838e85"
   },
   {
     "provider": "kilo",
@@ -892,7 +926,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-12-01T15:21:01.232Z",
-    "last_seen": "2026-12-02T03:20:58.803Z",
+    "last_seen": "2026-12-03T03:20:45.030Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "665de0f97fed212f"
@@ -998,7 +1032,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-10-08T15:20:51.786Z",
-    "last_seen": "2026-12-02T03:20:58.803Z",
+    "last_seen": "2026-12-03T03:20:45.030Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "8fa0e11ac5fa2967"
