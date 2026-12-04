@@ -11,11 +11,11 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_160 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_161 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (129)
+### Chat (130)
 
 #### OpenRouter
 
@@ -208,6 +208,7 @@ _160 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [nemotron-3.5-lightning-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/nemotron-3-5-lightning-free/) | `nemotron-3.5-lightning-free` | unknown | ? | – |  |
 | [nemotron-3.5-super-vl-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/nemotron-3-5-super-vl-free/) | `nemotron-3.5-super-vl-free` | unknown | ? | – |  |
 | [seaglass-alpha-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/seaglass-alpha-free/) | `seaglass-alpha-free` | unknown | ? | – |  |
+| [subq-savant-1.4-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/subq-savant-1-4-free/) | `subq-savant-1.4-free` | unknown | ? | – |  |
 
 #### Cline (free promotion)
 
