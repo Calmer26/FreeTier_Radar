@@ -62,7 +62,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-11-11T09:20:36.410Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "d8867091d1641134"
@@ -406,7 +406,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-11-07T03:20:30.574Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "e82dc0984c1741c6"
@@ -479,7 +479,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-09-28T11:37:34.966Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "4cd19a96bb6f412e"
@@ -547,7 +547,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-09-28T11:37:34.966Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "f46f401ffa43c25e"
@@ -615,7 +615,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-09-28T11:37:34.966Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "856b000de2e99292"
@@ -651,7 +651,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-10-15T15:20:40.166Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "29508db2c1115387"
@@ -686,7 +686,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-11-13T03:21:07.752Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "3a6f44599b218310"
@@ -858,7 +858,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-12-03T03:20:45.030Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "e422c5aea3838e85"
@@ -892,7 +892,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-12-03T15:20:45.778Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "6a90a6b78c1cd585"
@@ -960,7 +960,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-12-01T15:21:01.232Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "665de0f97fed212f"
@@ -1066,7 +1066,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-10-08T15:20:51.786Z",
-    "last_seen": "2026-12-04T03:20:44.368Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "8fa0e11ac5fa2967"
@@ -1106,6 +1106,44 @@
     "missing_since": null,
     "removed_at": "2026-10-06T15:21:03.403Z",
     "fingerprint": "3bbc54d06754d62c"
+  },
+  {
+    "provider": "kilo",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "unknown",
+    "rate_limits": {
+      "rph": 200,
+      "note": "Anonymous access: 200 requests per hour per IP address, across all free models.",
+      "source": "https://kilo.ai/docs/gateway/authentication"
+    },
+    "card_required": "no",
+    "account_required": "no",
+    "licence": null,
+    "data_logging": "may-train",
+    "model_id": "stealth/tinsel-alpha",
+    "name": "Tinsel Alpha",
+    "url": "https://kilo.ai/models",
+    "price_type": "free",
+    "context_length": 1048576,
+    "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "file",
+      "audio"
+    ],
+    "tool_calling": true,
+    "id": "kilo/stealth/tinsel-alpha",
+    "slug": "stealth-tinsel-alpha",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-05T03:20:25.820Z",
+    "last_seen": "2026-12-05T03:20:25.820Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "afb553ab41de420f"
   },
   {
     "provider": "kilo",
