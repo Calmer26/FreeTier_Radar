@@ -11,7 +11,7 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_165 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_167 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
@@ -267,7 +267,7 @@ _165 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [Simba 3.2](https://freetier-radar.marcelkanters.workers.dev/models/speechify/simba-3-2/) | `simba-3.2` | 🟢 |
 | [Simba 3.5](https://freetier-radar.marcelkanters.workers.dev/models/speechify/simba-3-5/) | `simba-3.5` | 🟢 |
 
-### Speech-to-text (6)
+### Speech-to-text (8)
 
 #### Groq
 
@@ -293,6 +293,8 @@ _165 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | Model | ID | Last test |
 |---|---|---|
 | [cohere-transcribe-03-2026](https://freetier-radar.marcelkanters.workers.dev/models/cohere/cohere-transcribe-03-2026/) | `cohere-transcribe-03-2026` | 🟢 |
+| [cohere-transcribe-2.0](https://freetier-radar.marcelkanters.workers.dev/models/cohere/cohere-transcribe-2-0/) | `cohere-transcribe-2.0` | – |
+| [cohere-transcribe-2.0-nano](https://freetier-radar.marcelkanters.workers.dev/models/cohere/cohere-transcribe-2-0-nano/) | `cohere-transcribe-2.0-nano` | – |
 
 #### ElevenLabs (Free plan)
 
