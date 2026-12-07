@@ -100,10 +100,10 @@
     "id": "openrouter/baidu/ernie-5.5-flash-preview:free",
     "slug": "baidu-ernie-5-5-flash-preview-free",
     "category": "ai-model",
-    "status": "active",
+    "status": "pending_removal",
     "first_seen": "2026-11-11T09:20:36.410Z",
     "last_seen": "2026-12-07T03:21:00.222Z",
-    "missing_since": null,
+    "missing_since": "2026-12-07T09:21:04.265Z",
     "removed_at": null,
     "fingerprint": "dae3f9696a902068"
   },
@@ -288,12 +288,12 @@
     "data_logging": "unknown",
     "paid_version_pricing": [
       {
-        "usd": 0.0675,
+        "usd": 0.09,
         "unit": "M input tokens",
         "neurons": null
       },
       {
-        "usd": 0.225,
+        "usd": 0.3,
         "unit": "M output tokens",
         "neurons": null
       }
