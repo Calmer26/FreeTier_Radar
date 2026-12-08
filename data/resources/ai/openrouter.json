@@ -288,12 +288,12 @@
     "data_logging": "unknown",
     "paid_version_pricing": [
       {
-        "usd": 0.0445,
+        "usd": 0.0765,
         "unit": "M input tokens",
         "neurons": null
       },
       {
-        "usd": 0.1633,
+        "usd": 0.2295,
         "unit": "M output tokens",
         "neurons": null
       }
@@ -549,6 +549,46 @@
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "da77b9fb11b859ed"
+  },
+  {
+    "provider": "openrouter",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "production-ok",
+    "rate_limits": {
+      "rpm": 20,
+      "rpd": 50,
+      "note": "Shared across all free models. 1,000 requests/day after a one-time purchase of 10 credits.",
+      "source": "https://openrouter.ai/docs/faq"
+    },
+    "card_required": "no",
+    "account_required": "yes",
+    "licence": null,
+    "data_logging": "unknown",
+    "model_id": "meta/muse-ember-1.1:free",
+    "name": "Meta: Muse Ember 1.1 (free)",
+    "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
+    "price_type": "free",
+    "context_length": 1048576,
+    "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "file",
+      "audio"
+    ],
+    "tool_calling": true,
+    "paid_version_pricing": null,
+    "id": "openrouter/meta/muse-ember-1.1:free",
+    "slug": "meta-muse-ember-1-1-free",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-08T21:20:44.601Z",
+    "last_seen": "2026-12-08T21:20:44.601Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "1dd6a9055e266c32"
   },
   {
     "provider": "openrouter",
