@@ -11,11 +11,11 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_172 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_171 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (139)
+### Chat (138)
 
 #### OpenRouter
 
@@ -77,6 +77,7 @@ _172 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [nvidia/riva-translate-4b-instruct-v2 (nvidia)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/nvidia-riva-translate-4b-instruct-v2/) | `nvidia/riva-translate-4b-instruct-v2` | unknown | ? | 🟢 |  |
 | [poolside/laguna-xs-2.1 (poolside)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/poolside-laguna-xs-2-1/) | `poolside/laguna-xs-2.1` | unknown | ? | 🟢 |  |
 | [stepfun-ai/step-5-preview (stepfun-ai)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/stepfun-ai-step-5-preview/) | `stepfun-ai/step-5-preview` | unknown | ? | 🟢 |  |
+| [thinkingmachines/inkling-2-mini (thinkingmachines)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/thinkingmachines-inkling-2-mini/) | `thinkingmachines/inkling-2-mini` | unknown | ? | – |  |
 | [thinkingmachines/inkling-2-small (thinkingmachines)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/thinkingmachines-inkling-2-small/) | `thinkingmachines/inkling-2-small` | unknown | ? | 🟡 |  |
 | [z-ai/glm-5.3-flash (z-ai)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/z-ai-glm-5-3-flash/) | `z-ai/glm-5.3-flash` | unknown | ? | 🟡 |  |
 
@@ -96,7 +97,6 @@ _172 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [Recursive: Flint 1.1 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/recursive-flint-v1-1-free/) | `recursive/flint-v1.1:free` | 262k | yes | 🟡 |  |
 | [Reflection: Beam 1.0 Contributor](https://freetier-radar.marcelkanters.workers.dev/models/kilo/reflection-beam-contributor/) | `reflection/beam-contributor` | 1M | yes | 🔴 | 🤖 |
 | [ScaleDown: Toolcall (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/scaledown-toolcall-free/) | `scaledown/toolcall:free` | 1M | yes | 🟡 |  |
-| [Tinsel Alpha](https://freetier-radar.marcelkanters.workers.dev/models/kilo/stealth-tinsel-alpha/) | `stealth/tinsel-alpha` | 1M | yes | 🔴 |  |
 
 #### LLM7.io ⚠ evaluation only
 
@@ -222,7 +222,6 @@ _172 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [nemotron-3.5-super-vl-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/nemotron-3-5-super-vl-free/) | `nemotron-3.5-super-vl-free` | unknown | ? | – |  |
 | [seaglass-alpha-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/seaglass-alpha-free/) | `seaglass-alpha-free` | unknown | ? | – |  |
 | [subq-savant-1.4-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/subq-savant-1-4-free/) | `subq-savant-1.4-free` | unknown | ? | – |  |
-| [tinsel-alpha-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/tinsel-alpha-free/) | `tinsel-alpha-free` | unknown | ? | – |  |
 
 #### Cline (free promotion)
 
