@@ -15,7 +15,7 @@ _172 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (139)
+### Chat (138)
 
 #### OpenRouter
 
@@ -213,7 +213,6 @@ _172 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 |---|---|---|---|---|---|
 | [big-pickle](https://freetier-radar.marcelkanters.workers.dev/models/opencode/big-pickle/) | `big-pickle` | unknown | ? | – |  |
 | [deepseek-v4.1-flash-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/deepseek-v4-1-flash-free/) | `deepseek-v4.1-flash-free` | unknown | ? | – |  |
-| [flint-40b-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/flint-40b-free/) | `flint-40b-free` | unknown | ? | – |  |
 | [flint-v1.1-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/flint-v1-1-free/) | `flint-v1.1-free` | unknown | ? | – |  |
 | [hy4-flash-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/hy4-flash-free/) | `hy4-flash-free` | unknown | ? | – |  |
 | [iceman-free](https://freetier-radar.marcelkanters.workers.dev/models/opencode/iceman-free/) | `iceman-free` | unknown | ? | – |  |
@@ -277,7 +276,7 @@ _172 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [Simba 3.2](https://freetier-radar.marcelkanters.workers.dev/models/speechify/simba-3-2/) | `simba-3.2` | 🟢 |
 | [Simba 3.5](https://freetier-radar.marcelkanters.workers.dev/models/speechify/simba-3-5/) | `simba-3.5` | 🟢 |
 
-### Speech-to-text (8)
+### Speech-to-text (9)
 
 #### Groq
 
@@ -291,6 +290,7 @@ _172 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | Model | ID | Last test |
 |---|---|---|
 | [Gemini 3.5 Transcribe](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-5-transcribe/) | `gemini-3.5-transcribe` | 🟢 |
+| [Gemini Transcribe 1](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-transcribe-1/) | `gemini-transcribe-1` | – |
 
 #### Cloudflare Workers AI
 
