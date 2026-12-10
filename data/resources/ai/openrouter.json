@@ -288,12 +288,12 @@
     "data_logging": "unknown",
     "paid_version_pricing": [
       {
-        "usd": 0.0445,
+        "usd": 0.09,
         "unit": "M input tokens",
         "neurons": null
       },
       {
-        "usd": 0.1633,
+        "usd": 0.27,
         "unit": "M output tokens",
         "neurons": null
       }
@@ -337,12 +337,12 @@
     "data_logging": "unknown",
     "paid_version_pricing": [
       {
-        "usd": 0.1,
+        "usd": 0.2,
         "unit": "M input tokens",
         "neurons": null
       },
       {
-        "usd": 0.34,
+        "usd": 0.4,
         "unit": "M output tokens",
         "neurons": null
       }
@@ -898,10 +898,10 @@
     "id": "openrouter/particle-ai/particle-1:free",
     "slug": "particle-ai-particle-1-free",
     "category": "ai-model",
-    "status": "active",
+    "status": "pending_removal",
     "first_seen": "2026-11-13T03:21:07.752Z",
     "last_seen": "2026-12-10T03:20:48.208Z",
-    "missing_since": null,
+    "missing_since": "2026-12-10T09:20:58.263Z",
     "removed_at": null,
     "fingerprint": "556f9f68f143fb22"
   },
