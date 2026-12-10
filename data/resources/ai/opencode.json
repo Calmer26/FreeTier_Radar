@@ -56,7 +56,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-10-04T06:23:15.389Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "31cc0e8ba2971497"
@@ -180,7 +180,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-10-15T09:20:35.591Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "392b8f94c0f4687c"
@@ -271,12 +271,43 @@
     "id": "opencode/flint-40b-free",
     "slug": "flint-40b-free",
     "category": "ai-model",
-    "status": "active",
+    "status": "pending_removal",
     "first_seen": "2026-10-21T21:20:56.710Z",
     "last_seen": "2026-12-09T03:20:45.747Z",
-    "missing_since": null,
+    "missing_since": "2026-12-10T03:20:48.208Z",
     "removed_at": null,
     "fingerprint": "f332262a87ace4cf"
+  },
+  {
+    "provider": "opencode",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "unknown",
+    "usage_terms": "unknown",
+    "rate_limits": {
+      "note": "Free-tier limits aren't published; the free models rotate.",
+      "source": "https://opencode.ai/docs/zen/"
+    },
+    "card_required": "no",
+    "account_required": "unknown",
+    "licence": null,
+    "data_logging": "may-train",
+    "model_id": "flint-v1.1-free",
+    "name": "flint-v1.1-free",
+    "url": "https://opencode.ai/docs/zen/",
+    "price_type": "trial-credit",
+    "context_length": null,
+    "input_modalities": null,
+    "tool_calling": null,
+    "id": "opencode/flint-v1.1-free",
+    "slug": "flint-v1-1-free",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-10T03:20:48.208Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "3687934e53a74c71"
   },
   {
     "provider": "opencode",
@@ -335,7 +366,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-11-16T09:21:17.454Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "90350366a0a92f5d"
@@ -366,7 +397,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-11-07T03:20:30.574Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "24af31b8bac29317"
@@ -614,7 +645,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-10-04T06:23:15.389Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "1a6c5f4b80e0cef8"
@@ -676,7 +707,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-12-08T21:20:44.601Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "47a41b7d60b9d98a"
@@ -800,7 +831,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-10-04T06:23:15.389Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "cd060f67faddf185"
@@ -831,7 +862,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-10-15T15:20:40.166Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "72706eb1be985cb5"
@@ -924,7 +955,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-11-26T03:20:33.519Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "4ef732db64583b9d"
@@ -1017,7 +1048,7 @@
     "category": "ai-model",
     "status": "active",
     "first_seen": "2026-12-04T21:20:29.709Z",
-    "last_seen": "2026-12-09T03:20:45.747Z",
+    "last_seen": "2026-12-10T03:20:48.208Z",
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "19abad632f49f402"
