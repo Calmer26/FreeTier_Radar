@@ -11,11 +11,11 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_170 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_171 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (136)
+### Chat (137)
 
 #### OpenRouter
 
@@ -120,6 +120,7 @@ _170 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [cloudflare/clairic](https://freetier-radar.marcelkanters.workers.dev/models/cloudflare/cf-cloudflare-clairic/) | `@cf/cloudflare/clairic` | 66k | no | 🔴 |  |
 | [cloudflare/clairic-flash](https://freetier-radar.marcelkanters.workers.dev/models/cloudflare/cf-cloudflare-clairic-flash/) | `@cf/cloudflare/clairic-flash` | 66k | no | 🔴 |  |
 | [cloudflare/clef](https://freetier-radar.marcelkanters.workers.dev/models/cloudflare/cf-cloudflare-clef/) | `@cf/cloudflare/clef` | 66k | no | 🔴 |  |
+| [cloudflare/clef-2](https://freetier-radar.marcelkanters.workers.dev/models/cloudflare/cf-cloudflare-clef-2/) | `@cf/cloudflare/clef-2` | 66k | no | – |  |
 | [cloudflare/clef-flash](https://freetier-radar.marcelkanters.workers.dev/models/cloudflare/cf-cloudflare-clef-flash/) | `@cf/cloudflare/clef-flash` | 25k | no | 🔴 |  |
 | [cloudflare/clef-omni](https://freetier-radar.marcelkanters.workers.dev/models/cloudflare/cf-cloudflare-clef-omni/) | `@cf/cloudflare/clef-omni` | 66k | no | 🔴 |  |
 | [daily-co/phonellm-mini-alpha-2](https://freetier-radar.marcelkanters.workers.dev/models/cloudflare/cf-daily-co-phonellm-mini-alpha-2/) | `@cf/daily-co/phonellm-mini-alpha-2` | 262k | yes | 🟢 | 🤖 |
