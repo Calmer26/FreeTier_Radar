@@ -13,6 +13,40 @@
     "card_required": "no",
     "account_required": "no",
     "licence": null,
+    "data_logging": "none-stated",
+    "model_id": "~z-ai/glm-latest:free",
+    "name": "Z.ai: GLM Latest (free)",
+    "url": "https://kilo.ai/models",
+    "price_type": "free",
+    "context_length": 1048576,
+    "input_modalities": [
+      "text"
+    ],
+    "tool_calling": true,
+    "id": "kilo/~z-ai/glm-latest:free",
+    "slug": "z-ai-glm-latest-free",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-14T15:20:29.601Z",
+    "last_seen": "2026-12-14T15:20:29.601Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "6c2463854d14526c"
+  },
+  {
+    "provider": "kilo",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "unknown",
+    "rate_limits": {
+      "rph": 200,
+      "note": "Anonymous access: 200 requests per hour per IP address, across all free models.",
+      "source": "https://kilo.ai/docs/gateway/authentication"
+    },
+    "card_required": "no",
+    "account_required": "no",
+    "licence": null,
     "data_logging": "may-train",
     "model_id": "apodex/apodex-1.1-mini:free",
     "name": "Apodex: Apodex 1.1 Mini (free)",
@@ -1376,6 +1410,40 @@
     "account_required": "no",
     "licence": null,
     "data_logging": "may-train",
+    "model_id": "upstage/solar-mini-4-5-free",
+    "name": "Upstage: Solar Mini 4.5 (free)",
+    "url": "https://kilo.ai/models",
+    "price_type": "free",
+    "context_length": 524288,
+    "input_modalities": [
+      "text"
+    ],
+    "tool_calling": true,
+    "id": "kilo/upstage/solar-mini-4-5-free",
+    "slug": "upstage-solar-mini-4-5-free",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-14T15:20:29.601Z",
+    "last_seen": "2026-12-14T15:20:29.601Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "898c7bd042bfa7e2"
+  },
+  {
+    "provider": "kilo",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "unknown",
+    "rate_limits": {
+      "rph": 200,
+      "note": "Anonymous access: 200 requests per hour per IP address, across all free models.",
+      "source": "https://kilo.ai/docs/gateway/authentication"
+    },
+    "card_required": "no",
+    "account_required": "no",
+    "licence": null,
+    "data_logging": "may-train",
     "model_id": "xingchen-agi/xing4.0-29b-a4b:free",
     "name": "XingChen: Xing4.0 29B A4B (free)",
     "url": "https://kilo.ai/models",
@@ -1394,5 +1462,39 @@
     "missing_since": null,
     "removed_at": "2026-11-04T15:20:39.242Z",
     "fingerprint": "df83e8252ae1943f"
+  },
+  {
+    "provider": "kilo",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "unknown",
+    "rate_limits": {
+      "rph": 200,
+      "note": "Anonymous access: 200 requests per hour per IP address, across all free models.",
+      "source": "https://kilo.ai/docs/gateway/authentication"
+    },
+    "card_required": "no",
+    "account_required": "no",
+    "licence": null,
+    "data_logging": "may-train",
+    "model_id": "z-ai/glm-5.3:free",
+    "name": "Z.ai: GLM 5.3 (free)",
+    "url": "https://kilo.ai/models",
+    "price_type": "free",
+    "context_length": 1048576,
+    "input_modalities": [
+      "text"
+    ],
+    "tool_calling": true,
+    "id": "kilo/z-ai/glm-5.3:free",
+    "slug": "z-ai-glm-5-3-free",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-14T15:20:29.601Z",
+    "last_seen": "2026-12-14T15:20:29.601Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "36d1b131e7a9a852"
   }
 ]
