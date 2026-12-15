@@ -335,12 +335,12 @@
     "data_logging": "unknown",
     "paid_version_pricing": [
       {
-        "usd": 0.09,
+        "usd": 0.0765,
         "unit": "M input tokens",
         "neurons": null
       },
       {
-        "usd": 0.27,
+        "usd": 0.2295,
         "unit": "M output tokens",
         "neurons": null
       }
@@ -1166,6 +1166,42 @@
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "70b4ccaf2d0baa28"
+  },
+  {
+    "provider": "openrouter",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "production-ok",
+    "rate_limits": {
+      "rpm": 20,
+      "rpd": 50,
+      "note": "Shared across all free models. 1,000 requests/day after a one-time purchase of 10 credits.",
+      "source": "https://openrouter.ai/docs/faq"
+    },
+    "card_required": "no",
+    "account_required": "yes",
+    "licence": null,
+    "data_logging": "unknown",
+    "model_id": "scaledown/toolcall-fast:free",
+    "name": "ScaleDown: Toolcall Fast (free)",
+    "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+    "price_type": "free",
+    "context_length": 100000,
+    "input_modalities": [
+      "text"
+    ],
+    "tool_calling": true,
+    "paid_version_pricing": null,
+    "id": "openrouter/scaledown/toolcall-fast:free",
+    "slug": "scaledown-toolcall-fast-free",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-15T21:20:28.331Z",
+    "last_seen": "2026-12-15T21:20:28.331Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "8f4efe80a1e1abf8"
   },
   {
     "provider": "openrouter",
