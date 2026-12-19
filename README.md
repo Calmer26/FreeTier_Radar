@@ -11,11 +11,11 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_180 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_178 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (146)
+### Chat (144)
 
 #### OpenRouter
 
@@ -101,8 +101,6 @@ _180 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [ScaleDown: Toolcall (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/scaledown-toolcall-free/) | `scaledown/toolcall:free` | 1M | yes | 🔴 |  |
 | [ScaleDown: Toolcall Fast (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/scaledown-toolcall-fast-free/) | `scaledown/toolcall-fast:free` | 100k | yes | 🔴 |  |
 | [Upstage: Solar Mini 4.5 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/upstage-solar-mini-4-5-free/) | `upstage/solar-mini-4-5-free` | 524k | yes | 🟢 | 🤖 |
-| [Z.ai: GLM 5.3 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/z-ai-glm-5-3-free/) | `z-ai/glm-5.3:free` | 1M | yes | 🔴 |  |
-| [Z.ai: GLM Latest (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/z-ai-glm-latest-free/) | `~z-ai/glm-latest:free` | 1M | yes | 🔴 |  |
 
 #### LLM7.io ⚠ evaluation only
 
