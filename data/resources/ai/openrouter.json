@@ -1048,6 +1048,53 @@
   },
   {
     "provider": "openrouter",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "production-ok",
+    "rate_limits": {
+      "rpm": 20,
+      "rpd": 50,
+      "note": "Shared across all free models. 1,000 requests/day after a one-time purchase of 10 credits.",
+      "source": "https://openrouter.ai/docs/faq"
+    },
+    "card_required": "no",
+    "account_required": "yes",
+    "licence": null,
+    "data_logging": "unknown",
+    "model_id": "prime-intellect/intellect-4:free",
+    "name": "Prime Intellect: INTELLECT-4 (free)",
+    "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+    "price_type": "free",
+    "context_length": 1048576,
+    "input_modalities": [
+      "text"
+    ],
+    "tool_calling": true,
+    "paid_version_pricing": [
+      {
+        "usd": 0.1,
+        "unit": "M input tokens",
+        "neurons": null
+      },
+      {
+        "usd": 0.4,
+        "unit": "M output tokens",
+        "neurons": null
+      }
+    ],
+    "id": "openrouter/prime-intellect/intellect-4:free",
+    "slug": "prime-intellect-intellect-4-free",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-19T09:20:30.692Z",
+    "last_seen": "2026-12-19T09:20:30.692Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "b617a619c9dda926"
+  },
+  {
+    "provider": "openrouter",
     "limit_scope": "shared",
     "usage_terms": "production-ok",
     "rate_limits": {
