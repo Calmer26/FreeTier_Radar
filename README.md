@@ -11,11 +11,11 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_178 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_179 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (144)
+### Chat (145)
 
 #### OpenRouter
 
@@ -98,6 +98,7 @@ _178 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [Prime Intellect: INTELLECT-4 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/prime-intellect-intellect-4-free/) | `prime-intellect/intellect-4:free` | 1M | yes | 🟢 |  |
 | [Recursive: Flint 1.1 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/recursive-flint-v1-1-free/) | `recursive/flint-v1.1:free` | 262k | yes | 🟢 | 🤖 |
 | [Recursive: Flint Latest (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/recursive-flint-latest-free/) | `~recursive/flint-latest:free` | 262k | yes | 🟢 | 🤖 |
+| [Reflection: Beam 1.0 Contributor](https://freetier-radar.marcelkanters.workers.dev/models/kilo/reflection-beam-contributor/) | `reflection/beam-contributor` | 1M | yes | – |  |
 | [ScaleDown: Toolcall (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/scaledown-toolcall-free/) | `scaledown/toolcall:free` | 1M | yes | 🔴 |  |
 | [ScaleDown: Toolcall Fast (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/scaledown-toolcall-fast-free/) | `scaledown/toolcall-fast:free` | 100k | yes | 🔴 |  |
 | [Upstage: Solar Mini 4.5 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/upstage-solar-mini-4-5-free/) | `upstage/solar-mini-4-5-free` | 524k | yes | 🟢 | 🤖 |
