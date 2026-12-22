@@ -335,12 +335,12 @@
     "data_logging": "unknown",
     "paid_version_pricing": [
       {
-        "usd": 0.075,
+        "usd": 0.0638,
         "unit": "M input tokens",
         "neurons": null
       },
       {
-        "usd": 0.225,
+        "usd": 0.1913,
         "unit": "M output tokens",
         "neurons": null
       }
@@ -1243,10 +1243,10 @@
     "id": "openrouter/scaledown/toolcall-fast:free",
     "slug": "scaledown-toolcall-fast-free",
     "category": "ai-model",
-    "status": "active",
+    "status": "pending_removal",
     "first_seen": "2026-12-15T21:20:28.331Z",
     "last_seen": "2026-12-22T03:20:33.761Z",
-    "missing_since": null,
+    "missing_since": "2026-12-22T21:20:32.585Z",
     "removed_at": null,
     "fingerprint": "8f4efe80a1e1abf8"
   },
