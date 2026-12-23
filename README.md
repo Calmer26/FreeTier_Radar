@@ -11,11 +11,11 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_181 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_179 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (147)
+### Chat (145)
 
 #### OpenRouter
 
@@ -33,7 +33,6 @@ _181 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [Recursive: Flint 1.1 (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/recursive-flint-v1-1-free/) | `recursive/flint-v1.1:free` | 262k | yes | 🟢 | 🤖 |
 | [Recursive: Flint Latest (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/recursive-flint-latest-free/) | `~recursive/flint-latest:free` | 262k | yes | 🟢 | 🤖 |
 | [ScaleDown: Toolcall (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/scaledown-toolcall-free/) | `scaledown/toolcall:free` | 1M | yes | 🔴 |  |
-| [ScaleDown: Toolcall Fast (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/scaledown-toolcall-fast-free/) | `scaledown/toolcall-fast:free` | 100k | yes | 🔴 |  |
 | [Z.ai: GLM 5.3 (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/z-ai-glm-5-3-free/) | `z-ai/glm-5.3:free` | 1M | yes | 🟢 |  |
 | [Z.ai: GLM Latest (free)](https://freetier-radar.marcelkanters.workers.dev/models/openrouter/z-ai-glm-latest-free/) | `~z-ai/glm-latest:free` | 1M | yes | 🟢 |  |
 
@@ -102,7 +101,6 @@ _181 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [Recursive: Flint Latest (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/recursive-flint-latest-free/) | `~recursive/flint-latest:free` | 262k | yes | 🟢 | 🤖 |
 | [Reflection: Beam 1.0 Contributor](https://freetier-radar.marcelkanters.workers.dev/models/kilo/reflection-beam-contributor/) | `reflection/beam-contributor` | 1M | yes | 🟢 |  |
 | [ScaleDown: Toolcall (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/scaledown-toolcall-free/) | `scaledown/toolcall:free` | 1M | yes | 🔴 |  |
-| [ScaleDown: Toolcall Fast (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/scaledown-toolcall-fast-free/) | `scaledown/toolcall-fast:free` | 100k | yes | 🔴 |  |
 | [Upstage: Solar Mini 4.5 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/upstage-solar-mini-4-5-free/) | `upstage/solar-mini-4-5-free` | 524k | yes | 🟢 | 🤖 |
 
 #### LLM7.io ⚠ evaluation only
