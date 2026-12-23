@@ -11,11 +11,11 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_179 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_180 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (145)
+### Chat (146)
 
 #### OpenRouter
 
@@ -181,6 +181,7 @@ _179 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [muse-spark-open](https://freetier-radar.marcelkanters.workers.dev/models/ollama/muse-spark-open/) | `muse-spark-open` | unknown | ? | 🔴 |  |
 | [nemotron-3-super](https://freetier-radar.marcelkanters.workers.dev/models/ollama/nemotron-3-super/) | `nemotron-3-super` | unknown | ? | 🔴 |  |
 | [nemotron-3-ultra](https://freetier-radar.marcelkanters.workers.dev/models/ollama/nemotron-3-ultra/) | `nemotron-3-ultra` | unknown | ? | 🔴 |  |
+| [nemotron-3.5-super](https://freetier-radar.marcelkanters.workers.dev/models/ollama/nemotron-3-5-super/) | `nemotron-3.5-super` | unknown | ? | – |  |
 
 #### Cohere (trial key)
 

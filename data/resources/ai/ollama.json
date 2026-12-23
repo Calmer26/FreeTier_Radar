@@ -1054,5 +1054,38 @@
     "missing_since": null,
     "removed_at": null,
     "fingerprint": "5e3f0ce7ff2ae808"
+  },
+  {
+    "provider": "ollama",
+    "kind": "chat",
+    "listed_by": "api",
+    "limit_scope": "shared",
+    "usage_terms": "unknown",
+    "rate_limits": {
+      "note": "A starter amount of usage per month (not published as a number), reset monthly from signup; 1 concurrent request.",
+      "source": "https://ollama.com/pricing"
+    },
+    "card_required": "unknown",
+    "account_required": "yes",
+    "licence": null,
+    "data_logging": "not-used",
+    "model_id": "nemotron-3.5-super",
+    "name": "nemotron-3.5-super",
+    "url": "https://ollama.com/library/nemotron-3.5-super",
+    "price_type": "free",
+    "context_length": null,
+    "input_modalities": [
+      "text"
+    ],
+    "tool_calling": null,
+    "id": "ollama/nemotron-3.5-super",
+    "slug": "nemotron-3-5-super",
+    "category": "ai-model",
+    "status": "active",
+    "first_seen": "2026-12-23T21:20:55.772Z",
+    "last_seen": "2026-12-23T21:20:55.772Z",
+    "missing_since": null,
+    "removed_at": null,
+    "fingerprint": "7f3bd72f557f95a2"
   }
 ]
