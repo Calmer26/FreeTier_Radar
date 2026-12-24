@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-23T18:10:33.300Z",
+  "updated_at": "2026-12-24T06:10:49.959Z",
   "results": {
     "cloudflare/@cf/aisingapore/gemma-sea-lion-v4-27b-it": [
-      {
-        "at": "2026-11-23T06:10:47.479Z",
-        "status": "responded",
-        "latency_ms": 738
-      },
-      {
-        "at": "2026-11-23T18:10:54.684Z",
-        "status": "responded",
-        "latency_ms": 469
-      },
       {
         "at": "2026-11-24T06:10:57.884Z",
         "status": "responded",
@@ -306,14 +296,14 @@
         "at": "2026-12-23T18:10:33.339Z",
         "status": "responded",
         "latency_ms": 433
+      },
+      {
+        "at": "2026-12-24T06:10:49.987Z",
+        "status": "responded",
+        "latency_ms": 396
       }
     ],
     "cloudflare/@cf/black-forest-labs/flux-1-schnell": [
-      {
-        "at": "2026-11-23T06:10:51.365Z",
-        "status": "responded",
-        "latency_ms": 2093
-      },
       {
         "at": "2026-11-30T06:10:50.926Z",
         "status": "responded",
@@ -337,11 +327,6 @@
     ],
     "cloudflare/@cf/black-forest-labs/flux-2-dev": [
       {
-        "at": "2026-11-23T06:10:54.458Z",
-        "status": "responded",
-        "latency_ms": 6767
-      },
-      {
         "at": "2026-11-30T06:10:53.195Z",
         "status": "responded",
         "latency_ms": 6687
@@ -363,11 +348,6 @@
       }
     ],
     "cloudflare/@cf/black-forest-labs/flux-2-klein-4b": [
-      {
-        "at": "2026-11-23T06:11:02.226Z",
-        "status": "responded",
-        "latency_ms": 3706
-      },
       {
         "at": "2026-11-30T06:11:00.883Z",
         "status": "responded",
@@ -391,11 +371,6 @@
     ],
     "cloudflare/@cf/black-forest-labs/flux-2-klein-9b": [
       {
-        "at": "2026-11-23T06:11:06.933Z",
-        "status": "responded",
-        "latency_ms": 4118
-      },
-      {
         "at": "2026-11-30T06:11:05.585Z",
         "status": "responded",
         "latency_ms": 3438
@@ -417,16 +392,6 @@
       }
     ],
     "cloudflare/@cf/cloudflare/clairic": [
-      {
-        "at": "2026-11-23T06:11:12.052Z",
-        "status": "error",
-        "latency_ms": 48
-      },
-      {
-        "at": "2026-11-23T18:10:56.153Z",
-        "status": "error",
-        "latency_ms": 113
-      },
       {
         "at": "2026-11-24T06:11:01.929Z",
         "status": "error",
@@ -726,19 +691,14 @@
         "at": "2026-12-23T18:10:34.773Z",
         "status": "error",
         "latency_ms": 134
+      },
+      {
+        "at": "2026-12-24T06:10:53.333Z",
+        "status": "error",
+        "latency_ms": 50
       }
     ],
     "cloudflare/@cf/cloudflare/clairic-flash": [
-      {
-        "at": "2026-11-23T06:11:13.099Z",
-        "status": "error",
-        "latency_ms": 138
-      },
-      {
-        "at": "2026-11-23T18:10:57.266Z",
-        "status": "error",
-        "latency_ms": 47
-      },
       {
         "at": "2026-11-24T06:11:02.983Z",
         "status": "error",
@@ -1038,19 +998,14 @@
         "at": "2026-12-23T18:10:35.908Z",
         "status": "error",
         "latency_ms": 51
+      },
+      {
+        "at": "2026-12-24T06:10:54.384Z",
+        "status": "error",
+        "latency_ms": 53
       }
     ],
     "cloudflare/@cf/cloudflare/clef": [
-      {
-        "at": "2026-11-23T06:11:14.238Z",
-        "status": "error",
-        "latency_ms": 45
-      },
-      {
-        "at": "2026-11-23T18:10:58.313Z",
-        "status": "error",
-        "latency_ms": 95
-      },
       {
         "at": "2026-11-24T06:11:04.061Z",
         "status": "error",
@@ -1350,6 +1305,11 @@
         "at": "2026-12-23T18:10:36.960Z",
         "status": "error",
         "latency_ms": 48
+      },
+      {
+        "at": "2026-12-24T06:10:55.438Z",
+        "status": "error",
+        "latency_ms": 45
       }
     ],
     "cloudflare/@cf/cloudflare/clef-2": [
@@ -1472,19 +1432,14 @@
         "at": "2026-12-23T18:10:38.009Z",
         "status": "error",
         "latency_ms": 43
+      },
+      {
+        "at": "2026-12-24T06:10:56.484Z",
+        "status": "error",
+        "latency_ms": 250
       }
     ],
     "cloudflare/@cf/cloudflare/clef-flash": [
-      {
-        "at": "2026-11-23T06:11:15.283Z",
-        "status": "error",
-        "latency_ms": 67
-      },
-      {
-        "at": "2026-11-23T18:10:59.408Z",
-        "status": "error",
-        "latency_ms": 72
-      },
       {
         "at": "2026-11-24T06:11:05.115Z",
         "status": "error",
@@ -1784,19 +1739,14 @@
         "at": "2026-12-23T18:10:39.052Z",
         "status": "error",
         "latency_ms": 32
+      },
+      {
+        "at": "2026-12-24T06:10:57.734Z",
+        "status": "error",
+        "latency_ms": 45
       }
     ],
     "cloudflare/@cf/cloudflare/clef-omni": [
-      {
-        "at": "2026-11-23T06:11:16.351Z",
-        "status": "error",
-        "latency_ms": 59
-      },
-      {
-        "at": "2026-11-23T18:11:00.480Z",
-        "status": "error",
-        "latency_ms": 52
-      },
       {
         "at": "2026-11-24T06:11:06.165Z",
         "status": "error",
@@ -2096,19 +2046,14 @@
         "at": "2026-12-23T18:10:40.085Z",
         "status": "error",
         "latency_ms": 39
+      },
+      {
+        "at": "2026-12-24T06:10:58.779Z",
+        "status": "error",
+        "latency_ms": 83
       }
     ],
     "cloudflare/@cf/daily-co/phonellm-mini-alpha-2": [
-      {
-        "at": "2026-11-23T06:11:17.411Z",
-        "status": "responded",
-        "latency_ms": 195
-      },
-      {
-        "at": "2026-11-23T18:11:01.531Z",
-        "status": "responded",
-        "latency_ms": 266
-      },
       {
         "at": "2026-11-24T06:11:07.236Z",
         "status": "responded",
@@ -2403,19 +2348,14 @@
         "at": "2026-12-23T18:10:41.123Z",
         "status": "responded",
         "latency_ms": 159
+      },
+      {
+        "at": "2026-12-24T06:10:59.862Z",
+        "status": "responded",
+        "latency_ms": 155
       }
     ],
     "cloudflare/@cf/ibm-granite/granite-4.0-h-micro": [
-      {
-        "at": "2026-11-23T06:11:22.824Z",
-        "status": "responded",
-        "latency_ms": 533
-      },
-      {
-        "at": "2026-11-23T18:11:02.797Z",
-        "status": "responded",
-        "latency_ms": 669
-      },
       {
         "at": "2026-11-24T06:11:12.387Z",
         "status": "responded",
@@ -2710,14 +2650,14 @@
         "at": "2026-12-23T18:10:42.283Z",
         "status": "responded",
         "latency_ms": 506
+      },
+      {
+        "at": "2026-12-24T06:11:04.986Z",
+        "status": "responded",
+        "latency_ms": 882
       }
     ],
     "cloudflare/@cf/leonardo/lucid-origin": [
-      {
-        "at": "2026-11-23T06:11:30.710Z",
-        "status": "responded",
-        "latency_ms": 1793
-      },
       {
         "at": "2026-11-30T06:11:29.829Z",
         "status": "responded",
@@ -2741,11 +2681,6 @@
     ],
     "cloudflare/@cf/leonardo/phoenix-1.0": [
       {
-        "at": "2026-11-23T06:11:33.502Z",
-        "status": "responded",
-        "latency_ms": 3360
-      },
-      {
         "at": "2026-11-30T06:11:32.186Z",
         "status": "responded",
         "latency_ms": 4907
@@ -2767,16 +2702,6 @@
       }
     ],
     "cloudflare/@cf/meta/llama-3.2-11b-vision-instruct": [
-      {
-        "at": "2026-11-23T06:11:37.862Z",
-        "status": "responded",
-        "latency_ms": 480
-      },
-      {
-        "at": "2026-11-23T18:11:04.466Z",
-        "status": "responded",
-        "latency_ms": 522
-      },
       {
         "at": "2026-11-24T06:11:21.555Z",
         "status": "responded",
@@ -3071,19 +2996,14 @@
         "at": "2026-12-23T18:10:43.789Z",
         "status": "responded",
         "latency_ms": 397
+      },
+      {
+        "at": "2026-12-24T06:11:14.590Z",
+        "status": "responded",
+        "latency_ms": 425
       }
     ],
     "cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct": [
-      {
-        "at": "2026-11-23T06:11:42.423Z",
-        "status": "responded",
-        "latency_ms": 419
-      },
-      {
-        "at": "2026-11-23T18:11:05.988Z",
-        "status": "responded",
-        "latency_ms": 682
-      },
       {
         "at": "2026-11-24T06:11:25.613Z",
         "status": "responded",
@@ -3378,15 +3298,14 @@
         "at": "2026-12-23T18:10:45.186Z",
         "status": "responded",
         "latency_ms": 300
+      },
+      {
+        "at": "2026-12-24T06:11:18.780Z",
+        "status": "responded",
+        "latency_ms": 267
       }
     ],
     "cloudflare/@cf/openai/whisper": [
-      {
-        "at": "2026-11-23T06:11:50.624Z",
-        "status": "responded",
-        "latency_ms": 2555,
-        "wer": 0
-      },
       {
         "at": "2026-11-24T06:11:32.461Z",
         "status": "responded",
@@ -3566,19 +3485,15 @@
         "status": "responded",
         "latency_ms": 1614,
         "wer": 0
+      },
+      {
+        "at": "2026-12-24T06:11:25.614Z",
+        "status": "responded",
+        "latency_ms": 1571,
+        "wer": 0
       }
     ],
     "cloudflare/@cf/qwen/qwen2.5-coder-32b-instruct": [
-      {
-        "at": "2026-11-23T06:11:54.179Z",
-        "status": "responded",
-        "latency_ms": 197
-      },
-      {
-        "at": "2026-11-23T18:11:07.670Z",
-        "status": "responded",
-        "latency_ms": 136
-      },
       {
         "at": "2026-11-24T06:11:36.366Z",
         "status": "responded",
@@ -3873,19 +3788,14 @@
         "at": "2026-12-23T18:10:46.486Z",
         "status": "responded",
         "latency_ms": 222
+      },
+      {
+        "at": "2026-12-24T06:11:28.185Z",
+        "status": "responded",
+        "latency_ms": 228
       }
     ],
     "cloudflare/@cf/swiss-ai/apertus-v1.5-8b": [
-      {
-        "at": "2026-11-23T06:11:58.333Z",
-        "status": "error",
-        "latency_ms": 117
-      },
-      {
-        "at": "2026-11-23T18:11:08.805Z",
-        "status": "error",
-        "latency_ms": 97
-      },
       {
         "at": "2026-11-24T06:11:40.406Z",
         "status": "error",
@@ -4180,19 +4090,14 @@
         "at": "2026-12-23T18:10:47.709Z",
         "status": "error",
         "latency_ms": 96
+      },
+      {
+        "at": "2026-12-24T06:11:32.400Z",
+        "status": "error",
+        "latency_ms": 107
       }
     ],
     "cloudflare/@cf/utter-project/eurollm-9b-it": [
-      {
-        "at": "2026-11-23T06:11:59.451Z",
-        "status": "error",
-        "latency_ms": 120
-      },
-      {
-        "at": "2026-11-23T18:11:09.902Z",
-        "status": "error",
-        "latency_ms": 137
-      },
       {
         "at": "2026-11-24T06:11:41.505Z",
         "status": "error",
@@ -4487,19 +4392,14 @@
         "at": "2026-12-23T18:10:48.805Z",
         "status": "error",
         "latency_ms": 181
+      },
+      {
+        "at": "2026-12-24T06:11:33.507Z",
+        "status": "error",
+        "latency_ms": 260
       }
     ],
     "cloudflare/@cf/zai-org/glm-4.7-flash": [
-      {
-        "at": "2026-11-23T06:12:00.571Z",
-        "status": "responded",
-        "latency_ms": 518
-      },
-      {
-        "at": "2026-11-23T18:11:11.039Z",
-        "status": "responded",
-        "latency_ms": 624
-      },
       {
         "at": "2026-11-24T06:11:42.691Z",
         "status": "responded",
@@ -4794,14 +4694,14 @@
         "at": "2026-12-23T18:10:49.987Z",
         "status": "responded",
         "latency_ms": 462
+      },
+      {
+        "at": "2026-12-24T06:11:34.767Z",
+        "status": "responded",
+        "latency_ms": 396
       }
     ],
     "cohere/c4ai-aya-expanse-32b": [
-      {
-        "at": "2026-11-23T06:10:47.481Z",
-        "status": "responded",
-        "latency_ms": 452
-      },
       {
         "at": "2026-11-24T06:10:57.887Z",
         "status": "responded",
@@ -4951,14 +4851,14 @@
         "at": "2026-12-23T06:10:33.929Z",
         "status": "responded",
         "latency_ms": 478
+      },
+      {
+        "at": "2026-12-24T06:10:49.989Z",
+        "status": "responded",
+        "latency_ms": 324
       }
     ],
     "cohere/c4ai-aya-vision-32b": [
-      {
-        "at": "2026-11-23T06:10:51.433Z",
-        "status": "responded",
-        "latency_ms": 192
-      },
       {
         "at": "2026-11-24T06:11:01.865Z",
         "status": "responded",
@@ -5108,15 +5008,14 @@
         "at": "2026-12-23T06:10:37.908Z",
         "status": "responded",
         "latency_ms": 167
+      },
+      {
+        "at": "2026-12-24T06:10:53.813Z",
+        "status": "responded",
+        "latency_ms": 181
       }
     ],
     "cohere/cohere-transcribe-03-2026": [
-      {
-        "at": "2026-11-23T06:10:55.125Z",
-        "status": "responded",
-        "latency_ms": 367,
-        "wer": 0
-      },
       {
         "at": "2026-11-24T06:11:05.546Z",
         "status": "error",
@@ -5295,6 +5194,12 @@
         "status": "responded",
         "latency_ms": 511,
         "wer": 0
+      },
+      {
+        "at": "2026-12-24T06:11:04.634Z",
+        "status": "responded",
+        "latency_ms": 845,
+        "wer": 0
       }
     ],
     "cohere/cohere-transcribe-2.0": [
@@ -5398,6 +5303,12 @@
         "at": "2026-12-23T06:10:45.586Z",
         "status": "responded",
         "latency_ms": 488,
+        "wer": 0
+      },
+      {
+        "at": "2026-12-24T06:11:08.978Z",
+        "status": "responded",
+        "latency_ms": 691,
         "wer": 0
       }
     ],
@@ -5503,14 +5414,15 @@
         "status": "responded",
         "latency_ms": 313,
         "wer": 0
+      },
+      {
+        "at": "2026-12-24T06:11:13.170Z",
+        "status": "responded",
+        "latency_ms": 312,
+        "wer": 0
       }
     ],
     "cohere/command-a-03-2025": [
-      {
-        "at": "2026-11-23T06:10:58.991Z",
-        "status": "responded",
-        "latency_ms": 171
-      },
       {
         "at": "2026-11-24T06:11:12.139Z",
         "status": "responded",
@@ -5660,14 +5572,14 @@
         "at": "2026-12-23T06:10:53.387Z",
         "status": "responded",
         "latency_ms": 201
+      },
+      {
+        "at": "2026-12-24T06:11:16.981Z",
+        "status": "responded",
+        "latency_ms": 201
       }
     ],
     "cohere/command-a-plus-05-2026": [
-      {
-        "at": "2026-11-23T06:11:19.678Z",
-        "status": "responded",
-        "latency_ms": 178
-      },
       {
         "at": "2026-11-24T06:11:19.985Z",
         "status": "responded",
@@ -5817,14 +5729,14 @@
         "at": "2026-12-23T06:11:06.769Z",
         "status": "responded",
         "latency_ms": 280
+      },
+      {
+        "at": "2026-12-24T06:11:24.844Z",
+        "status": "responded",
+        "latency_ms": 199
       }
     ],
     "cohere/command-a-reasoning-08-2025": [
-      {
-        "at": "2026-11-23T06:11:27.345Z",
-        "status": "responded",
-        "latency_ms": 259
-      },
       {
         "at": "2026-11-24T06:11:27.856Z",
         "status": "responded",
@@ -5974,14 +5886,14 @@
         "at": "2026-12-23T06:11:14.918Z",
         "status": "responded",
         "latency_ms": 1481
+      },
+      {
+        "at": "2026-12-24T06:11:33.903Z",
+        "status": "responded",
+        "latency_ms": 270
       }
     ],
     "cohere/command-a-vision-07-2025": [
-      {
-        "at": "2026-11-23T06:11:35.702Z",
-        "status": "responded",
-        "latency_ms": 154
-      },
       {
         "at": "2026-11-24T06:11:38.407Z",
         "status": "responded",
@@ -6131,14 +6043,14 @@
         "at": "2026-12-23T06:11:29.789Z",
         "status": "responded",
         "latency_ms": 164
+      },
+      {
+        "at": "2026-12-24T06:11:43.016Z",
+        "status": "responded",
+        "latency_ms": 168
       }
     ],
     "cohere/command-r-08-2024": [
-      {
-        "at": "2026-11-23T06:11:44.107Z",
-        "status": "responded",
-        "latency_ms": 244
-      },
       {
         "at": "2026-11-24T06:11:42.068Z",
         "status": "responded",
@@ -6288,14 +6200,14 @@
         "at": "2026-12-23T06:11:33.454Z",
         "status": "responded",
         "latency_ms": 953
+      },
+      {
+        "at": "2026-12-24T06:11:46.684Z",
+        "status": "responded",
+        "latency_ms": 834
       }
     ],
     "cohere/command-r-plus-08-2024": [
-      {
-        "at": "2026-11-23T06:11:52.961Z",
-        "status": "responded",
-        "latency_ms": 600
-      },
       {
         "at": "2026-11-24T06:11:53.887Z",
         "status": "responded",
@@ -6445,14 +6357,14 @@
         "at": "2026-12-23T06:11:47.530Z",
         "status": "responded",
         "latency_ms": 147
+      },
+      {
+        "at": "2026-12-24T06:12:11.016Z",
+        "status": "responded",
+        "latency_ms": 1076
       }
     ],
     "cohere/command-r7b-12-2024": [
-      {
-        "at": "2026-11-23T06:12:02.354Z",
-        "status": "responded",
-        "latency_ms": 168
-      },
       {
         "at": "2026-11-24T06:12:02.898Z",
         "status": "responded",
@@ -6602,14 +6514,14 @@
         "at": "2026-12-23T06:11:56.191Z",
         "status": "responded",
         "latency_ms": 344
+      },
+      {
+        "at": "2026-12-24T06:12:35.251Z",
+        "status": "responded",
+        "latency_ms": 180
       }
     ],
     "cohere/north-mini-code-1.0": [
-      {
-        "at": "2026-11-23T06:12:10.328Z",
-        "status": "responded",
-        "latency_ms": 163
-      },
       {
         "at": "2026-11-24T06:12:10.761Z",
         "status": "responded",
@@ -6759,14 +6671,14 @@
         "at": "2026-12-23T06:12:04.065Z",
         "status": "responded",
         "latency_ms": 163
+      },
+      {
+        "at": "2026-12-24T06:12:52.031Z",
+        "status": "responded",
+        "latency_ms": 163
       }
     ],
     "elevenlabs/eleven_flash_v2": [
-      {
-        "at": "2026-11-23T06:10:47.481Z",
-        "status": "responded",
-        "latency_ms": 725
-      },
       {
         "at": "2026-11-24T06:10:57.887Z",
         "status": "responded",
@@ -6916,14 +6828,14 @@
         "at": "2026-12-23T06:10:33.929Z",
         "status": "responded",
         "latency_ms": 539
+      },
+      {
+        "at": "2026-12-24T06:10:49.989Z",
+        "status": "responded",
+        "latency_ms": 349
       }
     ],
     "elevenlabs/eleven_flash_v2_5": [
-      {
-        "at": "2026-11-23T06:10:49.707Z",
-        "status": "responded",
-        "latency_ms": 155
-      },
       {
         "at": "2026-11-24T06:10:59.919Z",
         "status": "responded",
@@ -7073,14 +6985,14 @@
         "at": "2026-12-23T06:10:35.968Z",
         "status": "responded",
         "latency_ms": 144
+      },
+      {
+        "at": "2026-12-24T06:10:51.838Z",
+        "status": "responded",
+        "latency_ms": 154
       }
     ],
     "elevenlabs/eleven_multilingual_v2": [
-      {
-        "at": "2026-11-23T06:10:51.363Z",
-        "status": "responded",
-        "latency_ms": 262
-      },
       {
         "at": "2026-11-24T06:11:01.579Z",
         "status": "responded",
@@ -7230,14 +7142,14 @@
         "at": "2026-12-23T06:10:37.613Z",
         "status": "responded",
         "latency_ms": 274
+      },
+      {
+        "at": "2026-12-24T06:10:53.493Z",
+        "status": "responded",
+        "latency_ms": 324
       }
     ],
     "elevenlabs/eleven_turbo_v2": [
-      {
-        "at": "2026-11-23T06:10:53.125Z",
-        "status": "responded",
-        "latency_ms": 186
-      },
       {
         "at": "2026-11-24T06:11:03.398Z",
         "status": "responded",
@@ -7387,14 +7299,14 @@
         "at": "2026-12-23T06:10:39.387Z",
         "status": "responded",
         "latency_ms": 217
+      },
+      {
+        "at": "2026-12-24T06:10:55.318Z",
+        "status": "responded",
+        "latency_ms": 182
       }
     ],
     "elevenlabs/eleven_turbo_v2_5": [
-      {
-        "at": "2026-11-23T06:10:54.811Z",
-        "status": "responded",
-        "latency_ms": 162
-      },
       {
         "at": "2026-11-24T06:11:05.090Z",
         "status": "responded",
@@ -7544,14 +7456,14 @@
         "at": "2026-12-23T06:10:41.105Z",
         "status": "responded",
         "latency_ms": 149
+      },
+      {
+        "at": "2026-12-24T06:10:57.000Z",
+        "status": "responded",
+        "latency_ms": 153
       }
     ],
     "elevenlabs/eleven_v3": [
-      {
-        "at": "2026-11-23T06:10:56.473Z",
-        "status": "responded",
-        "latency_ms": 1096
-      },
       {
         "at": "2026-11-24T06:11:06.752Z",
         "status": "responded",
@@ -7701,14 +7613,14 @@
         "at": "2026-12-23T06:10:42.754Z",
         "status": "responded",
         "latency_ms": 674
+      },
+      {
+        "at": "2026-12-24T06:10:58.655Z",
+        "status": "responded",
+        "latency_ms": 512
       }
     ],
     "elevenlabs/eleven_v3_conversational": [
-      {
-        "at": "2026-11-23T06:10:59.070Z",
-        "status": "responded",
-        "latency_ms": 239
-      },
       {
         "at": "2026-11-24T06:11:09.064Z",
         "status": "responded",
@@ -7858,14 +7770,14 @@
         "at": "2026-12-23T06:10:44.928Z",
         "status": "responded",
         "latency_ms": 472
+      },
+      {
+        "at": "2026-12-24T06:11:00.669Z",
+        "status": "responded",
+        "latency_ms": 360
       }
     ],
     "elevenlabs/eleven_v4": [
-      {
-        "at": "2026-11-23T06:11:00.809Z",
-        "status": "responded",
-        "latency_ms": 700
-      },
       {
         "at": "2026-11-24T06:11:10.882Z",
         "status": "responded",
@@ -8015,14 +7927,14 @@
         "at": "2026-12-23T06:10:46.900Z",
         "status": "responded",
         "latency_ms": 585
+      },
+      {
+        "at": "2026-12-24T06:11:02.528Z",
+        "status": "responded",
+        "latency_ms": 643
       }
     ],
     "elevenlabs/eleven_v4_turbo": [
-      {
-        "at": "2026-11-23T06:11:03.009Z",
-        "status": "responded",
-        "latency_ms": 338
-      },
       {
         "at": "2026-11-24T06:11:12.914Z",
         "status": "responded",
@@ -8172,15 +8084,14 @@
         "at": "2026-12-23T06:10:48.985Z",
         "status": "responded",
         "latency_ms": 267
+      },
+      {
+        "at": "2026-12-24T06:11:04.672Z",
+        "status": "responded",
+        "latency_ms": 285
       }
     ],
     "elevenlabs/scribe_v2": [
-      {
-        "at": "2026-11-23T06:11:04.846Z",
-        "status": "responded",
-        "latency_ms": 491,
-        "wer": 0
-      },
       {
         "at": "2026-11-24T06:11:14.745Z",
         "status": "responded",
@@ -8360,19 +8271,15 @@
         "status": "responded",
         "latency_ms": 382,
         "wer": 0
+      },
+      {
+        "at": "2026-12-24T06:11:06.457Z",
+        "status": "responded",
+        "latency_ms": 413,
+        "wer": 0
       }
     ],
     "google-ai-studio/gemini-2.5-flash": [
-      {
-        "at": "2026-11-23T06:10:47.476Z",
-        "status": "responded",
-        "latency_ms": 666
-      },
-      {
-        "at": "2026-11-23T18:10:54.680Z",
-        "status": "responded",
-        "latency_ms": 544
-      },
       {
         "at": "2026-11-24T06:10:57.880Z",
         "status": "responded",
@@ -8672,19 +8579,14 @@
         "at": "2026-12-23T18:10:33.335Z",
         "status": "responded",
         "latency_ms": 473
+      },
+      {
+        "at": "2026-12-24T06:10:49.985Z",
+        "status": "responded",
+        "latency_ms": 1238
       }
     ],
     "google-ai-studio/gemini-2.5-flash-lite": [
-      {
-        "at": "2026-11-23T06:10:55.038Z",
-        "status": "responded",
-        "latency_ms": 379
-      },
-      {
-        "at": "2026-11-23T18:10:56.224Z",
-        "status": "responded",
-        "latency_ms": 274
-      },
       {
         "at": "2026-11-24T06:11:05.550Z",
         "status": "responded",
@@ -8979,14 +8881,14 @@
         "at": "2026-12-23T18:10:34.809Z",
         "status": "responded",
         "latency_ms": 318
+      },
+      {
+        "at": "2026-12-24T06:11:01.007Z",
+        "status": "responded",
+        "latency_ms": 375
       }
     ],
     "google-ai-studio/gemini-2.5-flash-preview-tts": [
-      {
-        "at": "2026-11-23T06:11:00.178Z",
-        "status": "responded",
-        "latency_ms": 1472
-      },
       {
         "at": "2026-11-24T06:11:13.465Z",
         "status": "responded",
@@ -9136,19 +9038,14 @@
         "at": "2026-12-23T06:10:55.318Z",
         "status": "responded",
         "latency_ms": 1681
+      },
+      {
+        "at": "2026-12-24T06:11:06.605Z",
+        "status": "responded",
+        "latency_ms": 1398
       }
     ],
     "google-ai-studio/gemini-2.5-pro": [
-      {
-        "at": "2026-11-23T06:11:02.650Z",
-        "status": "gone",
-        "latency_ms": 128
-      },
-      {
-        "at": "2026-11-23T18:10:57.498Z",
-        "status": "gone",
-        "latency_ms": 113
-      },
       {
         "at": "2026-11-24T06:11:16.838Z",
         "status": "gone",
@@ -9448,14 +9345,14 @@
         "at": "2026-12-23T18:10:36.127Z",
         "status": "gone",
         "latency_ms": 77
+      },
+      {
+        "at": "2026-12-24T06:11:09.004Z",
+        "status": "gone",
+        "latency_ms": 67
       }
     ],
     "google-ai-studio/gemini-2.5-pro-preview-tts": [
-      {
-        "at": "2026-11-23T06:11:03.779Z",
-        "status": "no_free_quota",
-        "latency_ms": 83
-      },
       {
         "at": "2026-11-24T06:11:17.944Z",
         "status": "no_free_quota",
@@ -9605,19 +9502,14 @@
         "at": "2026-12-23T06:10:59.077Z",
         "status": "no_free_quota",
         "latency_ms": 55
+      },
+      {
+        "at": "2026-12-24T06:11:10.072Z",
+        "status": "no_free_quota",
+        "latency_ms": 57
       }
     ],
     "google-ai-studio/gemini-3-flash-preview": [
-      {
-        "at": "2026-11-23T06:11:04.863Z",
-        "status": "responded",
-        "latency_ms": 11651
-      },
-      {
-        "at": "2026-11-23T18:10:58.611Z",
-        "status": "error",
-        "latency_ms": 4156
-      },
       {
         "at": "2026-11-24T06:11:19.096Z",
         "status": "responded",
@@ -9917,19 +9809,14 @@
         "at": "2026-12-23T18:10:37.205Z",
         "status": "responded",
         "latency_ms": 744
+      },
+      {
+        "at": "2026-12-24T06:11:11.128Z",
+        "status": "responded",
+        "latency_ms": 871
       }
     ],
     "google-ai-studio/gemini-3.1-flash-lite": [
-      {
-        "at": "2026-11-23T06:11:19.766Z",
-        "status": "responded",
-        "latency_ms": 2478
-      },
-      {
-        "at": "2026-11-23T18:11:03.766Z",
-        "status": "error",
-        "latency_ms": 8918
-      },
       {
         "at": "2026-11-24T06:11:33.826Z",
         "status": "responded",
@@ -10229,19 +10116,14 @@
         "at": "2026-12-23T18:10:38.948Z",
         "status": "responded",
         "latency_ms": 2194
+      },
+      {
+        "at": "2026-12-24T06:11:21.424Z",
+        "status": "responded",
+        "latency_ms": 399
       }
     ],
     "google-ai-studio/gemini-3.1-flash-lite-preview": [
-      {
-        "at": "2026-11-23T06:11:27.116Z",
-        "status": "responded",
-        "latency_ms": 4145
-      },
-      {
-        "at": "2026-11-23T18:11:13.684Z",
-        "status": "error",
-        "latency_ms": 561
-      },
       {
         "at": "2026-11-24T06:11:59.951Z",
         "status": "responded",
@@ -10541,14 +10423,14 @@
         "at": "2026-12-23T18:10:42.142Z",
         "status": "responded",
         "latency_ms": 738
+      },
+      {
+        "at": "2026-12-24T06:11:27.137Z",
+        "status": "responded",
+        "latency_ms": 1305
       }
     ],
     "google-ai-studio/gemini-3.1-flash-tts-preview": [
-      {
-        "at": "2026-11-23T06:11:42.056Z",
-        "status": "responded",
-        "latency_ms": 2270
-      },
       {
         "at": "2026-11-24T06:12:06.819Z",
         "status": "responded",
@@ -10698,19 +10580,14 @@
         "at": "2026-12-23T06:11:46.080Z",
         "status": "responded",
         "latency_ms": 2040
+      },
+      {
+        "at": "2026-12-24T06:11:35.180Z",
+        "status": "responded",
+        "latency_ms": 2220
       }
     ],
     "google-ai-studio/gemini-3.1-pro-preview": [
-      {
-        "at": "2026-11-23T06:11:45.325Z",
-        "status": "no_free_quota",
-        "latency_ms": 88
-      },
-      {
-        "at": "2026-11-23T18:11:15.245Z",
-        "status": "no_free_quota",
-        "latency_ms": 111
-      },
       {
         "at": "2026-11-24T06:12:10.286Z",
         "status": "no_free_quota",
@@ -11010,19 +10887,14 @@
         "at": "2026-12-23T18:10:43.881Z",
         "status": "no_free_quota",
         "latency_ms": 83
+      },
+      {
+        "at": "2026-12-24T06:11:38.401Z",
+        "status": "no_free_quota",
+        "latency_ms": 57
       }
     ],
     "google-ai-studio/gemini-3.5-flash": [
-      {
-        "at": "2026-11-23T06:11:46.414Z",
-        "status": "responded",
-        "latency_ms": 4204
-      },
-      {
-        "at": "2026-11-23T18:11:16.356Z",
-        "status": "slow",
-        "latency_ms": 30000
-      },
       {
         "at": "2026-11-24T06:12:11.394Z",
         "status": "responded",
@@ -11322,19 +11194,14 @@
         "at": "2026-12-23T18:10:44.964Z",
         "status": "responded",
         "latency_ms": 15921
+      },
+      {
+        "at": "2026-12-24T06:11:39.458Z",
+        "status": "responded",
+        "latency_ms": 14105
       }
     ],
     "google-ai-studio/gemini-3.5-flash-lite": [
-      {
-        "at": "2026-11-23T06:12:49.759Z",
-        "status": "responded",
-        "latency_ms": 871
-      },
-      {
-        "at": "2026-11-23T18:11:47.356Z",
-        "status": "responded",
-        "latency_ms": 351
-      },
       {
         "at": "2026-11-24T06:13:32.645Z",
         "status": "responded",
@@ -11634,15 +11501,14 @@
         "at": "2026-12-23T18:11:01.886Z",
         "status": "responded",
         "latency_ms": 516
+      },
+      {
+        "at": "2026-12-24T06:13:10.377Z",
+        "status": "responded",
+        "latency_ms": 2506
       }
     ],
     "google-ai-studio/gemini-3.5-transcribe": [
-      {
-        "at": "2026-11-23T06:12:56.542Z",
-        "status": "responded",
-        "latency_ms": 1732,
-        "wer": 0
-      },
       {
         "at": "2026-11-24T06:13:46.571Z",
         "status": "responded",
@@ -11821,19 +11687,15 @@
         "status": "responded",
         "latency_ms": 564,
         "wer": 0
+      },
+      {
+        "at": "2026-12-24T06:13:20.521Z",
+        "status": "responded",
+        "latency_ms": 685,
+        "wer": 0
       }
     ],
     "google-ai-studio/gemini-3.6-flash": [
-      {
-        "at": "2026-11-23T06:12:59.275Z",
-        "status": "responded",
-        "latency_ms": 645
-      },
-      {
-        "at": "2026-11-23T18:11:48.707Z",
-        "status": "error",
-        "latency_ms": 12907
-      },
       {
         "at": "2026-11-24T06:13:49.519Z",
         "status": "error",
@@ -12133,19 +11995,14 @@
         "at": "2026-12-23T18:11:03.402Z",
         "status": "slow",
         "latency_ms": 23994
+      },
+      {
+        "at": "2026-12-24T06:13:22.206Z",
+        "status": "error",
+        "latency_ms": 333
       }
     ],
     "google-ai-studio/gemini-3.7-flash": [
-      {
-        "at": "2026-11-23T06:13:58.089Z",
-        "status": "error",
-        "latency_ms": 1959
-      },
-      {
-        "at": "2026-11-23T18:12:02.614Z",
-        "status": "error",
-        "latency_ms": 1264
-      },
       {
         "at": "2026-11-24T06:13:58.954Z",
         "status": "error",
@@ -12445,19 +12302,14 @@
         "at": "2026-12-23T18:11:28.397Z",
         "status": "error",
         "latency_ms": 2993
+      },
+      {
+        "at": "2026-12-24T06:13:23.539Z",
+        "status": "error",
+        "latency_ms": 1615
       }
     ],
     "google-ai-studio/gemini-3.8-flash": [
-      {
-        "at": "2026-11-23T06:14:01.047Z",
-        "status": "slow",
-        "latency_ms": 30001
-      },
-      {
-        "at": "2026-11-23T18:12:04.878Z",
-        "status": "error",
-        "latency_ms": 1782
-      },
       {
         "at": "2026-11-24T06:14:02.276Z",
         "status": "error",
@@ -12757,14 +12609,14 @@
         "at": "2026-12-23T18:11:32.390Z",
         "status": "error",
         "latency_ms": 3188
+      },
+      {
+        "at": "2026-12-24T06:13:26.154Z",
+        "status": "slow",
+        "latency_ms": 30000
       }
     ],
     "google-ai-studio/gemini-3.8-flash-lite-tts": [
-      {
-        "at": "2026-11-23T06:14:32.048Z",
-        "status": "responded",
-        "latency_ms": 1746
-      },
       {
         "at": "2026-11-24T06:14:16.473Z",
         "status": "responded",
@@ -12914,14 +12766,14 @@
         "at": "2026-12-23T06:13:36.054Z",
         "status": "responded",
         "latency_ms": 1632
+      },
+      {
+        "at": "2026-12-24T06:13:57.155Z",
+        "status": "responded",
+        "latency_ms": 1650
       }
     ],
     "google-ai-studio/gemini-3.8-flash-tts": [
-      {
-        "at": "2026-11-23T06:14:34.794Z",
-        "status": "responded",
-        "latency_ms": 2036
-      },
       {
         "at": "2026-11-24T06:14:19.280Z",
         "status": "responded",
@@ -13071,19 +12923,14 @@
         "at": "2026-12-23T06:13:38.685Z",
         "status": "responded",
         "latency_ms": 1952
+      },
+      {
+        "at": "2026-12-24T06:13:59.805Z",
+        "status": "responded",
+        "latency_ms": 2074
       }
     ],
     "google-ai-studio/gemini-4-argon": [
-      {
-        "at": "2026-11-23T06:14:37.831Z",
-        "status": "no_free_quota",
-        "latency_ms": 108
-      },
-      {
-        "at": "2026-11-23T18:12:07.660Z",
-        "status": "no_free_quota",
-        "latency_ms": 118
-      },
       {
         "at": "2026-11-24T06:14:22.233Z",
         "status": "no_free_quota",
@@ -13383,19 +13230,14 @@
         "at": "2026-12-23T18:11:36.578Z",
         "status": "gone",
         "latency_ms": 84
+      },
+      {
+        "at": "2026-12-24T06:14:02.879Z",
+        "status": "gone",
+        "latency_ms": 49
       }
     ],
     "google-ai-studio/gemini-4-carbon": [
-      {
-        "at": "2026-11-23T06:14:38.940Z",
-        "status": "no_free_quota",
-        "latency_ms": 106
-      },
-      {
-        "at": "2026-11-23T18:12:08.779Z",
-        "status": "no_free_quota",
-        "latency_ms": 103
-      },
       {
         "at": "2026-11-24T06:14:23.298Z",
         "status": "no_free_quota",
@@ -13695,6 +13537,11 @@
         "at": "2026-12-23T18:11:37.662Z",
         "status": "no_free_quota",
         "latency_ms": 72
+      },
+      {
+        "at": "2026-12-24T06:14:03.927Z",
+        "status": "no_free_quota",
+        "latency_ms": 85
       }
     ],
     "google-ai-studio/gemini-4-helium": [
@@ -13747,19 +13594,14 @@
         "at": "2026-12-23T18:11:38.734Z",
         "status": "responded",
         "latency_ms": 2216
+      },
+      {
+        "at": "2026-12-24T06:14:05.012Z",
+        "status": "error",
+        "latency_ms": 373
       }
     ],
     "google-ai-studio/gemini-4-hydrogen": [
-      {
-        "at": "2026-11-23T06:14:40.047Z",
-        "status": "error",
-        "latency_ms": 729
-      },
-      {
-        "at": "2026-11-23T18:12:09.882Z",
-        "status": "error",
-        "latency_ms": 864
-      },
       {
         "at": "2026-11-24T06:14:24.547Z",
         "status": "error",
@@ -14059,19 +13901,14 @@
         "at": "2026-12-23T18:11:41.951Z",
         "status": "slow",
         "latency_ms": 30001
+      },
+      {
+        "at": "2026-12-24T06:14:06.386Z",
+        "status": "responded",
+        "latency_ms": 4145
       }
     ],
     "google-ai-studio/gemini-4-neon": [
-      {
-        "at": "2026-11-23T06:14:41.776Z",
-        "status": "no_free_quota",
-        "latency_ms": 144
-      },
-      {
-        "at": "2026-11-23T18:12:11.746Z",
-        "status": "no_free_quota",
-        "latency_ms": 126
-      },
       {
         "at": "2026-11-24T06:14:33.527Z",
         "status": "no_free_quota",
@@ -14371,6 +14208,11 @@
         "at": "2026-12-23T18:12:12.952Z",
         "status": "no_free_quota",
         "latency_ms": 97
+      },
+      {
+        "at": "2026-12-24T06:15:22.278Z",
+        "status": "no_free_quota",
+        "latency_ms": 112
       }
     ],
     "google-ai-studio/gemini-helium": [
@@ -14423,19 +14265,14 @@
         "at": "2026-12-23T18:12:14.049Z",
         "status": "responded",
         "latency_ms": 2180
+      },
+      {
+        "at": "2026-12-24T06:15:23.390Z",
+        "status": "slow",
+        "latency_ms": 30001
       }
     ],
     "google-ai-studio/gemini-omni-1.1-flash": [
-      {
-        "at": "2026-11-23T06:14:42.921Z",
-        "status": "no_free_quota",
-        "latency_ms": 85
-      },
-      {
-        "at": "2026-11-23T18:12:12.873Z",
-        "status": "no_free_quota",
-        "latency_ms": 100
-      },
       {
         "at": "2026-11-24T06:14:34.673Z",
         "status": "no_free_quota",
@@ -14735,19 +14572,14 @@
         "at": "2026-12-23T18:12:17.230Z",
         "status": "no_free_quota",
         "latency_ms": 87
+      },
+      {
+        "at": "2026-12-24T06:15:54.392Z",
+        "status": "no_free_quota",
+        "latency_ms": 60
       }
     ],
     "google-ai-studio/gemini-omni-1.2-flash": [
-      {
-        "at": "2026-11-23T06:14:44.007Z",
-        "status": "no_free_quota",
-        "latency_ms": 111
-      },
-      {
-        "at": "2026-11-23T18:12:13.973Z",
-        "status": "no_free_quota",
-        "latency_ms": 113
-      },
       {
         "at": "2026-11-24T06:14:35.792Z",
         "status": "no_free_quota",
@@ -15047,19 +14879,14 @@
         "at": "2026-12-23T18:12:18.318Z",
         "status": "no_free_quota",
         "latency_ms": 74
+      },
+      {
+        "at": "2026-12-24T06:15:55.452Z",
+        "status": "no_free_quota",
+        "latency_ms": 58
       }
     ],
     "google-ai-studio/gemini-omni-flash-preview": [
-      {
-        "at": "2026-11-23T06:14:45.119Z",
-        "status": "no_free_quota",
-        "latency_ms": 60
-      },
-      {
-        "at": "2026-11-23T18:12:15.087Z",
-        "status": "no_free_quota",
-        "latency_ms": 121
-      },
       {
         "at": "2026-11-24T06:14:36.855Z",
         "status": "no_free_quota",
@@ -15359,6 +15186,11 @@
         "at": "2026-12-23T18:12:19.391Z",
         "status": "no_free_quota",
         "latency_ms": 87
+      },
+      {
+        "at": "2026-12-24T06:15:56.509Z",
+        "status": "no_free_quota",
+        "latency_ms": 58
       }
     ],
     "google-ai-studio/gemini-transcribe-1": [
@@ -15439,19 +15271,15 @@
         "status": "responded",
         "latency_ms": 439,
         "wer": 0
+      },
+      {
+        "at": "2026-12-24T06:15:57.566Z",
+        "status": "responded",
+        "latency_ms": 463,
+        "wer": 0
       }
     ],
     "google-ai-studio/gemma-4-26b-a4b-it": [
-      {
-        "at": "2026-11-23T06:14:46.179Z",
-        "status": "error",
-        "latency_ms": 170
-      },
-      {
-        "at": "2026-11-23T18:12:16.209Z",
-        "status": "error",
-        "latency_ms": 250
-      },
       {
         "at": "2026-11-24T06:14:37.974Z",
         "status": "error",
@@ -15751,19 +15579,14 @@
         "at": "2026-12-23T18:12:20.479Z",
         "status": "error",
         "latency_ms": 122
+      },
+      {
+        "at": "2026-12-24T06:15:59.029Z",
+        "status": "error",
+        "latency_ms": 221
       }
     ],
     "google-ai-studio/gemma-4-31b-it": [
-      {
-        "at": "2026-11-23T06:14:47.350Z",
-        "status": "error",
-        "latency_ms": 117
-      },
-      {
-        "at": "2026-11-23T18:12:17.459Z",
-        "status": "error",
-        "latency_ms": 28111
-      },
       {
         "at": "2026-11-24T06:14:39.220Z",
         "status": "error",
@@ -16063,19 +15886,14 @@
         "at": "2026-12-23T18:12:21.600Z",
         "status": "slow",
         "latency_ms": 23601
+      },
+      {
+        "at": "2026-12-24T06:16:00.249Z",
+        "status": "error",
+        "latency_ms": 162
       }
     ],
     "groq/allam-2-7b": [
-      {
-        "at": "2026-11-23T06:10:47.475Z",
-        "status": "responded",
-        "latency_ms": 471
-      },
-      {
-        "at": "2026-11-23T18:10:54.679Z",
-        "status": "responded",
-        "latency_ms": 283
-      },
       {
         "at": "2026-11-24T06:10:57.879Z",
         "status": "responded",
@@ -16370,14 +16188,14 @@
         "at": "2026-12-23T18:10:33.335Z",
         "status": "responded",
         "latency_ms": 287
+      },
+      {
+        "at": "2026-12-24T06:10:49.984Z",
+        "status": "responded",
+        "latency_ms": 315
       }
     ],
     "groq/canopylabs/orpheus-arabic-saudi": [
-      {
-        "at": "2026-11-23T06:10:50.314Z",
-        "status": "error",
-        "latency_ms": 32
-      },
       {
         "at": "2026-11-24T06:11:00.596Z",
         "status": "error",
@@ -16527,14 +16345,14 @@
         "at": "2026-12-23T06:10:36.552Z",
         "status": "error",
         "latency_ms": 28
+      },
+      {
+        "at": "2026-12-24T06:10:52.665Z",
+        "status": "error",
+        "latency_ms": 29
       }
     ],
     "groq/canopylabs/orpheus-v1-english": [
-      {
-        "at": "2026-11-23T06:10:50.846Z",
-        "status": "responded",
-        "latency_ms": 259
-      },
       {
         "at": "2026-11-24T06:11:01.121Z",
         "status": "responded",
@@ -16684,19 +16502,14 @@
         "at": "2026-12-23T06:10:37.080Z",
         "status": "responded",
         "latency_ms": 231
+      },
+      {
+        "at": "2026-12-24T06:10:53.193Z",
+        "status": "responded",
+        "latency_ms": 265
       }
     ],
     "groq/openai/gpt-oss-120b": [
-      {
-        "at": "2026-11-23T06:10:51.606Z",
-        "status": "responded",
-        "latency_ms": 247
-      },
-      {
-        "at": "2026-11-23T18:10:55.463Z",
-        "status": "responded",
-        "latency_ms": 297
-      },
       {
         "at": "2026-11-24T06:11:01.878Z",
         "status": "responded",
@@ -16996,19 +16809,14 @@
         "at": "2026-12-23T18:10:34.125Z",
         "status": "responded",
         "latency_ms": 252
+      },
+      {
+        "at": "2026-12-24T06:10:53.958Z",
+        "status": "responded",
+        "latency_ms": 218
       }
     ],
     "groq/openai/gpt-oss-20b": [
-      {
-        "at": "2026-11-23T06:10:55.126Z",
-        "status": "responded",
-        "latency_ms": 226
-      },
-      {
-        "at": "2026-11-23T18:10:56.260Z",
-        "status": "responded",
-        "latency_ms": 242
-      },
       {
         "at": "2026-11-24T06:11:05.431Z",
         "status": "responded",
@@ -17308,19 +17116,14 @@
         "at": "2026-12-23T18:10:34.877Z",
         "status": "responded",
         "latency_ms": 112
+      },
+      {
+        "at": "2026-12-24T06:10:56.871Z",
+        "status": "responded",
+        "latency_ms": 244
       }
     ],
     "groq/qwen/qwen3.8-27b": [
-      {
-        "at": "2026-11-23T06:10:58.054Z",
-        "status": "responded",
-        "latency_ms": 62
-      },
-      {
-        "at": "2026-11-23T18:10:57.002Z",
-        "status": "responded",
-        "latency_ms": 521
-      },
       {
         "at": "2026-11-24T06:11:08.442Z",
         "status": "responded",
@@ -17620,15 +17423,14 @@
         "at": "2026-12-23T18:10:35.490Z",
         "status": "responded",
         "latency_ms": 123
+      },
+      {
+        "at": "2026-12-24T06:10:59.943Z",
+        "status": "responded",
+        "latency_ms": 68
       }
     ],
     "groq/whisper-large-v3": [
-      {
-        "at": "2026-11-23T06:11:00.732Z",
-        "status": "responded",
-        "latency_ms": 373,
-        "wer": 0
-      },
       {
         "at": "2026-11-24T06:11:10.945Z",
         "status": "responded",
@@ -17808,15 +17610,15 @@
         "status": "responded",
         "latency_ms": 299,
         "wer": 0
+      },
+      {
+        "at": "2026-12-24T06:11:02.750Z",
+        "status": "responded",
+        "latency_ms": 374,
+        "wer": 0
       }
     ],
     "groq/whisper-large-v3-turbo": [
-      {
-        "at": "2026-11-23T06:11:01.606Z",
-        "status": "responded",
-        "latency_ms": 251,
-        "wer": 0
-      },
       {
         "at": "2026-11-24T06:11:11.805Z",
         "status": "responded",
@@ -17996,19 +17798,15 @@
         "status": "responded",
         "latency_ms": 181,
         "wer": 0
+      },
+      {
+        "at": "2026-12-24T06:11:03.625Z",
+        "status": "responded",
+        "latency_ms": 253,
+        "wer": 0
       }
     ],
     "hetzner/Qwen/Qwen3.6-35B-A3B": [
-      {
-        "at": "2026-11-23T06:10:47.482Z",
-        "status": "gone",
-        "latency_ms": 975
-      },
-      {
-        "at": "2026-11-23T18:10:54.687Z",
-        "status": "gone",
-        "latency_ms": 779
-      },
       {
         "at": "2026-11-24T06:10:57.888Z",
         "status": "gone",
@@ -18308,19 +18106,14 @@
         "at": "2026-12-23T18:10:33.342Z",
         "status": "error",
         "latency_ms": 693
+      },
+      {
+        "at": "2026-12-24T06:10:49.990Z",
+        "status": "error",
+        "latency_ms": 785
       }
     ],
     "hetzner/Qwen/Qwen3.6-35B-A3B-FP8": [
-      {
-        "at": "2026-11-23T06:10:54.957Z",
-        "status": "gone",
-        "latency_ms": 538
-      },
-      {
-        "at": "2026-11-23T18:11:01.967Z",
-        "status": "gone",
-        "latency_ms": 406
-      },
       {
         "at": "2026-11-24T06:11:05.341Z",
         "status": "gone",
@@ -18620,19 +18413,14 @@
         "at": "2026-12-23T18:10:40.535Z",
         "status": "error",
         "latency_ms": 400
+      },
+      {
+        "at": "2026-12-24T06:10:57.274Z",
+        "status": "error",
+        "latency_ms": 503
       }
     ],
     "hetzner/Qwen/Qwen3.8-27B": [
-      {
-        "at": "2026-11-23T06:11:01.995Z",
-        "status": "gone",
-        "latency_ms": 530
-      },
-      {
-        "at": "2026-11-23T18:11:08.873Z",
-        "status": "gone",
-        "latency_ms": 404
-      },
       {
         "at": "2026-11-24T06:11:12.375Z",
         "status": "gone",
@@ -18932,19 +18720,14 @@
         "at": "2026-12-23T18:10:47.435Z",
         "status": "error",
         "latency_ms": 389
+      },
+      {
+        "at": "2026-12-24T06:11:04.278Z",
+        "status": "error",
+        "latency_ms": 511
       }
     ],
     "hetzner/Qwen3.8-27B": [
-      {
-        "at": "2026-11-23T06:11:09.024Z",
-        "status": "gone",
-        "latency_ms": 535
-      },
-      {
-        "at": "2026-11-23T18:11:15.777Z",
-        "status": "gone",
-        "latency_ms": 405
-      },
       {
         "at": "2026-11-24T06:11:19.410Z",
         "status": "gone",
@@ -19244,6 +19027,11 @@
         "at": "2026-12-23T18:10:54.324Z",
         "status": "error",
         "latency_ms": 400
+      },
+      {
+        "at": "2026-12-24T06:11:11.289Z",
+        "status": "error",
+        "latency_ms": 510
       }
     ],
     "kilo/liquid/lfm-3-1.7b:free": [
@@ -19296,19 +19084,14 @@
         "at": "2026-12-23T18:10:55.618Z",
         "status": "responded",
         "latency_ms": 593
+      },
+      {
+        "at": "2026-12-24T06:12:47.204Z",
+        "status": "responded",
+        "latency_ms": 390
       }
     ],
     "kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
-      {
-        "at": "2026-11-23T06:13:35.472Z",
-        "status": "responded",
-        "latency_ms": 578
-      },
-      {
-        "at": "2026-11-23T18:12:57.433Z",
-        "status": "responded",
-        "latency_ms": 582
-      },
       {
         "at": "2026-11-24T06:15:18.104Z",
         "status": "responded",
@@ -19608,19 +19391,14 @@
         "at": "2026-12-23T18:11:16.211Z",
         "status": "responded",
         "latency_ms": 793
+      },
+      {
+        "at": "2026-12-24T06:14:12.868Z",
+        "status": "responded",
+        "latency_ms": 704
       }
     ],
     "kilo/nvidia/nemotron-3-ultra-550b-a55b:free": [
-      {
-        "at": "2026-11-23T06:15:02.272Z",
-        "status": "responded",
-        "latency_ms": 750
-      },
-      {
-        "at": "2026-11-23T18:13:18.015Z",
-        "status": "responded",
-        "latency_ms": 988
-      },
       {
         "at": "2026-11-24T06:16:46.524Z",
         "status": "responded",
@@ -19920,19 +19698,14 @@
         "at": "2026-12-23T18:11:37.005Z",
         "status": "responded",
         "latency_ms": 19496
+      },
+      {
+        "at": "2026-12-24T06:15:44.046Z",
+        "status": "gone",
+        "latency_ms": 281
       }
     ],
     "kilo/nvidia/nemotron-3.5-lightning:free": [
-      {
-        "at": "2026-11-23T06:16:40.953Z",
-        "status": "responded",
-        "latency_ms": 6909
-      },
-      {
-        "at": "2026-11-23T18:13:39.004Z",
-        "status": "responded",
-        "latency_ms": 774
-      },
       {
         "at": "2026-11-24T06:18:20.658Z",
         "status": "responded",
@@ -20232,19 +20005,14 @@
         "at": "2026-12-23T18:12:16.501Z",
         "status": "responded",
         "latency_ms": 1855
+      },
+      {
+        "at": "2026-12-24T06:16:04.327Z",
+        "status": "responded",
+        "latency_ms": 2798
       }
     ],
     "kilo/nvidia/nemotron-3.5-super-vl:free": [
-      {
-        "at": "2026-11-23T06:18:13.420Z",
-        "status": "responded",
-        "latency_ms": 1809
-      },
-      {
-        "at": "2026-11-23T18:13:59.780Z",
-        "status": "responded",
-        "latency_ms": 2185
-      },
       {
         "at": "2026-11-24T06:19:46.977Z",
         "status": "responded",
@@ -20544,6 +20312,11 @@
         "at": "2026-12-23T18:12:38.356Z",
         "status": "responded",
         "latency_ms": 842
+      },
+      {
+        "at": "2026-12-24T06:18:12.653Z",
+        "status": "responded",
+        "latency_ms": 1116
       }
     ],
     "kilo/prime-intellect/intellect-4:free": [
@@ -20778,6 +20551,11 @@
         "at": "2026-12-23T18:14:19.946Z",
         "status": "responded",
         "latency_ms": 1297
+      },
+      {
+        "at": "2026-12-24T06:21:07.329Z",
+        "status": "responded",
+        "latency_ms": 1566
       }
     ],
     "kilo/reflection/beam-contributor": [
@@ -20805,6 +20583,11 @@
         "at": "2026-12-23T18:14:41.243Z",
         "status": "responded",
         "latency_ms": 685
+      },
+      {
+        "at": "2026-12-24T06:22:49.397Z",
+        "status": "responded",
+        "latency_ms": 823
       }
     ],
     "kilo/scaledown/toolcall:free": [
@@ -21032,19 +20815,14 @@
         "at": "2026-12-23T18:15:01.929Z",
         "status": "error",
         "latency_ms": 335
+      },
+      {
+        "at": "2026-12-24T06:24:18.510Z",
+        "status": "error",
+        "latency_ms": 194
       }
     ],
     "kilo/stealth/glyph-cluster": [
-      {
-        "at": "2026-11-23T06:24:06.348Z",
-        "status": "responded",
-        "latency_ms": 1301
-      },
-      {
-        "at": "2026-11-23T18:15:45.899Z",
-        "status": "responded",
-        "latency_ms": 1798
-      },
       {
         "at": "2026-11-24T06:25:13.797Z",
         "status": "responded",
@@ -21344,6 +21122,11 @@
         "at": "2026-12-23T18:15:22.263Z",
         "status": "error",
         "latency_ms": 381
+      },
+      {
+        "at": "2026-12-24T06:24:38.711Z",
+        "status": "error",
+        "latency_ms": 417
       }
     ],
     "kilo/upstage/solar-mini-4-5-free": [
@@ -21441,6 +21224,11 @@
         "at": "2026-12-23T18:15:42.643Z",
         "status": "responded",
         "latency_ms": 1422
+      },
+      {
+        "at": "2026-12-24T06:24:59.129Z",
+        "status": "responded",
+        "latency_ms": 744
       }
     ],
     "kilo/~recursive/flint-latest:free": [
@@ -21508,6 +21296,11 @@
         "at": "2026-12-23T18:10:33.337Z",
         "status": "responded",
         "latency_ms": 2280
+      },
+      {
+        "at": "2026-12-24T06:10:49.986Z",
+        "status": "responded",
+        "latency_ms": 1631
       }
     ],
     "llm7/gemma4:31b": [
@@ -21690,14 +21483,14 @@
         "at": "2026-12-23T18:10:33.338Z",
         "status": "responded",
         "latency_ms": 827
+      },
+      {
+        "at": "2026-12-24T06:10:49.986Z",
+        "status": "responded",
+        "latency_ms": 703
       }
     ],
     "llm7/gpt-oss:20b": [
-      {
-        "at": "2026-11-23T18:11:09.368Z",
-        "status": "responded",
-        "latency_ms": 939
-      },
       {
         "at": "2026-11-24T06:10:57.882Z",
         "status": "responded",
@@ -21937,16 +21730,6 @@
       }
     ],
     "mistral/codestral-2508": [
-      {
-        "at": "2026-11-23T06:10:47.479Z",
-        "status": "responded",
-        "latency_ms": 592
-      },
-      {
-        "at": "2026-11-23T18:10:54.684Z",
-        "status": "responded",
-        "latency_ms": 501
-      },
       {
         "at": "2026-11-24T06:10:57.884Z",
         "status": "responded",
@@ -22246,19 +22029,14 @@
         "at": "2026-12-23T18:10:33.340Z",
         "status": "responded",
         "latency_ms": 514
+      },
+      {
+        "at": "2026-12-24T06:10:49.988Z",
+        "status": "responded",
+        "latency_ms": 414
       }
     ],
     "mistral/ministral-14b-2512": [
-      {
-        "at": "2026-11-23T06:10:56.910Z",
-        "status": "responded",
-        "latency_ms": 336
-      },
-      {
-        "at": "2026-11-23T18:10:57.185Z",
-        "status": "responded",
-        "latency_ms": 290
-      },
       {
         "at": "2026-11-24T06:11:07.519Z",
         "status": "responded",
@@ -22558,19 +22336,14 @@
         "at": "2026-12-23T18:10:35.854Z",
         "status": "responded",
         "latency_ms": 399
+      },
+      {
+        "at": "2026-12-24T06:10:59.303Z",
+        "status": "responded",
+        "latency_ms": 413
       }
     ],
     "mistral/ministral-3b-2512": [
-      {
-        "at": "2026-11-23T06:11:06.920Z",
-        "status": "responded",
-        "latency_ms": 321
-      },
-      {
-        "at": "2026-11-23T18:10:59.474Z",
-        "status": "responded",
-        "latency_ms": 330
-      },
       {
         "at": "2026-11-24T06:11:16.819Z",
         "status": "responded",
@@ -22870,19 +22643,14 @@
         "at": "2026-12-23T18:10:38.253Z",
         "status": "responded",
         "latency_ms": 297
+      },
+      {
+        "at": "2026-12-24T06:11:09.502Z",
+        "status": "responded",
+        "latency_ms": 319
       }
     ],
     "mistral/ministral-8b-2512": [
-      {
-        "at": "2026-11-23T06:11:16.027Z",
-        "status": "responded",
-        "latency_ms": 461
-      },
-      {
-        "at": "2026-11-23T18:11:01.804Z",
-        "status": "responded",
-        "latency_ms": 435
-      },
       {
         "at": "2026-11-24T06:11:25.982Z",
         "status": "responded",
@@ -23182,19 +22950,14 @@
         "at": "2026-12-23T18:10:40.551Z",
         "status": "responded",
         "latency_ms": 373
+      },
+      {
+        "at": "2026-12-24T06:11:19.071Z",
+        "status": "responded",
+        "latency_ms": 424
       }
     ],
     "mistral/mistral-medium-latest": [
-      {
-        "at": "2026-11-23T06:11:25.335Z",
-        "status": "no_free_quota",
-        "latency_ms": 240
-      },
-      {
-        "at": "2026-11-23T18:11:04.239Z",
-        "status": "no_free_quota",
-        "latency_ms": 183
-      },
       {
         "at": "2026-11-24T06:11:35.923Z",
         "status": "no_free_quota",
@@ -23494,19 +23257,14 @@
         "at": "2026-12-23T18:10:42.925Z",
         "status": "no_free_quota",
         "latency_ms": 193
+      },
+      {
+        "at": "2026-12-24T06:11:28.470Z",
+        "status": "no_free_quota",
+        "latency_ms": 275
       }
     ],
     "mistral/mistral-small-2603": [
-      {
-        "at": "2026-11-23T06:11:27.576Z",
-        "status": "no_free_quota",
-        "latency_ms": 206
-      },
-      {
-        "at": "2026-11-23T18:11:06.422Z",
-        "status": "no_free_quota",
-        "latency_ms": 194
-      },
       {
         "at": "2026-11-24T06:11:38.141Z",
         "status": "no_free_quota",
@@ -23806,19 +23564,14 @@
         "at": "2026-12-23T18:10:45.119Z",
         "status": "no_free_quota",
         "latency_ms": 351
+      },
+      {
+        "at": "2026-12-24T06:11:30.746Z",
+        "status": "no_free_quota",
+        "latency_ms": 324
       }
     ],
     "nvidia/fastino/gliner2-pii": [
-      {
-        "at": "2026-11-23T06:10:47.477Z",
-        "status": "error",
-        "latency_ms": 657
-      },
-      {
-        "at": "2026-11-23T18:10:54.681Z",
-        "status": "error",
-        "latency_ms": 288
-      },
       {
         "at": "2026-11-24T06:10:57.881Z",
         "status": "error",
@@ -24118,19 +23871,14 @@
         "at": "2026-12-23T18:10:33.336Z",
         "status": "slow",
         "latency_ms": 30001
+      },
+      {
+        "at": "2026-12-24T06:10:49.985Z",
+        "status": "slow",
+        "latency_ms": 30001
       }
     ],
     "nvidia/google/gemma-3-12b-it": [
-      {
-        "at": "2026-11-23T06:10:49.735Z",
-        "status": "gone",
-        "latency_ms": 56
-      },
-      {
-        "at": "2026-11-23T18:10:56.569Z",
-        "status": "gone",
-        "latency_ms": 54
-      },
       {
         "at": "2026-11-24T06:10:59.791Z",
         "status": "gone",
@@ -24430,19 +24178,14 @@
         "at": "2026-12-23T18:11:04.937Z",
         "status": "gone",
         "latency_ms": 56
+      },
+      {
+        "at": "2026-12-24T06:11:21.587Z",
+        "status": "gone",
+        "latency_ms": 39
       }
     ],
     "nvidia/google/gemma-3-4b-it": [
-      {
-        "at": "2026-11-23T06:10:51.391Z",
-        "status": "gone",
-        "latency_ms": 48
-      },
-      {
-        "at": "2026-11-23T18:10:58.223Z",
-        "status": "gone",
-        "latency_ms": 56
-      },
       {
         "at": "2026-11-24T06:11:01.434Z",
         "status": "gone",
@@ -24742,19 +24485,14 @@
         "at": "2026-12-23T18:11:06.594Z",
         "status": "gone",
         "latency_ms": 60
+      },
+      {
+        "at": "2026-12-24T06:11:23.226Z",
+        "status": "gone",
+        "latency_ms": 33
       }
     ],
     "nvidia/minimaxai/minimax-m3.1-flash": [
-      {
-        "at": "2026-11-23T06:11:56.243Z",
-        "status": "responded",
-        "latency_ms": 2494
-      },
-      {
-        "at": "2026-11-23T18:11:37.720Z",
-        "status": "slow",
-        "latency_ms": 30001
-      },
       {
         "at": "2026-11-24T06:13:15.677Z",
         "status": "slow",
@@ -25054,19 +24792,14 @@
         "at": "2026-12-23T18:11:08.255Z",
         "status": "slow",
         "latency_ms": 30001
+      },
+      {
+        "at": "2026-12-24T06:11:24.859Z",
+        "status": "slow",
+        "latency_ms": 30000
       }
     ],
     "nvidia/moonshotai/kimi-k3.1-pro": [
-      {
-        "at": "2026-11-23T06:13:37.351Z",
-        "status": "slow",
-        "latency_ms": 30000
-      },
-      {
-        "at": "2026-11-23T18:12:39.389Z",
-        "status": "slow",
-        "latency_ms": 30000
-      },
       {
         "at": "2026-11-24T06:15:48.402Z",
         "status": "slow",
@@ -25366,19 +25099,14 @@
         "at": "2026-12-23T18:11:39.856Z",
         "status": "slow",
         "latency_ms": 30001
+      },
+      {
+        "at": "2026-12-24T06:11:56.459Z",
+        "status": "slow",
+        "latency_ms": 30002
       }
     ],
     "nvidia/nvidia/cosmos-reason2-8b": [
-      {
-        "at": "2026-11-23T06:14:08.951Z",
-        "status": "gone",
-        "latency_ms": 54
-      },
-      {
-        "at": "2026-11-23T18:13:10.991Z",
-        "status": "gone",
-        "latency_ms": 60
-      },
       {
         "at": "2026-11-24T06:16:20.004Z",
         "status": "gone",
@@ -25678,19 +25406,14 @@
         "at": "2026-12-23T18:12:11.458Z",
         "status": "gone",
         "latency_ms": 69
+      },
+      {
+        "at": "2026-12-24T06:12:28.062Z",
+        "status": "gone",
+        "latency_ms": 47
       }
     ],
     "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": [
-      {
-        "at": "2026-11-23T06:14:10.606Z",
-        "status": "responded",
-        "latency_ms": 306
-      },
-      {
-        "at": "2026-11-23T18:13:12.652Z",
-        "status": "responded",
-        "latency_ms": 222
-      },
       {
         "at": "2026-11-24T06:16:21.648Z",
         "status": "responded",
@@ -25990,19 +25713,14 @@
         "at": "2026-12-23T18:12:13.126Z",
         "status": "responded",
         "latency_ms": 248
+      },
+      {
+        "at": "2026-12-24T06:12:29.709Z",
+        "status": "responded",
+        "latency_ms": 439
       }
     ],
     "nvidia/nvidia/nemotron-3-ultra-550b-a55b": [
-      {
-        "at": "2026-11-23T06:14:22.295Z",
-        "status": "responded",
-        "latency_ms": 2406
-      },
-      {
-        "at": "2026-11-23T18:13:14.476Z",
-        "status": "responded",
-        "latency_ms": 2450
-      },
       {
         "at": "2026-11-24T06:16:34.745Z",
         "status": "responded",
@@ -26302,19 +26020,14 @@
         "at": "2026-12-23T18:12:14.975Z",
         "status": "slow",
         "latency_ms": 30000
+      },
+      {
+        "at": "2026-12-24T06:12:48.179Z",
+        "status": "gone",
+        "latency_ms": 35
       }
     ],
     "nvidia/nvidia/nemotron-3.5-bolt-e4b": [
-      {
-        "at": "2026-11-23T06:14:40.149Z",
-        "status": "responded",
-        "latency_ms": 223
-      },
-      {
-        "at": "2026-11-23T18:13:18.527Z",
-        "status": "responded",
-        "latency_ms": 192
-      },
       {
         "at": "2026-11-24T06:16:57.384Z",
         "status": "responded",
@@ -26614,6 +26327,11 @@
         "at": "2026-12-23T18:12:46.575Z",
         "status": "slow",
         "latency_ms": 30000
+      },
+      {
+        "at": "2026-12-24T06:12:49.814Z",
+        "status": "slow",
+        "latency_ms": 30001
       }
     ],
     "nvidia/nvidia/nemotron-3.5-decision-8b": [
@@ -26696,19 +26414,14 @@
         "at": "2026-12-23T18:13:18.175Z",
         "status": "gone",
         "latency_ms": 33
+      },
+      {
+        "at": "2026-12-24T06:13:21.416Z",
+        "status": "gone",
+        "latency_ms": 14
       }
     ],
     "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b": [
-      {
-        "at": "2026-11-23T06:14:48.320Z",
-        "status": "responded",
-        "latency_ms": 197
-      },
-      {
-        "at": "2026-11-23T18:13:20.320Z",
-        "status": "responded",
-        "latency_ms": 245
-      },
       {
         "at": "2026-11-24T06:17:05.838Z",
         "status": "responded",
@@ -27008,19 +26721,14 @@
         "at": "2026-12-23T18:13:19.809Z",
         "status": "responded",
         "latency_ms": 253
+      },
+      {
+        "at": "2026-12-24T06:13:23.030Z",
+        "status": "responded",
+        "latency_ms": 341
       }
     ],
     "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b": [
-      {
-        "at": "2026-11-23T06:15:05.694Z",
-        "status": "responded",
-        "latency_ms": 270
-      },
-      {
-        "at": "2026-11-23T18:13:22.166Z",
-        "status": "responded",
-        "latency_ms": 1006
-      },
       {
         "at": "2026-11-24T06:17:17.860Z",
         "status": "responded",
@@ -27320,19 +27028,14 @@
         "at": "2026-12-23T18:13:21.663Z",
         "status": "responded",
         "latency_ms": 536
+      },
+      {
+        "at": "2026-12-24T06:13:47.719Z",
+        "status": "responded",
+        "latency_ms": 537
       }
     ],
     "nvidia/nvidia/riva-translate-4b-instruct-v2": [
-      {
-        "at": "2026-11-23T06:15:16.585Z",
-        "status": "slow",
-        "latency_ms": 30000
-      },
-      {
-        "at": "2026-11-23T18:13:24.772Z",
-        "status": "slow",
-        "latency_ms": 24571
-      },
       {
         "at": "2026-11-24T06:17:41.228Z",
         "status": "responded",
@@ -27632,6 +27335,11 @@
         "at": "2026-12-23T18:13:23.799Z",
         "status": "slow",
         "latency_ms": 30001
+      },
+      {
+        "at": "2026-12-24T06:14:03.815Z",
+        "status": "slow",
+        "latency_ms": 30001
       }
     ],
     "nvidia/perplexity-ai/pplx-decider-v1.3": [
@@ -27814,19 +27522,14 @@
         "at": "2026-12-23T18:13:55.401Z",
         "status": "gone",
         "latency_ms": 23
+      },
+      {
+        "at": "2026-12-24T06:14:35.416Z",
+        "status": "gone",
+        "latency_ms": 13
       }
     ],
     "nvidia/poolside/laguna-xs-2.1": [
-      {
-        "at": "2026-11-23T06:15:48.186Z",
-        "status": "responded",
-        "latency_ms": 497
-      },
-      {
-        "at": "2026-11-23T18:13:50.943Z",
-        "status": "responded",
-        "latency_ms": 409
-      },
       {
         "at": "2026-11-24T06:17:47.358Z",
         "status": "responded",
@@ -28126,6 +27829,11 @@
         "at": "2026-12-23T18:13:57.024Z",
         "status": "responded",
         "latency_ms": 137
+      },
+      {
+        "at": "2026-12-24T06:14:37.030Z",
+        "status": "responded",
+        "latency_ms": 139
       }
     ],
     "nvidia/qwen/qwen4-35b-a3b": [
@@ -28218,19 +27926,14 @@
         "at": "2026-12-23T18:13:58.762Z",
         "status": "slow",
         "latency_ms": 30001
+      },
+      {
+        "at": "2026-12-24T06:14:46.025Z",
+        "status": "responded",
+        "latency_ms": 17791
       }
     ],
     "nvidia/stepfun-ai/step-5-preview": [
-      {
-        "at": "2026-11-23T06:15:56.714Z",
-        "status": "slow",
-        "latency_ms": 30001
-      },
-      {
-        "at": "2026-11-23T18:13:52.953Z",
-        "status": "slow",
-        "latency_ms": 27340
-      },
       {
         "at": "2026-11-24T06:17:55.243Z",
         "status": "responded",
@@ -28530,6 +28233,11 @@
         "at": "2026-12-23T18:14:30.365Z",
         "status": "slow",
         "latency_ms": 30000
+      },
+      {
+        "at": "2026-12-24T06:16:07.517Z",
+        "status": "slow",
+        "latency_ms": 30001
       }
     ],
     "nvidia/thinkingmachines/inkling-2-mini": [
@@ -28677,6 +28385,11 @@
         "at": "2026-12-23T18:15:01.965Z",
         "status": "slow",
         "latency_ms": 30001
+      },
+      {
+        "at": "2026-12-24T06:16:39.120Z",
+        "status": "responded",
+        "latency_ms": 270
       }
     ],
     "nvidia/thinkingmachines/inkling-2-small": [
@@ -28889,19 +28602,14 @@
         "at": "2026-12-23T18:15:33.567Z",
         "status": "slow",
         "latency_ms": 30001
+      },
+      {
+        "at": "2026-12-24T06:16:58.207Z",
+        "status": "responded",
+        "latency_ms": 2745
       }
     ],
     "nvidia/z-ai/glm-5.3-flash": [
-      {
-        "at": "2026-11-23T06:16:28.317Z",
-        "status": "slow",
-        "latency_ms": 30001
-      },
-      {
-        "at": "2026-11-23T18:14:21.893Z",
-        "status": "slow",
-        "latency_ms": 30002
-      },
       {
         "at": "2026-11-24T06:18:41.486Z",
         "status": "slow",
@@ -29201,19 +28909,14 @@
         "at": "2026-12-23T18:16:05.168Z",
         "status": "slow",
         "latency_ms": 30001
+      },
+      {
+        "at": "2026-12-24T06:18:48.466Z",
+        "status": "slow",
+        "latency_ms": 30000
       }
     ],
     "ollama/beam": [
-      {
-        "at": "2026-11-23T06:10:47.480Z",
-        "status": "error",
-        "latency_ms": 546
-      },
-      {
-        "at": "2026-11-23T18:10:54.686Z",
-        "status": "error",
-        "latency_ms": 423
-      },
       {
         "at": "2026-11-24T06:10:57.886Z",
         "status": "error",
@@ -29513,6 +29216,11 @@
         "at": "2026-12-23T18:10:33.341Z",
         "status": "error",
         "latency_ms": 350
+      },
+      {
+        "at": "2026-12-24T06:10:49.988Z",
+        "status": "error",
+        "latency_ms": 264
       }
     ],
     "ollama/clef-2:35b-a3b": [
@@ -29575,19 +29283,14 @@
         "at": "2026-12-23T18:10:36.691Z",
         "status": "error",
         "latency_ms": 130
+      },
+      {
+        "at": "2026-12-24T06:10:53.253Z",
+        "status": "error",
+        "latency_ms": 155
       }
     ],
     "ollama/clef:27b": [
-      {
-        "at": "2026-11-23T06:10:51.027Z",
-        "status": "error",
-        "latency_ms": 169
-      },
-      {
-        "at": "2026-11-23T18:10:58.109Z",
-        "status": "error",
-        "latency_ms": 124
-      },
       {
         "at": "2026-11-24T06:11:01.239Z",
         "status": "error",
@@ -29887,19 +29590,14 @@
         "at": "2026-12-23T18:10:39.822Z",
         "status": "error",
         "latency_ms": 128
+      },
+      {
+        "at": "2026-12-24T06:10:56.407Z",
+        "status": "error",
+        "latency_ms": 155
       }
     ],
     "ollama/deepseek-v4-pro:0813": [
-      {
-        "at": "2026-11-23T06:10:54.196Z",
-        "status": "error",
-        "latency_ms": 155
-      },
-      {
-        "at": "2026-11-23T18:11:01.232Z",
-        "status": "error",
-        "latency_ms": 117
-      },
       {
         "at": "2026-11-24T06:11:04.401Z",
         "status": "error",
@@ -30199,19 +29897,14 @@
         "at": "2026-12-23T18:10:42.951Z",
         "status": "error",
         "latency_ms": 135
+      },
+      {
+        "at": "2026-12-24T06:10:59.562Z",
+        "status": "error",
+        "latency_ms": 163
       }
     ],
     "ollama/deepseek-v4.1-flash": [
-      {
-        "at": "2026-11-23T06:10:57.352Z",
-        "status": "error",
-        "latency_ms": 152
-      },
-      {
-        "at": "2026-11-23T18:11:04.349Z",
-        "status": "error",
-        "latency_ms": 117
-      },
       {
         "at": "2026-11-24T06:11:07.564Z",
         "status": "error",
@@ -30511,19 +30204,14 @@
         "at": "2026-12-23T18:10:46.086Z",
         "status": "error",
         "latency_ms": 122
+      },
+      {
+        "at": "2026-12-24T06:11:02.725Z",
+        "status": "error",
+        "latency_ms": 155
       }
     ],
     "ollama/deepseek-v4.1-flash:1017": [
-      {
-        "at": "2026-11-23T06:11:00.505Z",
-        "status": "error",
-        "latency_ms": 161
-      },
-      {
-        "at": "2026-11-23T18:11:07.466Z",
-        "status": "error",
-        "latency_ms": 124
-      },
       {
         "at": "2026-11-24T06:11:10.732Z",
         "status": "error",
@@ -30823,6 +30511,11 @@
         "at": "2026-12-23T18:10:49.208Z",
         "status": "error",
         "latency_ms": 135
+      },
+      {
+        "at": "2026-12-24T06:11:05.880Z",
+        "status": "error",
+        "latency_ms": 156
       }
     ],
     "ollama/deepseek-v4.1-flash:1214": [
@@ -30915,6 +30608,11 @@
         "at": "2026-12-23T18:10:52.344Z",
         "status": "error",
         "latency_ms": 134
+      },
+      {
+        "at": "2026-12-24T06:11:09.037Z",
+        "status": "error",
+        "latency_ms": 157
       }
     ],
     "ollama/ergo": [
@@ -31117,19 +30815,14 @@
         "at": "2026-12-23T18:10:55.478Z",
         "status": "error",
         "latency_ms": 135
+      },
+      {
+        "at": "2026-12-24T06:11:12.195Z",
+        "status": "error",
+        "latency_ms": 162
       }
     ],
     "ollama/gemma4:31b": [
-      {
-        "at": "2026-11-23T06:11:03.666Z",
-        "status": "error",
-        "latency_ms": 148
-      },
-      {
-        "at": "2026-11-23T18:11:10.590Z",
-        "status": "error",
-        "latency_ms": 119
-      },
       {
         "at": "2026-11-24T06:11:13.903Z",
         "status": "error",
@@ -31429,19 +31122,14 @@
         "at": "2026-12-23T18:10:58.614Z",
         "status": "error",
         "latency_ms": 134
+      },
+      {
+        "at": "2026-12-24T06:11:15.356Z",
+        "status": "error",
+        "latency_ms": 154
       }
     ],
     "ollama/glm-5.2": [
-      {
-        "at": "2026-11-23T06:11:06.814Z",
-        "status": "error",
-        "latency_ms": 149
-      },
-      {
-        "at": "2026-11-23T18:11:13.711Z",
-        "status": "error",
-        "latency_ms": 117
-      },
       {
         "at": "2026-11-24T06:11:17.066Z",
         "status": "error",
@@ -31741,19 +31429,14 @@
         "at": "2026-12-23T18:11:01.749Z",
         "status": "error",
         "latency_ms": 146
+      },
+      {
+        "at": "2026-12-24T06:11:18.511Z",
+        "status": "error",
+        "latency_ms": 155
       }
     ],
     "ollama/glm-5.3": [
-      {
-        "at": "2026-11-23T06:11:09.962Z",
-        "status": "error",
-        "latency_ms": 159
-      },
-      {
-        "at": "2026-11-23T18:11:16.828Z",
-        "status": "error",
-        "latency_ms": 118
-      },
       {
         "at": "2026-11-24T06:11:20.230Z",
         "status": "error",
@@ -32053,19 +31736,14 @@
         "at": "2026-12-23T18:11:04.894Z",
         "status": "error",
         "latency_ms": 133
+      },
+      {
+        "at": "2026-12-24T06:11:21.667Z",
+        "status": "error",
+        "latency_ms": 158
       }
     ],
     "ollama/glm-5.3-flash": [
-      {
-        "at": "2026-11-23T06:11:13.121Z",
-        "status": "error",
-        "latency_ms": 164
-      },
-      {
-        "at": "2026-11-23T18:11:19.946Z",
-        "status": "error",
-        "latency_ms": 136
-      },
       {
         "at": "2026-11-24T06:11:23.394Z",
         "status": "error",
@@ -32365,6 +32043,11 @@
         "at": "2026-12-23T18:11:08.026Z",
         "status": "error",
         "latency_ms": 139
+      },
+      {
+        "at": "2026-12-24T06:11:24.826Z",
+        "status": "error",
+        "latency_ms": 160
       }
     ],
     "ollama/glm-5.4": [
@@ -32577,19 +32260,14 @@
         "at": "2026-12-23T18:11:11.165Z",
         "status": "error",
         "latency_ms": 147
+      },
+      {
+        "at": "2026-12-24T06:11:27.987Z",
+        "status": "error",
+        "latency_ms": 169
       }
     ],
     "ollama/gpt-oss:120b": [
-      {
-        "at": "2026-11-23T06:11:16.286Z",
-        "status": "error",
-        "latency_ms": 154
-      },
-      {
-        "at": "2026-11-23T18:11:23.082Z",
-        "status": "error",
-        "latency_ms": 124
-      },
       {
         "at": "2026-11-24T06:11:26.551Z",
         "status": "error",
@@ -32889,19 +32567,14 @@
         "at": "2026-12-23T18:11:14.311Z",
         "status": "error",
         "latency_ms": 149
+      },
+      {
+        "at": "2026-12-24T06:11:31.156Z",
+        "status": "error",
+        "latency_ms": 199
       }
     ],
     "ollama/gpt-oss:20b": [
-      {
-        "at": "2026-11-23T06:11:19.441Z",
-        "status": "error",
-        "latency_ms": 148
-      },
-      {
-        "at": "2026-11-23T18:11:26.207Z",
-        "status": "error",
-        "latency_ms": 118
-      },
       {
         "at": "2026-11-24T06:11:29.708Z",
         "status": "error",
@@ -33201,19 +32874,14 @@
         "at": "2026-12-23T18:11:17.460Z",
         "status": "error",
         "latency_ms": 225
+      },
+      {
+        "at": "2026-12-24T06:11:34.355Z",
+        "status": "error",
+        "latency_ms": 156
       }
     ],
     "ollama/hy4": [
-      {
-        "at": "2026-11-23T06:11:22.590Z",
-        "status": "error",
-        "latency_ms": 166
-      },
-      {
-        "at": "2026-11-23T18:11:29.325Z",
-        "status": "error",
-        "latency_ms": 123
-      },
       {
         "at": "2026-11-24T06:11:32.862Z",
         "status": "error",
@@ -33513,19 +33181,14 @@
         "at": "2026-12-23T18:11:20.686Z",
         "status": "error",
         "latency_ms": 170
+      },
+      {
+        "at": "2026-12-24T06:11:37.512Z",
+        "status": "error",
+        "latency_ms": 155
       }
     ],
     "ollama/inkling-2-small": [
-      {
-        "at": "2026-11-23T06:11:25.756Z",
-        "status": "error",
-        "latency_ms": 158
-      },
-      {
-        "at": "2026-11-23T18:11:32.449Z",
-        "status": "error",
-        "latency_ms": 131
-      },
       {
         "at": "2026-11-24T06:11:36.023Z",
         "status": "error",
@@ -33825,19 +33488,14 @@
         "at": "2026-12-23T18:11:23.856Z",
         "status": "error",
         "latency_ms": 153
+      },
+      {
+        "at": "2026-12-24T06:11:40.667Z",
+        "status": "error",
+        "latency_ms": 168
       }
     ],
     "ollama/kimi-k2.6": [
-      {
-        "at": "2026-11-23T06:11:28.914Z",
-        "status": "error",
-        "latency_ms": 177
-      },
-      {
-        "at": "2026-11-23T18:11:35.581Z",
-        "status": "error",
-        "latency_ms": 124
-      },
       {
         "at": "2026-11-24T06:11:39.182Z",
         "status": "error",
@@ -34137,19 +33795,14 @@
         "at": "2026-12-23T18:11:27.009Z",
         "status": "error",
         "latency_ms": 137
+      },
+      {
+        "at": "2026-12-24T06:11:43.835Z",
+        "status": "error",
+        "latency_ms": 154
       }
     ],
     "ollama/kimi-k2.7-code": [
-      {
-        "at": "2026-11-23T06:11:32.091Z",
-        "status": "error",
-        "latency_ms": 165
-      },
-      {
-        "at": "2026-11-23T18:11:38.705Z",
-        "status": "error",
-        "latency_ms": 117
-      },
       {
         "at": "2026-11-24T06:11:42.348Z",
         "status": "error",
@@ -34449,19 +34102,14 @@
         "at": "2026-12-23T18:11:30.146Z",
         "status": "error",
         "latency_ms": 149
+      },
+      {
+        "at": "2026-12-24T06:11:46.989Z",
+        "status": "error",
+        "latency_ms": 161
       }
     ],
     "ollama/kimi-k3": [
-      {
-        "at": "2026-11-23T06:11:35.255Z",
-        "status": "error",
-        "latency_ms": 382
-      },
-      {
-        "at": "2026-11-23T18:11:41.822Z",
-        "status": "error",
-        "latency_ms": 123
-      },
       {
         "at": "2026-11-24T06:11:45.505Z",
         "status": "error",
@@ -34761,19 +34409,14 @@
         "at": "2026-12-23T18:11:33.295Z",
         "status": "error",
         "latency_ms": 150
+      },
+      {
+        "at": "2026-12-24T06:11:50.150Z",
+        "status": "error",
+        "latency_ms": 164
       }
     ],
     "ollama/kimi-k3.1-pro": [
-      {
-        "at": "2026-11-23T06:11:38.638Z",
-        "status": "error",
-        "latency_ms": 195
-      },
-      {
-        "at": "2026-11-23T18:11:44.946Z",
-        "status": "error",
-        "latency_ms": 120
-      },
       {
         "at": "2026-11-24T06:11:48.664Z",
         "status": "error",
@@ -35073,19 +34716,14 @@
         "at": "2026-12-23T18:11:36.446Z",
         "status": "error",
         "latency_ms": 116
+      },
+      {
+        "at": "2026-12-24T06:11:53.315Z",
+        "status": "error",
+        "latency_ms": 159
       }
     ],
     "ollama/mimo-v2.6-flash": [
-      {
-        "at": "2026-11-23T06:11:41.832Z",
-        "status": "error",
-        "latency_ms": 149
-      },
-      {
-        "at": "2026-11-23T18:11:48.066Z",
-        "status": "error",
-        "latency_ms": 124
-      },
       {
         "at": "2026-11-24T06:11:51.825Z",
         "status": "error",
@@ -35385,19 +35023,14 @@
         "at": "2026-12-23T18:11:39.561Z",
         "status": "error",
         "latency_ms": 157
+      },
+      {
+        "at": "2026-12-24T06:11:56.473Z",
+        "status": "error",
+        "latency_ms": 158
       }
     ],
     "ollama/mimo-v2.6-pro": [
-      {
-        "at": "2026-11-23T06:11:44.980Z",
-        "status": "error",
-        "latency_ms": 154
-      },
-      {
-        "at": "2026-11-23T18:11:51.190Z",
-        "status": "error",
-        "latency_ms": 119
-      },
       {
         "at": "2026-11-24T06:11:55.003Z",
         "status": "error",
@@ -35697,19 +35330,14 @@
         "at": "2026-12-23T18:11:42.719Z",
         "status": "error",
         "latency_ms": 118
+      },
+      {
+        "at": "2026-12-24T06:11:59.631Z",
+        "status": "error",
+        "latency_ms": 157
       }
     ],
     "ollama/minimax-m3": [
-      {
-        "at": "2026-11-23T06:11:48.134Z",
-        "status": "error",
-        "latency_ms": 160
-      },
-      {
-        "at": "2026-11-23T18:11:54.309Z",
-        "status": "error",
-        "latency_ms": 118
-      },
       {
         "at": "2026-11-24T06:11:58.165Z",
         "status": "error",
@@ -36009,19 +35637,14 @@
         "at": "2026-12-23T18:11:45.838Z",
         "status": "error",
         "latency_ms": 151
+      },
+      {
+        "at": "2026-12-24T06:12:02.788Z",
+        "status": "error",
+        "latency_ms": 157
       }
     ],
     "ollama/minimax-m3.1-flash": [
-      {
-        "at": "2026-11-23T06:11:51.294Z",
-        "status": "error",
-        "latency_ms": 164
-      },
-      {
-        "at": "2026-11-23T18:11:57.427Z",
-        "status": "error",
-        "latency_ms": 116
-      },
       {
         "at": "2026-11-24T06:12:01.331Z",
         "status": "error",
@@ -36321,19 +35944,14 @@
         "at": "2026-12-23T18:11:48.989Z",
         "status": "error",
         "latency_ms": 150
+      },
+      {
+        "at": "2026-12-24T06:12:05.944Z",
+        "status": "error",
+        "latency_ms": 356
       }
     ],
     "ollama/mistral-large-4": [
-      {
-        "at": "2026-11-23T06:11:54.458Z",
-        "status": "error",
-        "latency_ms": 176
-      },
-      {
-        "at": "2026-11-23T18:12:00.543Z",
-        "status": "error",
-        "latency_ms": 137
-      },
       {
         "at": "2026-11-24T06:12:04.493Z",
         "status": "error",
@@ -36633,19 +36251,14 @@
         "at": "2026-12-23T18:11:52.140Z",
         "status": "error",
         "latency_ms": 147
+      },
+      {
+        "at": "2026-12-24T06:12:09.300Z",
+        "status": "error",
+        "latency_ms": 162
       }
     ],
     "ollama/muse-spark-open": [
-      {
-        "at": "2026-11-23T06:11:57.634Z",
-        "status": "error",
-        "latency_ms": 150
-      },
-      {
-        "at": "2026-11-23T18:12:03.680Z",
-        "status": "error",
-        "latency_ms": 117
-      },
       {
         "at": "2026-11-24T06:12:07.686Z",
         "status": "error",
@@ -36945,19 +36558,14 @@
         "at": "2026-12-23T18:11:55.286Z",
         "status": "error",
         "latency_ms": 119
+      },
+      {
+        "at": "2026-12-24T06:12:12.462Z",
+        "status": "error",
+        "latency_ms": 154
       }
     ],
     "ollama/nemotron-3-super": [
-      {
-        "at": "2026-11-23T06:12:00.784Z",
-        "status": "error",
-        "latency_ms": 155
-      },
-      {
-        "at": "2026-11-23T18:12:06.797Z",
-        "status": "error",
-        "latency_ms": 129
-      },
       {
         "at": "2026-11-24T06:12:10.872Z",
         "status": "error",
@@ -37257,19 +36865,14 @@
         "at": "2026-12-23T18:11:58.405Z",
         "status": "error",
         "latency_ms": 133
+      },
+      {
+        "at": "2026-12-24T06:12:15.617Z",
+        "status": "error",
+        "latency_ms": 160
       }
     ],
     "ollama/nemotron-3-ultra": [
-      {
-        "at": "2026-11-23T06:12:03.939Z",
-        "status": "error",
-        "latency_ms": 174
-      },
-      {
-        "at": "2026-11-23T18:12:09.926Z",
-        "status": "error",
-        "latency_ms": 131
-      },
       {
         "at": "2026-11-24T06:12:14.030Z",
         "status": "error",
@@ -37569,14 +37172,21 @@
         "at": "2026-12-23T18:12:01.539Z",
         "status": "error",
         "latency_ms": 136
+      },
+      {
+        "at": "2026-12-24T06:12:18.778Z",
+        "status": "error",
+        "latency_ms": 161
+      }
+    ],
+    "ollama/nemotron-3.5-super": [
+      {
+        "at": "2026-12-24T06:12:21.940Z",
+        "status": "error",
+        "latency_ms": 157
       }
     ],
     "openrouter/deepgram/flux-tts:free": [
-      {
-        "at": "2026-11-23T06:10:55.184Z",
-        "status": "gone",
-        "latency_ms": 173
-      },
       {
         "at": "2026-11-24T06:11:05.434Z",
         "status": "gone",
@@ -37726,14 +37336,14 @@
         "at": "2026-12-23T06:11:50.070Z",
         "status": "gone",
         "latency_ms": 148
+      },
+      {
+        "at": "2026-12-24T06:11:53.406Z",
+        "status": "gone",
+        "latency_ms": 138
       }
     ],
     "openrouter/fish-audio/s2.1-pro-free:free": [
-      {
-        "at": "2026-11-23T06:10:58.857Z",
-        "status": "responded",
-        "latency_ms": 402
-      },
       {
         "at": "2026-11-24T06:11:37.579Z",
         "status": "responded",
@@ -37883,6 +37493,11 @@
         "at": "2026-12-23T06:11:53.718Z",
         "status": "responded",
         "latency_ms": 363
+      },
+      {
+        "at": "2026-12-24T06:11:57.044Z",
+        "status": "responded",
+        "latency_ms": 392
       }
     ],
     "openrouter/google/gemma-4-26b-a4b-it:free": [
@@ -38124,6 +37739,11 @@
         "at": "2026-12-23T06:12:11.995Z",
         "status": "responded",
         "latency_ms": 397
+      },
+      {
+        "at": "2026-12-24T06:12:15.305Z",
+        "status": "responded",
+        "latency_ms": 425
       }
     ],
     "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
@@ -38336,6 +37956,11 @@
         "at": "2026-12-23T06:12:31.743Z",
         "status": "responded",
         "latency_ms": 438
+      },
+      {
+        "at": "2026-12-24T06:12:38.961Z",
+        "status": "responded",
+        "latency_ms": 458
       }
     ],
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free": [
@@ -38548,6 +38173,11 @@
         "at": "2026-12-23T06:12:54.739Z",
         "status": "responded",
         "latency_ms": 747
+      },
+      {
+        "at": "2026-12-24T06:13:06.596Z",
+        "status": "gone",
+        "latency_ms": 138
       }
     ],
     "openrouter/nvidia/nemotron-3.5-lightning:free": [
@@ -38760,6 +38390,11 @@
         "at": "2026-12-23T06:13:16.737Z",
         "status": "responded",
         "latency_ms": 424
+      },
+      {
+        "at": "2026-12-24T06:13:10.234Z",
+        "status": "responded",
+        "latency_ms": 461
       }
     ],
     "openrouter/nvidia/nemotron-3.5-super-vl:free": [
@@ -38972,6 +38607,11 @@
         "at": "2026-12-23T06:13:45.301Z",
         "status": "responded",
         "latency_ms": 697
+      },
+      {
+        "at": "2026-12-24T06:13:44.784Z",
+        "status": "responded",
+        "latency_ms": 507
       }
     ],
     "openrouter/particle-ai/particle-1:free": [
@@ -38979,6 +38619,11 @@
         "at": "2026-12-23T06:14:10.308Z",
         "status": "responded",
         "latency_ms": 1413
+      },
+      {
+        "at": "2026-12-24T06:14:11.116Z",
+        "status": "responded",
+        "latency_ms": 482
       }
     ],
     "openrouter/recursive/flint-v1.1:free": [
@@ -39136,6 +38781,11 @@
         "at": "2026-12-23T06:14:37.295Z",
         "status": "responded",
         "latency_ms": 859
+      },
+      {
+        "at": "2026-12-24T06:14:36.141Z",
+        "status": "responded",
+        "latency_ms": 1065
       }
     ],
     "openrouter/scaledown/toolcall:free": [
@@ -39308,6 +38958,11 @@
         "at": "2026-12-23T06:15:16.515Z",
         "status": "error",
         "latency_ms": 120
+      },
+      {
+        "at": "2026-12-24T06:15:24.093Z",
+        "status": "error",
+        "latency_ms": 115
       }
     ],
     "openrouter/z-ai/glm-5.3:free": [
@@ -39537,6 +39192,11 @@
         "at": "2026-12-23T18:10:33.312Z",
         "status": "responded",
         "latency_ms": 2209
+      },
+      {
+        "at": "2026-12-24T06:10:49.966Z",
+        "status": "responded",
+        "latency_ms": 1877
       }
     ],
     "openrouter/~z-ai/glm-latest:free": [
@@ -39557,16 +39217,6 @@
       }
     ],
     "requesty/google/gemma-4-31b-it": [
-      {
-        "at": "2026-11-23T06:10:47.482Z",
-        "status": "responded",
-        "latency_ms": 1798
-      },
-      {
-        "at": "2026-11-23T18:10:54.687Z",
-        "status": "responded",
-        "latency_ms": 1648
-      },
       {
         "at": "2026-11-24T06:10:57.888Z",
         "status": "responded",
@@ -39866,14 +39516,14 @@
         "at": "2026-12-23T18:10:33.343Z",
         "status": "responded",
         "latency_ms": 1545
+      },
+      {
+        "at": "2026-12-24T06:10:49.990Z",
+        "status": "responded",
+        "latency_ms": 1642
       }
     ],
     "requesty/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": [
-      {
-        "at": "2026-11-23T18:11:09.451Z",
-        "status": "responded",
-        "latency_ms": 375
-      },
       {
         "at": "2026-11-24T18:11:10.138Z",
         "status": "responded",
@@ -40168,14 +39818,14 @@
         "at": "2026-12-23T18:10:36.889Z",
         "status": "responded",
         "latency_ms": 502
+      },
+      {
+        "at": "2026-12-24T06:11:04.206Z",
+        "status": "responded",
+        "latency_ms": 528
       }
     ],
     "requesty/nvidia/nemotron-3-ultra-550b-a55b": [
-      {
-        "at": "2026-11-23T18:11:11.826Z",
-        "status": "responded",
-        "latency_ms": 1320
-      },
       {
         "at": "2026-11-24T18:11:12.567Z",
         "status": "responded",
@@ -40430,14 +40080,14 @@
         "at": "2026-12-23T18:10:39.392Z",
         "status": "responded",
         "latency_ms": 7772
+      },
+      {
+        "at": "2026-12-24T06:11:23.975Z",
+        "status": "gone",
+        "latency_ms": 200
       }
     ],
     "requesty/nvidia/nemotron-3.5-lightning-30b-a3b": [
-      {
-        "at": "2026-11-23T18:11:15.146Z",
-        "status": "responded",
-        "latency_ms": 321
-      },
       {
         "at": "2026-11-24T18:11:15.479Z",
         "status": "responded",
@@ -40707,14 +40357,14 @@
         "at": "2026-12-23T18:10:49.165Z",
         "status": "responded",
         "latency_ms": 435
+      },
+      {
+        "at": "2026-12-24T06:11:26.175Z",
+        "status": "responded",
+        "latency_ms": 477
       }
     ],
     "speechify/simba-3.0": [
-      {
-        "at": "2026-11-23T06:10:47.483Z",
-        "status": "responded",
-        "latency_ms": 2144
-      },
       {
         "at": "2026-11-24T06:10:57.888Z",
         "status": "responded",
@@ -40864,14 +40514,14 @@
         "at": "2026-12-23T06:10:33.930Z",
         "status": "responded",
         "latency_ms": 1403
+      },
+      {
+        "at": "2026-12-24T06:10:49.990Z",
+        "status": "responded",
+        "latency_ms": 1967
       }
     ],
     "speechify/simba-3.2": [
-      {
-        "at": "2026-11-23T06:10:51.128Z",
-        "status": "responded",
-        "latency_ms": 486
-      },
       {
         "at": "2026-11-24T06:11:01.547Z",
         "status": "responded",
@@ -41021,14 +40671,14 @@
         "at": "2026-12-23T06:10:36.833Z",
         "status": "responded",
         "latency_ms": 406
+      },
+      {
+        "at": "2026-12-24T06:10:53.457Z",
+        "status": "responded",
+        "latency_ms": 465
       }
     ],
     "speechify/simba-3.5": [
-      {
-        "at": "2026-11-23T06:10:53.113Z",
-        "status": "responded",
-        "latency_ms": 393
-      },
       {
         "at": "2026-11-24T06:11:03.507Z",
         "status": "responded",
@@ -41178,19 +40828,14 @@
         "at": "2026-12-23T06:10:38.739Z",
         "status": "responded",
         "latency_ms": 310
+      },
+      {
+        "at": "2026-12-24T06:10:55.421Z",
+        "status": "responded",
+        "latency_ms": 329
       }
     ],
     "zai/glm-4.5-flash": [
-      {
-        "at": "2026-11-23T06:10:47.478Z",
-        "status": "responded",
-        "latency_ms": 7999
-      },
-      {
-        "at": "2026-11-23T18:10:54.683Z",
-        "status": "slow",
-        "latency_ms": 30001
-      },
       {
         "at": "2026-11-24T06:10:57.883Z",
         "status": "responded",
@@ -41455,6 +41100,11 @@
         "at": "2026-12-23T18:10:33.339Z",
         "status": "responded",
         "latency_ms": 1501
+      },
+      {
+        "at": "2026-12-24T06:10:49.987Z",
+        "status": "responded",
+        "latency_ms": 1514
       }
     ],
     "zai/glm-4.6v-flash": [
@@ -41515,11 +41165,6 @@
       }
     ],
     "zai/glm-4.7-flash": [
-      {
-        "at": "2026-11-23T06:11:32.390Z",
-        "status": "responded",
-        "latency_ms": 17218
-      },
       {
         "at": "2026-11-24T06:11:37.016Z",
         "status": "responded",
@@ -41675,11 +41320,6 @@
   "tool_results": {
     "cloudflare/@cf/daily-co/phonellm-mini-alpha-2": [
       {
-        "at": "2026-11-23T06:11:18.607Z",
-        "status": "pass",
-        "latency_ms": 361
-      },
-      {
         "at": "2026-11-24T06:11:08.412Z",
         "status": "pass",
         "latency_ms": 260
@@ -41828,14 +41468,14 @@
         "at": "2026-12-23T06:10:45.184Z",
         "status": "pass",
         "latency_ms": 191
+      },
+      {
+        "at": "2026-12-24T06:11:01.017Z",
+        "status": "pass",
+        "latency_ms": 251
       }
     ],
     "cloudflare/@cf/ibm-granite/granite-4.0-h-micro": [
-      {
-        "at": "2026-11-23T06:11:24.357Z",
-        "status": "pass",
-        "latency_ms": 787
-      },
       {
         "at": "2026-11-24T06:11:13.807Z",
         "status": "pass",
@@ -41985,14 +41625,14 @@
         "at": "2026-12-23T06:10:50.780Z",
         "status": "pass",
         "latency_ms": 1513
+      },
+      {
+        "at": "2026-12-24T06:11:06.868Z",
+        "status": "pass",
+        "latency_ms": 1120
       }
     ],
     "cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct": [
-      {
-        "at": "2026-11-23T06:11:43.842Z",
-        "status": "pass",
-        "latency_ms": 709
-      },
       {
         "at": "2026-11-24T06:11:26.881Z",
         "status": "pass",
@@ -42142,14 +41782,14 @@
         "at": "2026-12-23T06:11:03.971Z",
         "status": "pass",
         "latency_ms": 587
+      },
+      {
+        "at": "2026-12-24T06:11:20.047Z",
+        "status": "pass",
+        "latency_ms": 684
       }
     ],
     "cloudflare/@cf/zai-org/glm-4.7-flash": [
-      {
-        "at": "2026-11-23T06:12:02.090Z",
-        "status": "pass",
-        "latency_ms": 7594
-      },
       {
         "at": "2026-11-24T06:11:44.384Z",
         "status": "pass",
@@ -42299,14 +41939,14 @@
         "at": "2026-12-23T06:11:19.171Z",
         "status": "pass",
         "latency_ms": 872
+      },
+      {
+        "at": "2026-12-24T06:11:36.164Z",
+        "status": "pass",
+        "latency_ms": 846
       }
     ],
     "cohere/command-a-03-2025": [
-      {
-        "at": "2026-11-23T06:11:02.663Z",
-        "status": "pass",
-        "latency_ms": 593
-      },
       {
         "at": "2026-11-24T06:11:15.847Z",
         "status": "pass",
@@ -42456,14 +42096,14 @@
         "at": "2026-12-23T06:10:57.087Z",
         "status": "pass",
         "latency_ms": 6182
+      },
+      {
+        "at": "2026-12-24T06:11:20.682Z",
+        "status": "pass",
+        "latency_ms": 662
       }
     ],
     "cohere/command-a-plus-05-2026": [
-      {
-        "at": "2026-11-23T06:11:23.356Z",
-        "status": "pass",
-        "latency_ms": 488
-      },
       {
         "at": "2026-11-24T06:11:23.737Z",
         "status": "pass",
@@ -42613,14 +42253,14 @@
         "at": "2026-12-23T06:11:10.549Z",
         "status": "pass",
         "latency_ms": 869
+      },
+      {
+        "at": "2026-12-24T06:11:28.543Z",
+        "status": "pass",
+        "latency_ms": 1859
       }
     ],
     "cohere/command-a-reasoning-08-2025": [
-      {
-        "at": "2026-11-23T06:11:31.105Z",
-        "status": "pass",
-        "latency_ms": 1097
-      },
       {
         "at": "2026-11-24T06:11:34.049Z",
         "status": "pass",
@@ -42765,14 +42405,14 @@
         "at": "2026-12-23T06:11:19.899Z",
         "status": "pass",
         "latency_ms": 6390
+      },
+      {
+        "at": "2026-12-24T06:11:37.673Z",
+        "status": "pass",
+        "latency_ms": 1842
       }
     ],
     "cohere/command-r-08-2024": [
-      {
-        "at": "2026-11-23T06:11:47.851Z",
-        "status": "pass",
-        "latency_ms": 1609
-      },
       {
         "at": "2026-11-24T06:11:45.765Z",
         "status": "pass",
@@ -42912,14 +42552,14 @@
         "at": "2026-12-23T06:11:37.906Z",
         "status": "pass",
         "latency_ms": 6124
+      },
+      {
+        "at": "2026-12-24T06:11:51.018Z",
+        "status": "pass",
+        "latency_ms": 16498
       }
     ],
     "cohere/command-r-plus-08-2024": [
-      {
-        "at": "2026-11-23T06:11:57.061Z",
-        "status": "pass",
-        "latency_ms": 1793
-      },
       {
         "at": "2026-11-24T06:11:57.609Z",
         "status": "pass",
@@ -43069,14 +42709,14 @@
         "at": "2026-12-23T06:11:51.177Z",
         "status": "pass",
         "latency_ms": 1513
+      },
+      {
+        "at": "2026-12-24T06:12:15.592Z",
+        "status": "pass",
+        "latency_ms": 16158
       }
     ],
     "cohere/command-r7b-12-2024": [
-      {
-        "at": "2026-11-23T06:12:06.022Z",
-        "status": "pass",
-        "latency_ms": 805
-      },
       {
         "at": "2026-11-24T06:12:06.559Z",
         "status": "pass",
@@ -43226,14 +42866,14 @@
         "at": "2026-12-23T06:12:00.035Z",
         "status": "pass",
         "latency_ms": 530
+      },
+      {
+        "at": "2026-12-24T06:12:38.931Z",
+        "status": "pass",
+        "latency_ms": 925
       }
     ],
     "cohere/north-mini-code-1.0": [
-      {
-        "at": "2026-11-23T06:12:13.992Z",
-        "status": "pass",
-        "latency_ms": 301
-      },
       {
         "at": "2026-11-24T06:12:14.449Z",
         "status": "pass",
@@ -43383,14 +43023,14 @@
         "at": "2026-12-23T06:12:07.728Z",
         "status": "pass",
         "latency_ms": 228
+      },
+      {
+        "at": "2026-12-24T06:12:55.694Z",
+        "status": "pass",
+        "latency_ms": 418
       }
     ],
     "google-ai-studio/gemini-2.5-flash": [
-      {
-        "at": "2026-11-23T06:10:49.143Z",
-        "status": "pass",
-        "latency_ms": 817
-      },
       {
         "at": "2026-11-24T06:10:59.314Z",
         "status": "pass",
@@ -43540,14 +43180,14 @@
         "at": "2026-12-23T06:10:43.872Z",
         "status": "pass",
         "latency_ms": 411
+      },
+      {
+        "at": "2026-12-24T06:10:52.223Z",
+        "status": "pass",
+        "latency_ms": 1089
       }
     ],
     "google-ai-studio/gemini-2.5-flash-lite": [
-      {
-        "at": "2026-11-23T06:10:56.418Z",
-        "status": "pass",
-        "latency_ms": 394
-      },
       {
         "at": "2026-11-24T06:11:06.965Z",
         "status": "pass",
@@ -43687,6 +43327,11 @@
         "at": "2026-12-23T06:10:50.934Z",
         "status": "pass",
         "latency_ms": 384
+      },
+      {
+        "at": "2026-12-24T06:11:02.382Z",
+        "status": "pass",
+        "latency_ms": 271
       }
     ],
     "google-ai-studio/gemini-3-flash-preview": [
@@ -43799,14 +43444,14 @@
         "at": "2026-12-23T06:11:01.645Z",
         "status": "pass",
         "latency_ms": 1572
+      },
+      {
+        "at": "2026-12-24T06:11:12.998Z",
+        "status": "pass",
+        "latency_ms": 2712
       }
     ],
     "google-ai-studio/gemini-3.1-flash-lite": [
-      {
-        "at": "2026-11-23T06:11:23.244Z",
-        "status": "error",
-        "latency_ms": 851
-      },
       {
         "at": "2026-11-24T06:11:35.479Z",
         "status": "error",
@@ -43921,14 +43566,14 @@
         "at": "2026-12-22T06:11:34.509Z",
         "status": "pass",
         "latency_ms": 425
+      },
+      {
+        "at": "2026-12-24T06:11:22.822Z",
+        "status": "pass",
+        "latency_ms": 358
       }
     ],
     "google-ai-studio/gemini-3.1-flash-lite-preview": [
-      {
-        "at": "2026-11-23T06:11:32.262Z",
-        "status": "error",
-        "latency_ms": 1495
-      },
       {
         "at": "2026-11-24T06:12:01.545Z",
         "status": "error",
@@ -44068,14 +43713,14 @@
         "at": "2026-12-23T06:11:39.786Z",
         "status": "pass",
         "latency_ms": 271
+      },
+      {
+        "at": "2026-12-24T06:11:29.442Z",
+        "status": "pass",
+        "latency_ms": 317
       }
     ],
     "google-ai-studio/gemini-3.5-flash": [
-      {
-        "at": "2026-11-23T06:11:51.617Z",
-        "status": "pass",
-        "latency_ms": 46445
-      },
       {
         "at": "2026-11-24T06:12:20.952Z",
         "status": "error",
@@ -44155,14 +43800,14 @@
         "at": "2026-12-14T06:11:13.169Z",
         "status": "pass",
         "latency_ms": 1299
+      },
+      {
+        "at": "2026-12-24T06:11:54.564Z",
+        "status": "pass",
+        "latency_ms": 18463
       }
     ],
     "google-ai-studio/gemini-3.5-flash-lite": [
-      {
-        "at": "2026-11-23T06:12:51.629Z",
-        "status": "pass",
-        "latency_ms": 534
-      },
       {
         "at": "2026-11-24T06:13:39.075Z",
         "status": "pass",
@@ -44307,14 +43952,14 @@
         "at": "2026-12-23T06:12:22.718Z",
         "status": "pass",
         "latency_ms": 381
+      },
+      {
+        "at": "2026-12-24T06:13:13.882Z",
+        "status": "pass",
+        "latency_ms": 442
       }
     ],
     "google-ai-studio/gemini-3.6-flash": [
-      {
-        "at": "2026-11-23T06:13:00.920Z",
-        "status": "pass",
-        "latency_ms": 41827
-      },
       {
         "at": "2026-11-25T06:12:46.778Z",
         "status": "pass",
@@ -44505,6 +44150,11 @@
         "at": "2026-12-22T06:13:38.147Z",
         "status": "error",
         "latency_ms": 850
+      },
+      {
+        "at": "2026-12-24T06:14:11.532Z",
+        "status": "pass",
+        "latency_ms": 7093
       }
     ],
     "google-ai-studio/gemini-helium": [
@@ -44629,11 +44279,6 @@
       }
     ],
     "groq/allam-2-7b": [
-      {
-        "at": "2026-11-23T06:10:48.447Z",
-        "status": "fail",
-        "latency_ms": 34
-      },
       {
         "at": "2026-11-24T06:10:58.734Z",
         "status": "fail",
@@ -44778,14 +44423,14 @@
         "at": "2026-12-23T06:10:34.724Z",
         "status": "fail",
         "latency_ms": 27
+      },
+      {
+        "at": "2026-12-24T06:10:50.800Z",
+        "status": "fail",
+        "latency_ms": 30
       }
     ],
     "groq/openai/gpt-oss-120b": [
-      {
-        "at": "2026-11-23T06:10:52.353Z",
-        "status": "pass",
-        "latency_ms": 246
-      },
       {
         "at": "2026-11-24T06:11:02.562Z",
         "status": "pass",
@@ -44935,14 +44580,14 @@
         "at": "2026-12-23T06:10:38.582Z",
         "status": "pass",
         "latency_ms": 176
+      },
+      {
+        "at": "2026-12-24T06:10:54.676Z",
+        "status": "pass",
+        "latency_ms": 101
       }
     ],
     "groq/openai/gpt-oss-20b": [
-      {
-        "at": "2026-11-23T06:10:55.852Z",
-        "status": "pass",
-        "latency_ms": 176
-      },
       {
         "at": "2026-11-24T06:11:06.092Z",
         "status": "pass",
@@ -45092,14 +44737,14 @@
         "at": "2026-12-23T06:10:41.700Z",
         "status": "pass",
         "latency_ms": 81
+      },
+      {
+        "at": "2026-12-24T06:10:57.615Z",
+        "status": "pass",
+        "latency_ms": 276
       }
     ],
     "groq/qwen/qwen3.8-27b": [
-      {
-        "at": "2026-11-23T06:10:58.616Z",
-        "status": "pass",
-        "latency_ms": 150
-      },
       {
         "at": "2026-11-24T06:11:08.991Z",
         "status": "pass",
@@ -45244,6 +44889,11 @@
         "at": "2026-12-23T06:10:44.483Z",
         "status": "pass",
         "latency_ms": 277
+      },
+      {
+        "at": "2026-12-24T06:11:00.511Z",
+        "status": "pass",
+        "latency_ms": 258
       }
     ],
     "kilo/liquid/lfm-3-1.7b:free": [
@@ -45261,14 +44911,14 @@
         "at": "2026-12-22T06:12:43.002Z",
         "status": "pass",
         "latency_ms": 686
+      },
+      {
+        "at": "2026-12-24T06:13:07.595Z",
+        "status": "pass",
+        "latency_ms": 3818
       }
     ],
     "kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
-      {
-        "at": "2026-11-23T06:13:56.049Z",
-        "status": "pass",
-        "latency_ms": 1400
-      },
       {
         "at": "2026-11-24T06:15:38.729Z",
         "status": "pass",
@@ -45403,14 +45053,14 @@
         "at": "2026-12-23T06:13:52.599Z",
         "status": "pass",
         "latency_ms": 1402
+      },
+      {
+        "at": "2026-12-24T06:14:33.573Z",
+        "status": "pass",
+        "latency_ms": 2355
       }
     ],
     "kilo/nvidia/nemotron-3-ultra-550b-a55b:free": [
-      {
-        "at": "2026-11-23T06:15:23.023Z",
-        "status": "pass",
-        "latency_ms": 1649
-      },
       {
         "at": "2026-11-24T06:17:07.233Z",
         "status": "pass",
@@ -45518,11 +45168,6 @@
       }
     ],
     "kilo/nvidia/nemotron-3.5-lightning:free": [
-      {
-        "at": "2026-11-23T06:17:07.862Z",
-        "status": "pass",
-        "latency_ms": 741
-      },
       {
         "at": "2026-11-24T06:18:41.187Z",
         "status": "pass",
@@ -45672,14 +45317,14 @@
         "at": "2026-12-23T06:16:51.826Z",
         "status": "pass",
         "latency_ms": 1826
+      },
+      {
+        "at": "2026-12-24T06:16:27.124Z",
+        "status": "pass",
+        "latency_ms": 807
       }
     ],
     "kilo/nvidia/nemotron-3.5-super-vl:free": [
-      {
-        "at": "2026-11-23T06:18:35.233Z",
-        "status": "pass",
-        "latency_ms": 1289
-      },
       {
         "at": "2026-11-24T06:20:07.533Z",
         "status": "pass",
@@ -45799,6 +45444,11 @@
         "at": "2026-12-23T06:18:27.308Z",
         "status": "pass",
         "latency_ms": 1432
+      },
+      {
+        "at": "2026-12-24T06:18:33.768Z",
+        "status": "pass",
+        "latency_ms": 1261
       }
     ],
     "kilo/prime-intellect/intellect-4:free": [
@@ -45883,6 +45533,11 @@
         "at": "2026-12-23T06:21:19.003Z",
         "status": "pass",
         "latency_ms": 8404
+      },
+      {
+        "at": "2026-12-24T06:21:28.902Z",
+        "status": "pass",
+        "latency_ms": 2437
       }
     ],
     "kilo/reflection/beam-contributor": [
@@ -45895,14 +45550,14 @@
         "at": "2026-12-23T06:23:10.430Z",
         "status": "pass",
         "latency_ms": 807
+      },
+      {
+        "at": "2026-12-24T06:23:10.222Z",
+        "status": "pass",
+        "latency_ms": 1128
       }
     ],
     "kilo/stealth/glyph-cluster": [
-      {
-        "at": "2026-11-23T06:24:27.653Z",
-        "status": "error",
-        "latency_ms": 610
-      },
       {
         "at": "2026-11-24T06:25:35.694Z",
         "status": "pass",
@@ -46079,6 +45734,11 @@
         "at": "2026-12-23T06:26:41.820Z",
         "status": "pass",
         "latency_ms": 675
+      },
+      {
+        "at": "2026-12-24T06:25:19.885Z",
+        "status": "pass",
+        "latency_ms": 869
       }
     ],
     "kilo/~recursive/flint-latest:free": [
@@ -46111,14 +45771,14 @@
         "at": "2026-12-23T06:10:55.682Z",
         "status": "pass",
         "latency_ms": 3111
+      },
+      {
+        "at": "2026-12-24T06:11:11.618Z",
+        "status": "pass",
+        "latency_ms": 8196
       }
     ],
     "mistral/codestral-2508": [
-      {
-        "at": "2026-11-23T06:10:50.072Z",
-        "status": "pass",
-        "latency_ms": 421
-      },
       {
         "at": "2026-11-24T06:11:00.395Z",
         "status": "pass",
@@ -46243,14 +45903,14 @@
         "at": "2026-12-23T06:10:37.096Z",
         "status": "error",
         "latency_ms": 4
+      },
+      {
+        "at": "2026-12-24T06:10:52.402Z",
+        "status": "pass",
+        "latency_ms": 372
       }
     ],
     "mistral/ministral-14b-2512": [
-      {
-        "at": "2026-11-23T06:10:59.245Z",
-        "status": "pass",
-        "latency_ms": 469
-      },
       {
         "at": "2026-11-24T06:11:09.939Z",
         "status": "pass",
@@ -46375,14 +46035,14 @@
         "at": "2026-12-23T06:10:53.083Z",
         "status": "pass",
         "latency_ms": 5245
+      },
+      {
+        "at": "2026-12-24T06:11:01.716Z",
+        "status": "pass",
+        "latency_ms": 621
       }
     ],
     "mistral/ministral-3b-2512": [
-      {
-        "at": "2026-11-23T06:11:09.241Z",
-        "status": "pass",
-        "latency_ms": 340
-      },
       {
         "at": "2026-11-24T06:11:19.173Z",
         "status": "pass",
@@ -46507,14 +46167,14 @@
         "at": "2026-12-23T06:11:16.380Z",
         "status": "pass",
         "latency_ms": 319
+      },
+      {
+        "at": "2026-12-24T06:11:11.821Z",
+        "status": "pass",
+        "latency_ms": 779
       }
     ],
     "mistral/ministral-8b-2512": [
-      {
-        "at": "2026-11-23T06:11:18.489Z",
-        "status": "pass",
-        "latency_ms": 421
-      },
       {
         "at": "2026-11-24T06:11:29.030Z",
         "status": "pass",
@@ -46639,14 +46299,14 @@
         "at": "2026-12-23T06:11:25.380Z",
         "status": "pass",
         "latency_ms": 511
+      },
+      {
+        "at": "2026-12-24T06:11:21.496Z",
+        "status": "pass",
+        "latency_ms": 421
       }
     ],
     "nvidia/minimaxai/minimax-m3.1-flash": [
-      {
-        "at": "2026-11-23T06:12:00.338Z",
-        "status": "pass",
-        "latency_ms": 903
-      },
       {
         "at": "2026-11-26T06:10:40.334Z",
         "status": "pass",
@@ -46776,11 +46436,6 @@
       }
     ],
     "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": [
-      {
-        "at": "2026-11-23T06:14:12.512Z",
-        "status": "pass",
-        "latency_ms": 1119
-      },
       {
         "at": "2026-11-24T06:16:23.522Z",
         "status": "pass",
@@ -46930,14 +46585,14 @@
         "at": "2026-12-23T06:12:15.559Z",
         "status": "pass",
         "latency_ms": 1461
+      },
+      {
+        "at": "2026-12-24T06:12:31.749Z",
+        "status": "pass",
+        "latency_ms": 3321
       }
     ],
     "nvidia/nvidia/nemotron-3-ultra-550b-a55b": [
-      {
-        "at": "2026-11-23T06:14:26.301Z",
-        "status": "pass",
-        "latency_ms": 1666
-      },
       {
         "at": "2026-11-24T06:16:36.821Z",
         "status": "pass",
@@ -47076,11 +46731,6 @@
     ],
     "nvidia/nvidia/nemotron-3.5-bolt-e4b": [
       {
-        "at": "2026-11-23T06:14:41.973Z",
-        "status": "pass",
-        "latency_ms": 380
-      },
-      {
         "at": "2026-11-24T06:16:59.197Z",
         "status": "pass",
         "latency_ms": 362
@@ -47187,11 +46837,6 @@
       }
     ],
     "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b": [
-      {
-        "at": "2026-11-23T06:14:50.118Z",
-        "status": "pass",
-        "latency_ms": 272
-      },
       {
         "at": "2026-11-24T06:17:07.664Z",
         "status": "pass",
@@ -47341,14 +46986,14 @@
         "at": "2026-12-23T06:13:29.864Z",
         "status": "pass",
         "latency_ms": 511
+      },
+      {
+        "at": "2026-12-24T06:13:24.971Z",
+        "status": "pass",
+        "latency_ms": 1115
       }
     ],
     "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b": [
-      {
-        "at": "2026-11-23T06:15:07.564Z",
-        "status": "pass",
-        "latency_ms": 966
-      },
       {
         "at": "2026-11-24T06:17:26.304Z",
         "status": "pass",
@@ -47493,6 +47138,11 @@
         "at": "2026-12-23T06:13:46.828Z",
         "status": "pass",
         "latency_ms": 2376
+      },
+      {
+        "at": "2026-12-24T06:13:49.856Z",
+        "status": "pass",
+        "latency_ms": 1293
       }
     ],
     "nvidia/nvidia/riva-translate-4b-instruct-v2": [
@@ -47598,11 +47248,6 @@
       }
     ],
     "nvidia/poolside/laguna-xs-2.1": [
-      {
-        "at": "2026-11-23T06:15:50.284Z",
-        "status": "pass",
-        "latency_ms": 473
-      },
       {
         "at": "2026-11-24T06:17:49.083Z",
         "status": "pass",
@@ -47752,6 +47397,11 @@
         "at": "2026-12-23T06:14:35.961Z",
         "status": "pass",
         "latency_ms": 2070
+      },
+      {
+        "at": "2026-12-24T06:14:38.770Z",
+        "status": "pass",
+        "latency_ms": 682
       }
     ],
     "nvidia/qwen/qwen4-35b-a3b": [
@@ -47794,6 +47444,11 @@
         "at": "2026-12-22T06:14:49.261Z",
         "status": "pass",
         "latency_ms": 740
+      },
+      {
+        "at": "2026-12-24T06:15:05.417Z",
+        "status": "pass",
+        "latency_ms": 19245
       }
     ],
     "nvidia/stepfun-ai/step-5-preview": [
@@ -47973,6 +47628,11 @@
         "at": "2026-12-22T06:15:35.613Z",
         "status": "pass",
         "latency_ms": 1156
+      },
+      {
+        "at": "2026-12-24T06:16:40.991Z",
+        "status": "pass",
+        "latency_ms": 734
       }
     ],
     "nvidia/thinkingmachines/inkling-2-small": [
@@ -48070,6 +47730,11 @@
         "at": "2026-12-23T06:16:11.342Z",
         "status": "pass",
         "latency_ms": 43115
+      },
+      {
+        "at": "2026-12-24T06:17:02.552Z",
+        "status": "pass",
+        "latency_ms": 29548
       }
     ],
     "nvidia/z-ai/glm-5.3-flash": [
@@ -48214,6 +47879,11 @@
         "at": "2026-12-23T06:12:15.891Z",
         "status": "pass",
         "latency_ms": 457
+      },
+      {
+        "at": "2026-12-24T06:12:19.230Z",
+        "status": "pass",
+        "latency_ms": 727
       }
     ],
     "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
@@ -48341,6 +48011,11 @@
         "at": "2026-12-23T06:12:35.681Z",
         "status": "pass",
         "latency_ms": 1600
+      },
+      {
+        "at": "2026-12-24T06:12:42.919Z",
+        "status": "pass",
+        "latency_ms": 2551
       }
     ],
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free": [
@@ -48585,6 +48260,11 @@
         "at": "2026-12-23T06:13:20.661Z",
         "status": "pass",
         "latency_ms": 823
+      },
+      {
+        "at": "2026-12-24T06:13:14.195Z",
+        "status": "pass",
+        "latency_ms": 961
       }
     ],
     "openrouter/nvidia/nemotron-3.5-super-vl:free": [
@@ -48712,6 +48392,11 @@
         "at": "2026-12-23T06:13:49.499Z",
         "status": "pass",
         "latency_ms": 2616
+      },
+      {
+        "at": "2026-12-24T06:13:48.792Z",
+        "status": "pass",
+        "latency_ms": 2254
       }
     ],
     "openrouter/particle-ai/particle-1:free": [
@@ -48719,6 +48404,11 @@
         "at": "2026-12-23T06:14:15.222Z",
         "status": "pass",
         "latency_ms": 762
+      },
+      {
+        "at": "2026-12-24T06:14:15.098Z",
+        "status": "pass",
+        "latency_ms": 857
       }
     ],
     "openrouter/recursive/flint-v1.1:free": [
@@ -48821,6 +48511,11 @@
         "at": "2026-12-23T06:14:41.654Z",
         "status": "pass",
         "latency_ms": 3730
+      },
+      {
+        "at": "2026-12-24T06:14:40.706Z",
+        "status": "pass",
+        "latency_ms": 3164
       }
     ],
     "openrouter/~recursive/flint-latest:free": [
@@ -48928,14 +48623,14 @@
         "at": "2026-12-23T06:10:38.393Z",
         "status": "pass",
         "latency_ms": 1593
+      },
+      {
+        "at": "2026-12-24T06:10:55.342Z",
+        "status": "pass",
+        "latency_ms": 2413
       }
     ],
     "requesty/google/gemma-4-31b-it": [
-      {
-        "at": "2026-11-23T06:10:51.281Z",
-        "status": "pass",
-        "latency_ms": 2397
-      },
       {
         "at": "2026-11-24T06:11:01.682Z",
         "status": "pass",
@@ -49085,6 +48780,11 @@
         "at": "2026-12-23T06:10:37.602Z",
         "status": "pass",
         "latency_ms": 2518
+      },
+      {
+        "at": "2026-12-24T06:10:53.633Z",
+        "status": "pass",
+        "latency_ms": 2315
       }
     ],
     "requesty/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": [
@@ -49232,6 +48932,11 @@
         "at": "2026-12-23T06:10:52.633Z",
         "status": "pass",
         "latency_ms": 1873
+      },
+      {
+        "at": "2026-12-24T06:11:06.735Z",
+        "status": "pass",
+        "latency_ms": 1764
       }
     ],
     "requesty/nvidia/nemotron-3-ultra-550b-a55b": [
@@ -49451,14 +49156,14 @@
         "at": "2026-12-23T06:11:27.252Z",
         "status": "pass",
         "latency_ms": 1216
+      },
+      {
+        "at": "2026-12-24T06:11:28.653Z",
+        "status": "pass",
+        "latency_ms": 2699
       }
     ],
     "zai/glm-4.5-flash": [
-      {
-        "at": "2026-11-23T06:10:57.476Z",
-        "status": "pass",
-        "latency_ms": 9214
-      },
       {
         "at": "2026-11-24T06:11:01.234Z",
         "status": "pass",
@@ -49558,14 +49263,14 @@
         "at": "2026-12-23T06:10:37.840Z",
         "status": "pass",
         "latency_ms": 4019
+      },
+      {
+        "at": "2026-12-24T06:10:53.502Z",
+        "status": "pass",
+        "latency_ms": 4882
       }
     ],
     "zai/glm-4.7-flash": [
-      {
-        "at": "2026-11-23T06:11:51.607Z",
-        "status": "pass",
-        "latency_ms": 12344
-      },
       {
         "at": "2026-11-29T06:11:04.421Z",
         "status": "pass",
@@ -49590,11 +49295,6 @@
   },
   "multi_tool_results": {
     "cloudflare/@cf/daily-co/phonellm-mini-alpha-2": [
-      {
-        "at": "2026-11-23T06:11:18.607Z",
-        "status": "pass",
-        "latency_ms": 324
-      },
       {
         "at": "2026-11-24T06:11:08.412Z",
         "status": "pass",
@@ -49744,14 +49444,14 @@
         "at": "2026-12-23T06:10:45.184Z",
         "status": "pass",
         "latency_ms": 232
+      },
+      {
+        "at": "2026-12-24T06:11:01.017Z",
+        "status": "pass",
+        "latency_ms": 268
       }
     ],
     "cloudflare/@cf/ibm-granite/granite-4.0-h-micro": [
-      {
-        "at": "2026-11-23T06:11:24.357Z",
-        "status": "pass",
-        "latency_ms": 882
-      },
       {
         "at": "2026-11-24T06:11:13.807Z",
         "status": "pass",
@@ -49901,14 +49601,14 @@
         "at": "2026-12-23T06:10:50.780Z",
         "status": "pass",
         "latency_ms": 1251
+      },
+      {
+        "at": "2026-12-24T06:11:06.868Z",
+        "status": "pass",
+        "latency_ms": 1837
       }
     ],
     "cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct": [
-      {
-        "at": "2026-11-23T06:11:43.842Z",
-        "status": "pass",
-        "latency_ms": 1915
-      },
       {
         "at": "2026-11-24T06:11:26.881Z",
         "status": "pass",
@@ -50058,14 +49758,14 @@
         "at": "2026-12-23T06:11:03.971Z",
         "status": "pass",
         "latency_ms": 579
+      },
+      {
+        "at": "2026-12-24T06:11:20.047Z",
+        "status": "pass",
+        "latency_ms": 710
       }
     ],
     "cloudflare/@cf/zai-org/glm-4.7-flash": [
-      {
-        "at": "2026-11-23T06:12:02.090Z",
-        "status": "pass",
-        "latency_ms": 9829
-      },
       {
         "at": "2026-11-24T06:11:44.384Z",
         "status": "pass",
@@ -50215,14 +49915,14 @@
         "at": "2026-12-23T06:11:19.171Z",
         "status": "pass",
         "latency_ms": 1246
+      },
+      {
+        "at": "2026-12-24T06:11:36.164Z",
+        "status": "pass",
+        "latency_ms": 1005
       }
     ],
     "cohere/command-a-03-2025": [
-      {
-        "at": "2026-11-23T06:11:02.663Z",
-        "status": "pass",
-        "latency_ms": 5186
-      },
       {
         "at": "2026-11-30T06:11:02.989Z",
         "status": "pass",
@@ -50352,6 +50052,11 @@
         "at": "2026-12-17T06:12:09.112Z",
         "status": "pass",
         "latency_ms": 656
+      },
+      {
+        "at": "2026-12-24T06:12:38.931Z",
+        "status": "pass",
+        "latency_ms": 625
       }
     ],
     "cohere/north-mini-code-1.0": [
@@ -50377,11 +50082,6 @@
       }
     ],
     "google-ai-studio/gemini-2.5-flash": [
-      {
-        "at": "2026-11-23T06:10:49.143Z",
-        "status": "pass",
-        "latency_ms": 699
-      },
       {
         "at": "2026-11-24T06:10:59.314Z",
         "status": "pass",
@@ -50531,6 +50231,11 @@
         "at": "2026-12-23T06:10:43.872Z",
         "status": "pass",
         "latency_ms": 1803
+      },
+      {
+        "at": "2026-12-24T06:10:52.223Z",
+        "status": "pass",
+        "latency_ms": 3945
       }
     ],
     "google-ai-studio/gemini-2.5-flash-lite": [
@@ -50673,6 +50378,11 @@
         "at": "2026-12-23T06:10:50.934Z",
         "status": "pass",
         "latency_ms": 450
+      },
+      {
+        "at": "2026-12-24T06:11:02.382Z",
+        "status": "pass",
+        "latency_ms": 492
       }
     ],
     "google-ai-studio/gemini-3-flash-preview": [
@@ -50755,14 +50465,14 @@
         "at": "2026-12-23T06:11:01.645Z",
         "status": "pass",
         "latency_ms": 553
+      },
+      {
+        "at": "2026-12-24T06:11:12.998Z",
+        "status": "pass",
+        "latency_ms": 793
       }
     ],
     "google-ai-studio/gemini-3.1-flash-lite": [
-      {
-        "at": "2026-11-23T06:11:23.244Z",
-        "status": "error",
-        "latency_ms": 851
-      },
       {
         "at": "2026-11-24T06:11:35.479Z",
         "status": "error",
@@ -50877,14 +50587,14 @@
         "at": "2026-12-22T06:11:34.509Z",
         "status": "pass",
         "latency_ms": 2029
+      },
+      {
+        "at": "2026-12-24T06:11:22.822Z",
+        "status": "pass",
+        "latency_ms": 389
       }
     ],
     "google-ai-studio/gemini-3.1-flash-lite-preview": [
-      {
-        "at": "2026-11-23T06:11:32.262Z",
-        "status": "error",
-        "latency_ms": 1495
-      },
       {
         "at": "2026-11-24T06:12:01.545Z",
         "status": "error",
@@ -51024,14 +50734,14 @@
         "at": "2026-12-23T06:11:39.786Z",
         "status": "pass",
         "latency_ms": 462
+      },
+      {
+        "at": "2026-12-24T06:11:29.442Z",
+        "status": "pass",
+        "latency_ms": 376
       }
     ],
     "google-ai-studio/gemini-3.5-flash": [
-      {
-        "at": "2026-11-23T06:11:51.617Z",
-        "status": "pass",
-        "latency_ms": 2790
-      },
       {
         "at": "2026-11-24T06:12:20.952Z",
         "status": "error",
@@ -51111,14 +50821,14 @@
         "at": "2026-12-14T06:11:13.169Z",
         "status": "pass",
         "latency_ms": 24939
+      },
+      {
+        "at": "2026-12-24T06:11:54.564Z",
+        "status": "pass",
+        "latency_ms": 22100
       }
     ],
     "google-ai-studio/gemini-3.5-flash-lite": [
-      {
-        "at": "2026-11-23T06:12:51.629Z",
-        "status": "pass",
-        "latency_ms": 554
-      },
       {
         "at": "2026-11-24T06:13:39.075Z",
         "status": "pass",
@@ -51263,14 +50973,14 @@
         "at": "2026-12-23T06:12:22.718Z",
         "status": "pass",
         "latency_ms": 4091
+      },
+      {
+        "at": "2026-12-24T06:13:13.882Z",
+        "status": "pass",
+        "latency_ms": 1632
       }
     ],
     "google-ai-studio/gemini-3.6-flash": [
-      {
-        "at": "2026-11-23T06:13:00.920Z",
-        "status": "pass",
-        "latency_ms": 5363
-      },
       {
         "at": "2026-11-26T06:11:11.607Z",
         "status": "error",
@@ -51441,6 +51151,11 @@
         "at": "2026-12-22T06:13:38.147Z",
         "status": "error",
         "latency_ms": 850
+      },
+      {
+        "at": "2026-12-24T06:14:11.532Z",
+        "status": "pass",
+        "latency_ms": 651
       }
     ],
     "google-ai-studio/gemini-helium": [
@@ -51565,11 +51280,6 @@
       }
     ],
     "groq/allam-2-7b": [
-      {
-        "at": "2026-11-23T06:10:48.447Z",
-        "status": "fail",
-        "latency_ms": 34
-      },
       {
         "at": "2026-11-24T06:10:58.734Z",
         "status": "fail",
@@ -51714,14 +51424,14 @@
         "at": "2026-12-23T06:10:34.724Z",
         "status": "fail",
         "latency_ms": 27
+      },
+      {
+        "at": "2026-12-24T06:10:50.800Z",
+        "status": "fail",
+        "latency_ms": 30
       }
     ],
     "groq/openai/gpt-oss-120b": [
-      {
-        "at": "2026-11-23T06:10:52.353Z",
-        "status": "pass",
-        "latency_ms": 315
-      },
       {
         "at": "2026-11-24T06:11:02.562Z",
         "status": "pass",
@@ -51871,14 +51581,14 @@
         "at": "2026-12-23T06:10:38.582Z",
         "status": "pass",
         "latency_ms": 318
+      },
+      {
+        "at": "2026-12-24T06:10:54.676Z",
+        "status": "pass",
+        "latency_ms": 299
       }
     ],
     "groq/openai/gpt-oss-20b": [
-      {
-        "at": "2026-11-23T06:10:55.852Z",
-        "status": "pass",
-        "latency_ms": 251
-      },
       {
         "at": "2026-11-24T06:11:06.092Z",
         "status": "pass",
@@ -52028,14 +51738,14 @@
         "at": "2026-12-23T06:10:41.700Z",
         "status": "pass",
         "latency_ms": 232
+      },
+      {
+        "at": "2026-12-24T06:10:57.615Z",
+        "status": "pass",
+        "latency_ms": 308
       }
     ],
     "groq/qwen/qwen3.8-27b": [
-      {
-        "at": "2026-11-23T06:10:58.616Z",
-        "status": "pass",
-        "latency_ms": 107
-      },
       {
         "at": "2026-11-24T06:11:08.991Z",
         "status": "pass",
@@ -52165,6 +51875,11 @@
         "at": "2026-12-23T06:10:44.483Z",
         "status": "pass",
         "latency_ms": 703
+      },
+      {
+        "at": "2026-12-24T06:11:00.511Z",
+        "status": "pass",
+        "latency_ms": 238
       }
     ],
     "kilo/liquid/lfm-3-1.7b:free": [
@@ -52182,14 +51897,14 @@
         "at": "2026-12-22T06:12:43.002Z",
         "status": "pass",
         "latency_ms": 1217
+      },
+      {
+        "at": "2026-12-24T06:13:07.595Z",
+        "status": "pass",
+        "latency_ms": 1206
       }
     ],
     "kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
-      {
-        "at": "2026-11-23T06:13:56.049Z",
-        "status": "pass",
-        "latency_ms": 1951
-      },
       {
         "at": "2026-11-24T06:15:38.729Z",
         "status": "pass",
@@ -52324,14 +52039,14 @@
         "at": "2026-12-23T06:13:52.599Z",
         "status": "pass",
         "latency_ms": 1926
+      },
+      {
+        "at": "2026-12-24T06:14:33.573Z",
+        "status": "pass",
+        "latency_ms": 2742
       }
     ],
     "kilo/nvidia/nemotron-3-ultra-550b-a55b:free": [
-      {
-        "at": "2026-11-23T06:15:23.023Z",
-        "status": "pass",
-        "latency_ms": 2324
-      },
       {
         "at": "2026-11-24T06:17:07.233Z",
         "status": "pass",
@@ -52439,11 +52154,6 @@
       }
     ],
     "kilo/nvidia/nemotron-3.5-lightning:free": [
-      {
-        "at": "2026-11-23T06:17:07.862Z",
-        "status": "pass",
-        "latency_ms": 615
-      },
       {
         "at": "2026-11-24T06:18:41.187Z",
         "status": "pass",
@@ -52593,14 +52303,14 @@
         "at": "2026-12-23T06:16:51.826Z",
         "status": "pass",
         "latency_ms": 1424
+      },
+      {
+        "at": "2026-12-24T06:16:27.124Z",
+        "status": "pass",
+        "latency_ms": 1156
       }
     ],
     "kilo/nvidia/nemotron-3.5-super-vl:free": [
-      {
-        "at": "2026-11-23T06:18:35.233Z",
-        "status": "pass",
-        "latency_ms": 771
-      },
       {
         "at": "2026-11-24T06:20:07.533Z",
         "status": "pass",
@@ -52720,6 +52430,11 @@
         "at": "2026-12-23T06:18:27.308Z",
         "status": "pass",
         "latency_ms": 1248
+      },
+      {
+        "at": "2026-12-24T06:18:33.768Z",
+        "status": "pass",
+        "latency_ms": 1127
       }
     ],
     "kilo/prime-intellect/intellect-4:free": [
@@ -52804,6 +52519,11 @@
         "at": "2026-12-23T06:21:19.003Z",
         "status": "pass",
         "latency_ms": 4426
+      },
+      {
+        "at": "2026-12-24T06:21:28.902Z",
+        "status": "pass",
+        "latency_ms": 3934
       }
     ],
     "kilo/reflection/beam-contributor": [
@@ -52816,14 +52536,14 @@
         "at": "2026-12-23T06:23:10.430Z",
         "status": "pass",
         "latency_ms": 1381
+      },
+      {
+        "at": "2026-12-24T06:23:10.222Z",
+        "status": "pass",
+        "latency_ms": 1868
       }
     ],
     "kilo/stealth/glyph-cluster": [
-      {
-        "at": "2026-11-23T06:24:27.653Z",
-        "status": "error",
-        "latency_ms": 610
-      },
       {
         "at": "2026-11-24T06:25:35.694Z",
         "status": "pass",
@@ -53000,6 +52720,11 @@
         "at": "2026-12-23T06:26:41.820Z",
         "status": "pass",
         "latency_ms": 909
+      },
+      {
+        "at": "2026-12-24T06:25:19.885Z",
+        "status": "pass",
+        "latency_ms": 573
       }
     ],
     "kilo/~recursive/flint-latest:free": [
@@ -53032,6 +52757,11 @@
         "at": "2026-12-23T06:10:55.682Z",
         "status": "pass",
         "latency_ms": 4788
+      },
+      {
+        "at": "2026-12-24T06:11:11.618Z",
+        "status": "pass",
+        "latency_ms": 3053
       }
     ],
     "mistral/codestral-2508": [
@@ -53047,11 +52777,6 @@
       }
     ],
     "mistral/ministral-14b-2512": [
-      {
-        "at": "2026-11-23T06:10:59.245Z",
-        "status": "pass",
-        "latency_ms": 461
-      },
       {
         "at": "2026-12-03T06:11:01.260Z",
         "status": "pass",
@@ -53071,6 +52796,11 @@
         "at": "2026-12-23T06:10:53.083Z",
         "status": "pass",
         "latency_ms": 4206
+      },
+      {
+        "at": "2026-12-24T06:11:01.716Z",
+        "status": "pass",
+        "latency_ms": 926
       }
     ],
     "mistral/ministral-3b-2512": [
@@ -53108,11 +52838,6 @@
       }
     ],
     "nvidia/minimaxai/minimax-m3.1-flash": [
-      {
-        "at": "2026-11-23T06:12:00.338Z",
-        "status": "pass",
-        "latency_ms": 1987
-      },
       {
         "at": "2026-11-26T06:10:40.334Z",
         "status": "pass",
@@ -53242,11 +52967,6 @@
       }
     ],
     "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": [
-      {
-        "at": "2026-11-23T06:14:12.512Z",
-        "status": "pass",
-        "latency_ms": 1509
-      },
       {
         "at": "2026-11-24T06:16:23.522Z",
         "status": "pass",
@@ -53396,14 +53116,14 @@
         "at": "2026-12-23T06:12:15.559Z",
         "status": "pass",
         "latency_ms": 1558
+      },
+      {
+        "at": "2026-12-24T06:12:31.749Z",
+        "status": "pass",
+        "latency_ms": 2353
       }
     ],
     "nvidia/nvidia/nemotron-3-ultra-550b-a55b": [
-      {
-        "at": "2026-11-23T06:14:26.301Z",
-        "status": "pass",
-        "latency_ms": 2262
-      },
       {
         "at": "2026-11-24T06:16:36.821Z",
         "status": "pass",
@@ -53542,11 +53262,6 @@
     ],
     "nvidia/nvidia/nemotron-3.5-bolt-e4b": [
       {
-        "at": "2026-11-23T06:14:41.973Z",
-        "status": "pass",
-        "latency_ms": 392
-      },
-      {
         "at": "2026-11-24T06:16:59.197Z",
         "status": "pass",
         "latency_ms": 464
@@ -53653,11 +53368,6 @@
       }
     ],
     "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b": [
-      {
-        "at": "2026-11-23T06:14:50.118Z",
-        "status": "pass",
-        "latency_ms": 4171
-      },
       {
         "at": "2026-11-24T06:17:07.664Z",
         "status": "pass",
@@ -53807,14 +53517,14 @@
         "at": "2026-12-23T06:13:29.864Z",
         "status": "pass",
         "latency_ms": 728
+      },
+      {
+        "at": "2026-12-24T06:13:24.971Z",
+        "status": "pass",
+        "latency_ms": 822
       }
     ],
     "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b": [
-      {
-        "at": "2026-11-23T06:15:07.564Z",
-        "status": "pass",
-        "latency_ms": 656
-      },
       {
         "at": "2026-11-24T06:17:26.304Z",
         "status": "pass",
@@ -53959,6 +53669,11 @@
         "at": "2026-12-23T06:13:46.828Z",
         "status": "pass",
         "latency_ms": 1163
+      },
+      {
+        "at": "2026-12-24T06:13:49.856Z",
+        "status": "pass",
+        "latency_ms": 910
       }
     ],
     "nvidia/nvidia/riva-translate-4b-instruct-v2": [
@@ -54064,11 +53779,6 @@
       }
     ],
     "nvidia/poolside/laguna-xs-2.1": [
-      {
-        "at": "2026-11-23T06:15:50.284Z",
-        "status": "pass",
-        "latency_ms": 369
-      },
       {
         "at": "2026-11-24T06:17:49.083Z",
         "status": "pass",
@@ -54218,6 +53928,11 @@
         "at": "2026-12-23T06:14:35.961Z",
         "status": "pass",
         "latency_ms": 2380
+      },
+      {
+        "at": "2026-12-24T06:14:38.770Z",
+        "status": "pass",
+        "latency_ms": 450
       }
     ],
     "nvidia/qwen/qwen4-35b-a3b": [
@@ -54260,6 +53975,11 @@
         "at": "2026-12-22T06:14:49.261Z",
         "status": "pass",
         "latency_ms": 794
+      },
+      {
+        "at": "2026-12-24T06:15:05.417Z",
+        "status": "pass",
+        "latency_ms": 15121
       }
     ],
     "nvidia/stepfun-ai/step-5-preview": [
@@ -54439,6 +54159,11 @@
         "at": "2026-12-22T06:15:35.613Z",
         "status": "pass",
         "latency_ms": 534
+      },
+      {
+        "at": "2026-12-24T06:16:40.991Z",
+        "status": "pass",
+        "latency_ms": 1883
       }
     ],
     "nvidia/thinkingmachines/inkling-2-small": [
@@ -54536,6 +54261,11 @@
         "at": "2026-12-23T06:16:11.342Z",
         "status": "pass",
         "latency_ms": 58815
+      },
+      {
+        "at": "2026-12-24T06:17:02.552Z",
+        "status": "pass",
+        "latency_ms": 14810
       }
     ],
     "nvidia/z-ai/glm-5.3-flash": [
@@ -54650,6 +54380,11 @@
         "at": "2026-12-23T06:12:15.891Z",
         "status": "pass",
         "latency_ms": 895
+      },
+      {
+        "at": "2026-12-24T06:12:19.230Z",
+        "status": "pass",
+        "latency_ms": 1107
       }
     ],
     "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
@@ -54777,6 +54512,11 @@
         "at": "2026-12-23T06:12:35.681Z",
         "status": "pass",
         "latency_ms": 1659
+      },
+      {
+        "at": "2026-12-24T06:12:42.919Z",
+        "status": "pass",
+        "latency_ms": 2975
       }
     ],
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free": [
@@ -55021,6 +54761,11 @@
         "at": "2026-12-23T06:13:20.661Z",
         "status": "pass",
         "latency_ms": 1137
+      },
+      {
+        "at": "2026-12-24T06:13:14.195Z",
+        "status": "pass",
+        "latency_ms": 861
       }
     ],
     "openrouter/nvidia/nemotron-3.5-super-vl:free": [
@@ -55148,6 +54893,11 @@
         "at": "2026-12-23T06:13:49.499Z",
         "status": "pass",
         "latency_ms": 1230
+      },
+      {
+        "at": "2026-12-24T06:13:48.792Z",
+        "status": "pass",
+        "latency_ms": 2519
       }
     ],
     "openrouter/particle-ai/particle-1:free": [
@@ -55257,6 +55007,11 @@
         "at": "2026-12-23T06:14:41.654Z",
         "status": "pass",
         "latency_ms": 1555
+      },
+      {
+        "at": "2026-12-24T06:14:40.706Z",
+        "status": "pass",
+        "latency_ms": 1675
       }
     ],
     "openrouter/~recursive/flint-latest:free": [
@@ -55364,14 +55119,14 @@
         "at": "2026-12-23T06:10:38.393Z",
         "status": "pass",
         "latency_ms": 3545
+      },
+      {
+        "at": "2026-12-24T06:10:55.342Z",
+        "status": "pass",
+        "latency_ms": 4086
       }
     ],
     "requesty/google/gemma-4-31b-it": [
-      {
-        "at": "2026-11-23T06:10:51.281Z",
-        "status": "pass",
-        "latency_ms": 1547
-      },
       {
         "at": "2026-11-24T06:11:01.682Z",
         "status": "pass",
@@ -55668,6 +55423,11 @@
         "at": "2026-12-23T06:10:52.633Z",
         "status": "pass",
         "latency_ms": 1579
+      },
+      {
+        "at": "2026-12-24T06:11:06.735Z",
+        "status": "pass",
+        "latency_ms": 1786
       }
     ],
     "requesty/nvidia/nemotron-3-ultra-550b-a55b": [
@@ -55857,14 +55617,14 @@
         "at": "2026-12-23T06:11:27.252Z",
         "status": "pass",
         "latency_ms": 1101
+      },
+      {
+        "at": "2026-12-24T06:11:28.653Z",
+        "status": "pass",
+        "latency_ms": 924
       }
     ],
     "zai/glm-4.5-flash": [
-      {
-        "at": "2026-11-23T06:10:57.476Z",
-        "status": "pass",
-        "latency_ms": 2236
-      },
       {
         "at": "2026-11-24T06:11:01.234Z",
         "status": "pass",
@@ -55959,14 +55719,14 @@
         "at": "2026-12-23T06:10:37.840Z",
         "status": "pass",
         "latency_ms": 2889
+      },
+      {
+        "at": "2026-12-24T06:10:53.502Z",
+        "status": "pass",
+        "latency_ms": 3508
       }
     ],
     "zai/glm-4.7-flash": [
-      {
-        "at": "2026-11-23T06:11:51.607Z",
-        "status": "pass",
-        "latency_ms": 52482
-      },
       {
         "at": "2026-11-29T06:11:04.421Z",
         "status": "pass",
@@ -55976,12 +55736,6 @@
   },
   "json_results": {
     "cloudflare/@cf/aisingapore/gemma-sea-lion-v4-27b-it": [
-      {
-        "at": "2026-11-23T06:10:49.218Z",
-        "status": "pass",
-        "latency_ms": 1146,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:10:59.247Z",
         "status": "pass",
@@ -56161,15 +55915,15 @@
         "status": "pass",
         "latency_ms": 849,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:10:51.383Z",
+        "status": "pass",
+        "latency_ms": 949,
+        "mode": "json_schema"
       }
     ],
     "cloudflare/@cf/daily-co/phonellm-mini-alpha-2": [
-      {
-        "at": "2026-11-23T06:11:21.292Z",
-        "status": "pass",
-        "latency_ms": 531,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:10.929Z",
         "status": "pass",
@@ -56349,15 +56103,15 @@
         "status": "pass",
         "latency_ms": 626,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:03.537Z",
+        "status": "pass",
+        "latency_ms": 450,
+        "mode": "json_schema"
       }
     ],
     "cloudflare/@cf/ibm-granite/granite-4.0-h-micro": [
-      {
-        "at": "2026-11-23T06:11:28.025Z",
-        "status": "pass",
-        "latency_ms": 1684,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:18.143Z",
         "status": "pass",
@@ -56537,15 +56291,15 @@
         "status": "pass",
         "latency_ms": 1707,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:11.824Z",
+        "status": "pass",
+        "latency_ms": 1767,
+        "mode": "json_schema"
       }
     ],
     "cloudflare/@cf/meta/llama-3.2-11b-vision-instruct": [
-      {
-        "at": "2026-11-23T06:11:39.342Z",
-        "status": "fail",
-        "latency_ms": 2081,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:23.077Z",
         "status": "fail",
@@ -56725,15 +56479,15 @@
         "status": "pass",
         "latency_ms": 1980,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:16.015Z",
+        "status": "pass",
+        "latency_ms": 1765,
+        "mode": "json_schema"
       }
     ],
     "cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct": [
-      {
-        "at": "2026-11-23T06:11:48.466Z",
-        "status": "pass",
-        "latency_ms": 1157,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:30.291Z",
         "status": "pass",
@@ -56913,15 +56667,15 @@
         "status": "pass",
         "latency_ms": 1180,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:23.443Z",
+        "status": "pass",
+        "latency_ms": 1171,
+        "mode": "json_schema"
       }
     ],
     "cloudflare/@cf/qwen/qwen2.5-coder-32b-instruct": [
-      {
-        "at": "2026-11-23T06:11:55.376Z",
-        "status": "fail",
-        "latency_ms": 1957,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:37.556Z",
         "status": "fail",
@@ -57101,15 +56855,15 @@
         "status": "pass",
         "latency_ms": 1361,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:29.414Z",
+        "status": "pass",
+        "latency_ms": 1985,
+        "mode": "json_schema"
       }
     ],
     "cloudflare/@cf/zai-org/glm-4.7-flash": [
-      {
-        "at": "2026-11-23T06:12:21.512Z",
-        "status": "pass",
-        "latency_ms": 16697,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:48.604Z",
         "status": "pass",
@@ -57289,6 +57043,12 @@
         "status": "pass",
         "latency_ms": 5120,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:40.016Z",
+        "status": "pass",
+        "latency_ms": 4569,
+        "mode": "json_schema"
       }
     ],
     "cohere/c4ai-aya-expanse-32b": [
@@ -57333,15 +57093,14 @@
         "at": "2026-12-17T06:10:44.876Z",
         "status": "fail",
         "latency_ms": 64
+      },
+      {
+        "at": "2026-12-24T06:10:57.493Z",
+        "status": "fail",
+        "latency_ms": 69
       }
     ],
     "cohere/command-a-03-2025": [
-      {
-        "at": "2026-11-23T06:11:15.443Z",
-        "status": "pass",
-        "latency_ms": 734,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-30T06:11:11.588Z",
         "status": "pass",
@@ -57420,12 +57179,6 @@
       }
     ],
     "cohere/command-a-vision-07-2025": [
-      {
-        "at": "2026-11-23T06:11:39.357Z",
-        "status": "pass",
-        "latency_ms": 1249,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-30T06:11:36.963Z",
         "status": "pass",
@@ -57527,6 +57280,12 @@
         "status": "fail",
         "latency_ms": 993,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:12:47.482Z",
+        "status": "pass",
+        "latency_ms": 1049,
+        "mode": "json_schema"
       }
     ],
     "cohere/north-mini-code-1.0": [
@@ -57552,12 +57311,6 @@
       }
     ],
     "google-ai-studio/gemini-2.5-flash": [
-      {
-        "at": "2026-11-23T06:10:52.661Z",
-        "status": "pass",
-        "latency_ms": 1378,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:03.174Z",
         "status": "pass",
@@ -57736,6 +57489,12 @@
         "status": "pass",
         "latency_ms": 637,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:10:59.258Z",
+        "status": "pass",
+        "latency_ms": 749,
+        "mode": "json_schema"
       }
     ],
     "google-ai-studio/gemini-2.5-flash-lite": [
@@ -57899,6 +57658,12 @@
         "status": "pass",
         "latency_ms": 548,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:05.145Z",
+        "status": "pass",
+        "latency_ms": 459,
+        "mode": "json_schema"
       }
     ],
     "google-ai-studio/gemini-3-flash-preview": [
@@ -58021,15 +57786,15 @@
         "status": "pass",
         "latency_ms": 1761,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:18.503Z",
+        "status": "pass",
+        "latency_ms": 1921,
+        "mode": "json_schema"
       }
     ],
     "google-ai-studio/gemini-3.1-flash-lite": [
-      {
-        "at": "2026-11-23T06:11:25.096Z",
-        "status": "pass",
-        "latency_ms": 1019,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:57.722Z",
         "status": "pass",
@@ -58167,15 +57932,15 @@
         "status": "pass",
         "latency_ms": 576,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:25.570Z",
+        "status": "pass",
+        "latency_ms": 566,
+        "mode": "json_schema"
       }
     ],
     "google-ai-studio/gemini-3.1-flash-lite-preview": [
-      {
-        "at": "2026-11-23T06:11:34.757Z",
-        "status": "pass",
-        "latency_ms": 6299,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:12:03.450Z",
         "status": "pass",
@@ -58342,15 +58107,15 @@
         "status": "pass",
         "latency_ms": 2561,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:32.137Z",
+        "status": "pass",
+        "latency_ms": 2044,
+        "mode": "json_schema"
       }
     ],
     "google-ai-studio/gemini-3.5-flash": [
-      {
-        "at": "2026-11-23T06:12:42.852Z",
-        "status": "pass",
-        "latency_ms": 5906,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:12:34.975Z",
         "status": "pass",
@@ -58446,15 +58211,15 @@
         "status": "pass",
         "latency_ms": 3759,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:12:37.127Z",
+        "status": "pass",
+        "latency_ms": 32249,
+        "mode": "json_schema"
       }
     ],
     "google-ai-studio/gemini-3.5-flash-lite": [
-      {
-        "at": "2026-11-23T06:12:54.717Z",
-        "status": "pass",
-        "latency_ms": 824,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:13:42.390Z",
         "status": "pass",
@@ -58625,15 +58390,15 @@
         "at": "2026-12-23T06:12:29.190Z",
         "status": "error",
         "latency_ms": 950
+      },
+      {
+        "at": "2026-12-24T06:13:17.956Z",
+        "status": "pass",
+        "latency_ms": 1565,
+        "mode": "json_schema"
       }
     ],
     "google-ai-studio/gemini-3.6-flash": [
-      {
-        "at": "2026-11-23T06:13:50.111Z",
-        "status": "pass",
-        "latency_ms": 6979,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-26T06:11:28.604Z",
         "status": "error",
@@ -58829,6 +58594,11 @@
         "at": "2026-12-22T06:13:39.996Z",
         "status": "error",
         "latency_ms": 723
+      },
+      {
+        "at": "2026-12-24T06:14:21.277Z",
+        "status": "error",
+        "latency_ms": 60001
       }
     ],
     "google-ai-studio/gemini-helium": [
@@ -58966,12 +58736,6 @@
       }
     ],
     "groq/allam-2-7b": [
-      {
-        "at": "2026-11-23T06:10:48.981Z",
-        "status": "pass",
-        "latency_ms": 302,
-        "mode": "json_object"
-      },
       {
         "at": "2026-11-24T06:10:59.266Z",
         "status": "pass",
@@ -59145,15 +58909,15 @@
         "status": "pass",
         "latency_ms": 277,
         "mode": "json_object"
+      },
+      {
+        "at": "2026-12-24T06:10:51.329Z",
+        "status": "pass",
+        "latency_ms": 302,
+        "mode": "json_object"
       }
     ],
     "groq/openai/gpt-oss-120b": [
-      {
-        "at": "2026-11-23T06:10:53.914Z",
-        "status": "pass",
-        "latency_ms": 712,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:04.237Z",
         "status": "pass",
@@ -59333,15 +59097,15 @@
         "status": "pass",
         "latency_ms": 502,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:10:56.077Z",
+        "status": "pass",
+        "latency_ms": 294,
+        "mode": "json_schema"
       }
     ],
     "groq/openai/gpt-oss-20b": [
-      {
-        "at": "2026-11-23T06:10:57.279Z",
-        "status": "pass",
-        "latency_ms": 274,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:07.502Z",
         "status": "pass",
@@ -59521,15 +59285,15 @@
         "status": "pass",
         "latency_ms": 342,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:10:59.197Z",
+        "status": "pass",
+        "latency_ms": 246,
+        "mode": "json_schema"
       }
     ],
     "groq/qwen/qwen3.8-27b": [
-      {
-        "at": "2026-11-23T06:10:59.873Z",
-        "status": "pass",
-        "latency_ms": 359,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:10.256Z",
         "status": "pass",
@@ -59703,6 +59467,12 @@
         "status": "pass",
         "latency_ms": 400,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:02.006Z",
+        "status": "pass",
+        "latency_ms": 244,
+        "mode": "json_schema"
       }
     ],
     "kilo/liquid/lfm-3-1.7b:free": [
@@ -59738,12 +59508,6 @@
       }
     ],
     "kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
-      {
-        "at": "2026-11-23T06:14:39.401Z",
-        "status": "pass",
-        "latency_ms": 2871,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:16:23.354Z",
         "status": "pass",
@@ -59904,15 +59668,15 @@
         "status": "pass",
         "latency_ms": 4664,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:15:18.670Z",
+        "status": "pass",
+        "latency_ms": 5376,
+        "mode": "json_schema"
       }
     ],
     "kilo/nvidia/nemotron-3-ultra-550b-a55b:free": [
-      {
-        "at": "2026-11-23T06:16:06.996Z",
-        "status": "pass",
-        "latency_ms": 13956,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:17:51.320Z",
         "status": "pass",
@@ -60041,12 +59805,6 @@
       }
     ],
     "kilo/nvidia/nemotron-3.5-lightning:free": [
-      {
-        "at": "2026-11-23T06:17:49.226Z",
-        "status": "fail",
-        "latency_ms": 4193,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:19:22.434Z",
         "status": "fail",
@@ -60226,15 +59984,15 @@
         "status": "fail",
         "latency_ms": 11494,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:17:09.088Z",
+        "status": "fail",
+        "latency_ms": 43565,
+        "mode": "json_schema"
       }
     ],
     "kilo/nvidia/nemotron-3.5-super-vl:free": [
-      {
-        "at": "2026-11-23T06:19:17.317Z",
-        "status": "pass",
-        "latency_ms": 3489,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:20:51.920Z",
         "status": "pass",
@@ -60378,6 +60136,12 @@
         "status": "pass",
         "latency_ms": 6592,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:19:16.156Z",
+        "status": "pass",
+        "latency_ms": 10273,
+        "mode": "json_schema"
       }
     ],
     "kilo/recursive/flint-v1.1:free": [
@@ -60469,6 +60233,12 @@
         "status": "pass",
         "latency_ms": 18010,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:22:15.296Z",
+        "status": "pass",
+        "latency_ms": 14085,
+        "mode": "json_schema"
       }
     ],
     "kilo/reflection/beam-contributor": [
@@ -60483,14 +60253,15 @@
         "status": "pass",
         "latency_ms": 1465,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:23:53.247Z",
+        "status": "pass",
+        "latency_ms": 5254,
+        "mode": "json_schema"
       }
     ],
     "kilo/stealth/glyph-cluster": [
-      {
-        "at": "2026-11-23T06:24:48.266Z",
-        "status": "fail",
-        "latency_ms": 552
-      },
       {
         "at": "2026-11-24T06:26:20.114Z",
         "status": "fail",
@@ -60676,6 +60447,12 @@
         "status": "pass",
         "latency_ms": 882,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:26:01.354Z",
+        "status": "pass",
+        "latency_ms": 699,
+        "mode": "json_schema"
       }
     ],
     "kilo/~recursive/flint-latest:free": [
@@ -60714,6 +60491,12 @@
         "status": "pass",
         "latency_ms": 22847,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:12:02.868Z",
+        "status": "pass",
+        "latency_ms": 24337,
+        "mode": "json_schema"
       }
     ],
     "mistral/codestral-2508": [
@@ -60731,12 +60514,6 @@
       }
     ],
     "mistral/ministral-14b-2512": [
-      {
-        "at": "2026-11-23T06:11:04.175Z",
-        "status": "pass",
-        "latency_ms": 746,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-12-04T06:11:00.082Z",
         "status": "pass",
@@ -60815,12 +60592,6 @@
       }
     ],
     "nvidia/minimaxai/minimax-m3.1-flash": [
-      {
-        "at": "2026-11-23T06:12:06.429Z",
-        "status": "pass",
-        "latency_ms": 1995,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-26T06:10:51.181Z",
         "status": "pass",
@@ -60967,12 +60738,6 @@
       }
     ],
     "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": [
-      {
-        "at": "2026-11-23T06:14:18.340Z",
-        "status": "pass",
-        "latency_ms": 2354,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:16:30.004Z",
         "status": "pass",
@@ -61152,15 +60917,15 @@
         "status": "pass",
         "latency_ms": 9880,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:12:40.624Z",
+        "status": "pass",
+        "latency_ms": 5955,
+        "mode": "json_schema"
       }
     ],
     "nvidia/nvidia/nemotron-3-ultra-550b-a55b": [
-      {
-        "at": "2026-11-23T06:14:33.427Z",
-        "status": "pass",
-        "latency_ms": 5121,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:16:44.563Z",
         "status": "pass",
@@ -61326,12 +61091,6 @@
     ],
     "nvidia/nvidia/nemotron-3.5-bolt-e4b": [
       {
-        "at": "2026-11-23T06:14:45.945Z",
-        "status": "pass",
-        "latency_ms": 775,
-        "mode": "json_schema"
-      },
-      {
         "at": "2026-11-24T06:17:03.224Z",
         "status": "pass",
         "latency_ms": 1013,
@@ -61459,12 +61218,6 @@
       }
     ],
     "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b": [
-      {
-        "at": "2026-11-23T06:14:57.761Z",
-        "status": "fail",
-        "latency_ms": 6331,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:17:11.598Z",
         "status": "pass",
@@ -61644,15 +61397,15 @@
         "status": "fail",
         "latency_ms": 8853,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:13:30.109Z",
+        "status": "fail",
+        "latency_ms": 16010,
+        "mode": "json_schema"
       }
     ],
     "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b": [
-      {
-        "at": "2026-11-23T06:15:12.387Z",
-        "status": "pass",
-        "latency_ms": 2598,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:17:37.267Z",
         "status": "pass",
@@ -61826,6 +61579,12 @@
         "status": "pass",
         "latency_ms": 5856,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:13:55.257Z",
+        "status": "pass",
+        "latency_ms": 6957,
+        "mode": "json_schema"
       }
     ],
     "nvidia/nvidia/riva-translate-4b-instruct-v2": [
@@ -61951,12 +61710,6 @@
       }
     ],
     "nvidia/poolside/laguna-xs-2.1": [
-      {
-        "at": "2026-11-23T06:15:54.328Z",
-        "status": "pass",
-        "latency_ms": 785,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:17:53.070Z",
         "status": "fail",
@@ -62136,6 +61889,12 @@
         "status": "pass",
         "latency_ms": 852,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:14:43.103Z",
+        "status": "fail",
+        "latency_ms": 1321,
+        "mode": "json_schema"
       }
     ],
     "nvidia/qwen/qwen4-35b-a3b": [
@@ -62185,6 +61944,12 @@
         "at": "2026-12-22T06:14:53.997Z",
         "status": "pass",
         "latency_ms": 6544,
+        "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:15:42.984Z",
+        "status": "pass",
+        "latency_ms": 22933,
         "mode": "json_schema"
       }
     ],
@@ -62400,6 +62165,12 @@
         "status": "pass",
         "latency_ms": 3655,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:16:46.811Z",
+        "status": "pass",
+        "latency_ms": 9795,
+        "mode": "json_schema"
       }
     ],
     "nvidia/thinkingmachines/inkling-2-small": [
@@ -62512,6 +62283,12 @@
         "at": "2026-12-23T06:17:56.475Z",
         "status": "pass",
         "latency_ms": 29966,
+        "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:17:50.112Z",
+        "status": "pass",
+        "latency_ms": 56753,
         "mode": "json_schema"
       }
     ],
@@ -62673,6 +62450,12 @@
         "status": "pass",
         "latency_ms": 4001,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:12:28.063Z",
+        "status": "fail",
+        "latency_ms": 7398,
+        "mode": "json_schema"
       }
     ],
     "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
@@ -62824,6 +62607,12 @@
         "at": "2026-12-23T06:12:45.940Z",
         "status": "pass",
         "latency_ms": 5298,
+        "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:12:55.445Z",
+        "status": "pass",
+        "latency_ms": 7651,
         "mode": "json_schema"
       }
     ],
@@ -63116,6 +62905,12 @@
         "status": "pass",
         "latency_ms": 12180,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:13:23.018Z",
+        "status": "fail",
+        "latency_ms": 18265,
+        "mode": "json_schema"
       }
     ],
     "openrouter/nvidia/nemotron-3.5-super-vl:free": [
@@ -63268,6 +63063,12 @@
         "status": "pass",
         "latency_ms": 6461,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:14:00.564Z",
+        "status": "pass",
+        "latency_ms": 7053,
+        "mode": "json_schema"
       }
     ],
     "openrouter/particle-ai/particle-1:free": [
@@ -63275,6 +63076,12 @@
         "at": "2026-12-23T06:14:24.650Z",
         "status": "pass",
         "latency_ms": 2000,
+        "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:14:23.185Z",
+        "status": "pass",
+        "latency_ms": 2235,
         "mode": "json_schema"
       }
     ],
@@ -63397,6 +63204,12 @@
         "at": "2026-12-23T06:14:53.939Z",
         "status": "pass",
         "latency_ms": 19076,
+        "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:14:52.546Z",
+        "status": "pass",
+        "latency_ms": 28046,
         "mode": "json_schema"
       }
     ],
@@ -63526,15 +63339,15 @@
         "status": "pass",
         "latency_ms": 48606,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:08.840Z",
+        "status": "pass",
+        "latency_ms": 33434,
+        "mode": "json_schema"
       }
     ],
     "requesty/google/gemma-4-31b-it": [
-      {
-        "at": "2026-11-23T06:10:59.227Z",
-        "status": "pass",
-        "latency_ms": 2022,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:09.656Z",
         "status": "pass",
@@ -63714,6 +63527,12 @@
         "status": "pass",
         "latency_ms": 2051,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:00.231Z",
+        "status": "pass",
+        "latency_ms": 1974,
+        "mode": "json_schema"
       }
     ],
     "requesty/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": [
@@ -63889,6 +63708,12 @@
         "at": "2026-12-23T06:11:00.085Z",
         "status": "pass",
         "latency_ms": 3751,
+        "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:14.285Z",
+        "status": "pass",
+        "latency_ms": 7689,
         "mode": "json_schema"
       }
     ],
@@ -64152,15 +63977,15 @@
         "status": "fail",
         "latency_ms": 10910,
         "mode": "json_schema"
+      },
+      {
+        "at": "2026-12-24T06:11:36.277Z",
+        "status": "fail",
+        "latency_ms": 27403,
+        "mode": "json_schema"
       }
     ],
     "zai/glm-4.5-flash": [
-      {
-        "at": "2026-11-23T06:11:12.925Z",
-        "status": "pass",
-        "latency_ms": 13214,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-24T06:11:19.127Z",
         "status": "pass",
@@ -64270,12 +64095,6 @@
       }
     ],
     "zai/glm-4.7-flash": [
-      {
-        "at": "2026-11-23T06:13:00.432Z",
-        "status": "pass",
-        "latency_ms": 56574,
-        "mode": "json_schema"
-      },
       {
         "at": "2026-11-27T06:12:10.086Z",
         "status": "pass",
