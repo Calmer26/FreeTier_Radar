@@ -50,19 +50,19 @@ _175 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 |---|---|---|---|---|---|
 | [Gemini 2.5 Flash](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-2-5-flash/) | `gemini-2.5-flash` | 1M | ? | 🟢 | 🤖 |
 | [Gemini 2.5 Flash-Lite](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-2-5-flash-lite/) | `gemini-2.5-flash-lite` | 1M | ? | 🟢 | 🤖 |
-| [Gemini 3 Flash Preview](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-flash-preview/) | `gemini-3-flash-preview` | 1M | ? | 🟢 | 🤖 |
+| [Gemini 3 Flash Preview](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-flash-preview/) | `gemini-3-flash-preview` | 1M | ? | 🔴 | 🤖 |
 | [Gemini 3.1 Flash Lite](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-1-flash-lite/) | `gemini-3.1-flash-lite` | 1M | ? | 🟢 | 🤖 |
 | [Gemini 3.1 Flash Lite Preview](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-1-flash-lite-preview/) | `gemini-3.1-flash-lite-preview` | 1M | ? | 🟢 | 🤖 |
-| [Gemini 3.5 Flash](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-5-flash/) | `gemini-3.5-flash` | 1M | ? | 🔴 |  |
+| [Gemini 3.5 Flash](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-5-flash/) | `gemini-3.5-flash` | 1M | ? | 🟡 |  |
 | [Gemini 3.5 Flash Lite](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-5-flash-lite/) | `gemini-3.5-flash-lite` | 1M | ? | 🟢 | 🤖 |
 | [Gemini 3.6 Flash](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-6-flash/) | `gemini-3.6-flash` | 1M | ? | 🟡 |  |
 | [Gemini 3.7 Flash](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-7-flash/) | `gemini-3.7-flash` | 1M | ? | 🔴 |  |
-| [Gemini 3.8 Flash](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-8-flash/) | `gemini-3.8-flash` | 1M | ? | 🔴 |  |
+| [Gemini 3.8 Flash](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-8-flash/) | `gemini-3.8-flash` | 1M | ? | 🟡 |  |
 | [Gemini 4 Helium](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-4-helium/) | `gemini-4-helium` | 1M | ? | 🔴 |  |
 | [Gemini 4 Hydrogen](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-4-hydrogen/) | `gemini-4-hydrogen` | 1M | ? | 🟡 |  |
-| [Gemini Helium](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-helium/) | `gemini-helium` | 1M | ? | 🟡 |  |
+| [Gemini Helium](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-helium/) | `gemini-helium` | 1M | ? | 🔴 |  |
 | [Gemma 4 26B A4B IT](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemma-4-26b-a4b-it/) | `gemma-4-26b-a4b-it` | 262k | ? | 🔴 |  |
-| [Gemma 4 31B IT](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemma-4-31b-it/) | `gemma-4-31b-it` | 262k | ? | 🔴 |  |
+| [Gemma 4 31B IT](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemma-4-31b-it/) | `gemma-4-31b-it` | 262k | ? | 🟡 |  |
 
 #### NVIDIA API catalog (build.nvidia.com) ⚠ evaluation only
 
@@ -76,8 +76,8 @@ _175 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [nvidia/nemotron-3.5-lightning-30b-a3b (nvidia)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/nvidia-nemotron-3-5-lightning-30b-a3b/) | `nvidia/nemotron-3.5-lightning-30b-a3b` | unknown | ? | 🟢 |  |
 | [nvidia/nemotron-3.5-super-vl-120b-a12b (nvidia)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/nvidia-nemotron-3-5-super-vl-120b-a12b/) | `nvidia/nemotron-3.5-super-vl-120b-a12b` | unknown | ? | 🟢 |  |
 | [nvidia/riva-translate-4b-instruct-v2 (nvidia)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/nvidia-riva-translate-4b-instruct-v2/) | `nvidia/riva-translate-4b-instruct-v2` | unknown | ? | 🟡 |  |
-| [poolside/laguna-xs-2.1 (poolside)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/poolside-laguna-xs-2-1/) | `poolside/laguna-xs-2.1` | unknown | ? | 🟡 |  |
-| [qwen/qwen4-35b-a3b (qwen)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/qwen-qwen4-35b-a3b/) | `qwen/qwen4-35b-a3b` | unknown | ? | 🟡 |  |
+| [poolside/laguna-xs-2.1 (poolside)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/poolside-laguna-xs-2-1/) | `poolside/laguna-xs-2.1` | unknown | ? | 🟢 |  |
+| [qwen/qwen4-35b-a3b (qwen)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/qwen-qwen4-35b-a3b/) | `qwen/qwen4-35b-a3b` | unknown | ? | 🟢 |  |
 | [stepfun-ai/step-5-preview (stepfun-ai)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/stepfun-ai-step-5-preview/) | `stepfun-ai/step-5-preview` | unknown | ? | 🟡 |  |
 | [thinkingmachines/inkling-2-mini (thinkingmachines)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/thinkingmachines-inkling-2-mini/) | `thinkingmachines/inkling-2-mini` | unknown | ? | 🟢 |  |
 | [thinkingmachines/inkling-2-small (thinkingmachines)](https://freetier-radar.marcelkanters.workers.dev/models/nvidia/thinkingmachines-inkling-2-small/) | `thinkingmachines/inkling-2-small` | unknown | ? | 🟡 |  |
@@ -98,7 +98,7 @@ _175 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [Recursive: Flint Latest (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/recursive-flint-latest-free/) | `~recursive/flint-latest:free` | 262k | yes | 🟢 | 🤖 |
 | [Reflection: Beam 1.0 Contributor](https://freetier-radar.marcelkanters.workers.dev/models/kilo/reflection-beam-contributor/) | `reflection/beam-contributor` | 1M | yes | 🟢 | 🤖 |
 | [ScaleDown: Toolcall (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/scaledown-toolcall-free/) | `scaledown/toolcall:free` | 1M | yes | 🔴 |  |
-| [Upstage: Solar Mini 4.5 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/upstage-solar-mini-4-5-free/) | `upstage/solar-mini-4-5-free` | 524k | yes | 🔴 | 🤖 |
+| [Upstage: Solar Mini 4.5 (free)](https://freetier-radar.marcelkanters.workers.dev/models/kilo/upstage-solar-mini-4-5-free/) | `upstage/solar-mini-4-5-free` | 524k | yes | 🟢 | 🤖 |
 
 #### LLM7.io ⚠ evaluation only
 
@@ -254,7 +254,7 @@ _175 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 |---|---|---|
 | [Gemini 2.5 Flash Preview TTS](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-2-5-flash-preview-tts/) | `gemini-2.5-flash-preview-tts` | 🟢 |
 | [Gemini 3.1 Flash TTS Preview](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-1-flash-tts-preview/) | `gemini-3.1-flash-tts-preview` | 🟢 |
-| [Gemini 3.8 Flash Lite TTS](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-8-flash-lite-tts/) | `gemini-3.8-flash-lite-tts` | 🟢 |
+| [Gemini 3.8 Flash Lite TTS](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-8-flash-lite-tts/) | `gemini-3.8-flash-lite-tts` | 🔴 |
 | [Gemini 3.8 Flash TTS](https://freetier-radar.marcelkanters.workers.dev/models/google-ai-studio/gemini-3-8-flash-tts/) | `gemini-3.8-flash-tts` | 🟢 |
 
 #### ElevenLabs (Free plan)
