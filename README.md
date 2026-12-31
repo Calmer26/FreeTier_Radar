@@ -11,11 +11,11 @@ change history and ready-to-paste Cline settings.
 ## The list
 
 <!-- LIST:START -->
-_178 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
+_179 free models. Updated automatically; see [FreeTier Radar](https://freetier-radar.marcelkanters.workers.dev) for filters, limits and change history._
 
 🟢 responded to the latest daily test · 🟡 rate-limited or slow · 🔴 failed · 🤖 agent-ready (tool calling, ≥64k context, answered every test on 5 of the last 7 days)
 
-### Chat (144)
+### Chat (145)
 
 #### OpenRouter
 
@@ -172,6 +172,7 @@ _178 free models. Updated automatically; see [FreeTier Radar](https://freetier-r
 | [kimi-k2.7-code](https://freetier-radar.marcelkanters.workers.dev/models/ollama/kimi-k2-7-code/) | `kimi-k2.7-code` | unknown | ? | 🔴 |  |
 | [kimi-k3](https://freetier-radar.marcelkanters.workers.dev/models/ollama/kimi-k3/) | `kimi-k3` | unknown | ? | 🔴 |  |
 | [kimi-k3.1-pro](https://freetier-radar.marcelkanters.workers.dev/models/ollama/kimi-k3-1-pro/) | `kimi-k3.1-pro` | unknown | ? | 🔴 |  |
+| [kimi-k3.2-flash](https://freetier-radar.marcelkanters.workers.dev/models/ollama/kimi-k3-2-flash/) | `kimi-k3.2-flash` | unknown | ? | – |  |
 | [mimo-v2.6-flash](https://freetier-radar.marcelkanters.workers.dev/models/ollama/mimo-v2-6-flash/) | `mimo-v2.6-flash` | unknown | ? | 🔴 |  |
 | [mimo-v2.6-pro](https://freetier-radar.marcelkanters.workers.dev/models/ollama/mimo-v2-6-pro/) | `mimo-v2.6-pro` | unknown | ? | 🔴 |  |
 | [minimax-m3](https://freetier-radar.marcelkanters.workers.dev/models/ollama/minimax-m3/) | `minimax-m3` | unknown | ? | 🔴 |  |
